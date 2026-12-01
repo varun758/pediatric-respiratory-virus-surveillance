@@ -1,2 +1,2 @@
-# rsv-surveillance-analytics
-Integrated RSV surveillance analytics using CDC public data APIs, automated data engineering, epidemiological analysis, biostatistics, time-series forecasting, machine learning, and interactive Shiny dashboards.
+# surveillance-analytics
+Integrated pediatric respiratory virus surveillance using public CDC NVSN, NREVSS, wastewater and disease burden data, incorporating automated API extraction, biostatistics, epidemiology, predictive modeling and interactive R Shiny dashboards.
