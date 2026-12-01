@@ -53,3 +53,24 @@ rsconnect/
 src/*.o
 src/*.so
 src/*.dll
+# Raw and processed datasets
+data/raw/*
+data/processed/*
+
+# Preserve directory structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# API credentials and secrets
+.Renviron
+.env
+.env.*
+.httr-oauth
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Operating system files
+.DS_Store
