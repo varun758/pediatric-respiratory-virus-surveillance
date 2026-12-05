@@ -1,0 +1,9 @@
+setting,value
+run_date,2026-12-03
+reference_years,5
+season_window_days,21
+min_reference_n,20
+min_reference_seasons,3
+stale_days,21
+trend_pp,2
+recent_weeks,26

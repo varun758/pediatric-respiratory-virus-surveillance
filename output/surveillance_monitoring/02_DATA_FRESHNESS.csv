@@ -1,0 +1,4 @@
+source,latest_week,run_date,age_days,freshness
+Historical positivity,2026-11-07,2026-12-03,26,Stale snapshot
+Rolling weekly positivity,2026-11-07,2026-12-03,26,Stale snapshot
+Weekly enrollment,2026-11-07,2026-12-03,26,Stale snapshot

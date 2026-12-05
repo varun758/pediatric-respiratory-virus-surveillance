@@ -1,0 +1,4 @@
+check,status
+Individual forecast win counts,Recomputed from paired errors
+02_EXCLUSION_AUDIT.csv,Copied for review; interval ranges checked where applicable
+16_INTERVAL_METRICS.csv,Copied for review; interval ranges checked where applicable

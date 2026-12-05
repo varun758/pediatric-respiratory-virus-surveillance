@@ -1,0 +1,11 @@
+Monitoring rules are exploratory, not CDC or clinical thresholds.
+Reference: up to five prior July-June seasons, circular +/-21 days, >=20 observations and >=3 seasons. Current season excluded.
+Empirical percentiles are not confidence intervals. Pandemic shifts and sampling variation affect reference.
+Historical positivity is the primary source; weekly source differences are diagnostic.
+Missing/flagged values are excluded; strict rolling windows preserve calendar gaps.
+Trend uses current four-week mean minus previous nonoverlapping four-week mean; +/-2 pp is a heuristic.
+Persistent elevation requires two consecutive eligible weeks above their own P90.
+Enrollment is not a testing denominator; +/-30% is a heuristic against previous eight weeks.
+Stale snapshots cannot be described as live alerts. Forecasts are provisional and may have elapsed targets.
+No prediction intervals are fabricated for point-only models. Forecast horizons may use different models.
+No inference on individual risk, incidence, viral interference or clinical decisions.

@@ -1,0 +1,4 @@
+Development targets before 2026-01-01; retrospective origins >= 2026-01-01.
+Minimum development targets: 12
+All-age series only; 11 approaches.
+Tie rule: lowest MAE, then alphabetical model ID. No retrospective winner selection.

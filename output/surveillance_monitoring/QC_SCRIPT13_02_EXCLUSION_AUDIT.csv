@@ -1,0 +1,136 @@
+pathogen,horizon,split,status,n
+Adenovirus,1,Development,Eligible,286
+Adenovirus,1,Retrospective2026,Eligible,121
+Adenovirus,1,SnapshotFuture,Not retrospective backtest,11
+Adenovirus,2,Development,Eligible,286
+Adenovirus,2,Retrospective2026,Eligible,121
+Adenovirus,2,SnapshotFuture,Not retrospective backtest,11
+Adenovirus,4,Development,Eligible,275
+Adenovirus,4,Retrospective2026,Before selection cutoff,11
+Adenovirus,4,Retrospective2026,Eligible,121
+Adenovirus,4,SnapshotFuture,Not retrospective backtest,11
+Adenovirus,8,BeyondSnapshot,Missing outcome,11
+Adenovirus,8,Development,Eligible,264
+Adenovirus,8,Retrospective2026,Before selection cutoff,22
+Adenovirus,8,Retrospective2026,Eligible,110
+Adenovirus,8,SnapshotFuture,Not retrospective backtest,11
+EV-D68,1,Development,Eligible,286
+EV-D68,1,Retrospective2026,Eligible,121
+EV-D68,1,SnapshotFuture,Not retrospective backtest,11
+EV-D68,2,Development,Eligible,286
+EV-D68,2,Retrospective2026,Eligible,121
+EV-D68,2,SnapshotFuture,Not retrospective backtest,11
+EV-D68,4,Development,Eligible,275
+EV-D68,4,Retrospective2026,Before selection cutoff,11
+EV-D68,4,Retrospective2026,Eligible,121
+EV-D68,4,SnapshotFuture,Not retrospective backtest,11
+EV-D68,8,BeyondSnapshot,Missing outcome,11
+EV-D68,8,Development,Eligible,264
+EV-D68,8,Retrospective2026,Before selection cutoff,22
+EV-D68,8,Retrospective2026,Eligible,110
+EV-D68,8,SnapshotFuture,Not retrospective backtest,11
+HCOV,1,Development,Eligible,286
+HCOV,1,Retrospective2026,Eligible,121
+HCOV,1,SnapshotFuture,Not retrospective backtest,11
+HCOV,2,Development,Eligible,286
+HCOV,2,Retrospective2026,Eligible,121
+HCOV,2,SnapshotFuture,Not retrospective backtest,11
+HCOV,4,Development,Eligible,275
+HCOV,4,Retrospective2026,Before selection cutoff,11
+HCOV,4,Retrospective2026,Eligible,121
+HCOV,4,SnapshotFuture,Not retrospective backtest,11
+HCOV,8,BeyondSnapshot,Missing outcome,11
+HCOV,8,Development,Eligible,264
+HCOV,8,Retrospective2026,Before selection cutoff,22
+HCOV,8,Retrospective2026,Eligible,110
+HCOV,8,SnapshotFuture,Not retrospective backtest,11
+HMPV,1,Development,Eligible,286
+HMPV,1,Retrospective2026,Eligible,121
+HMPV,1,SnapshotFuture,Not retrospective backtest,11
+HMPV,2,Development,Eligible,286
+HMPV,2,Retrospective2026,Eligible,121
+HMPV,2,SnapshotFuture,Not retrospective backtest,11
+HMPV,4,Development,Eligible,275
+HMPV,4,Retrospective2026,Before selection cutoff,11
+HMPV,4,Retrospective2026,Eligible,121
+HMPV,4,SnapshotFuture,Not retrospective backtest,11
+HMPV,8,BeyondSnapshot,Missing outcome,11
+HMPV,8,Development,Eligible,264
+HMPV,8,Retrospective2026,Before selection cutoff,22
+HMPV,8,Retrospective2026,Eligible,110
+HMPV,8,SnapshotFuture,Not retrospective backtest,11
+Influenza,1,Development,Eligible,286
+Influenza,1,Retrospective2026,Eligible,121
+Influenza,1,SnapshotFuture,Not retrospective backtest,11
+Influenza,2,Development,Eligible,286
+Influenza,2,Retrospective2026,Eligible,121
+Influenza,2,SnapshotFuture,Not retrospective backtest,11
+Influenza,4,Development,Eligible,275
+Influenza,4,Retrospective2026,Before selection cutoff,11
+Influenza,4,Retrospective2026,Eligible,121
+Influenza,4,SnapshotFuture,Not retrospective backtest,11
+Influenza,8,BeyondSnapshot,Missing outcome,11
+Influenza,8,Development,Eligible,264
+Influenza,8,Retrospective2026,Before selection cutoff,22
+Influenza,8,Retrospective2026,Eligible,110
+Influenza,8,SnapshotFuture,Not retrospective backtest,11
+PIV,1,Development,Eligible,286
+PIV,1,Retrospective2026,Eligible,121
+PIV,1,SnapshotFuture,Not retrospective backtest,11
+PIV,2,Development,Eligible,286
+PIV,2,Retrospective2026,Eligible,121
+PIV,2,SnapshotFuture,Not retrospective backtest,11
+PIV,4,Development,Eligible,275
+PIV,4,Retrospective2026,Before selection cutoff,11
+PIV,4,Retrospective2026,Eligible,121
+PIV,4,SnapshotFuture,Not retrospective backtest,11
+PIV,8,BeyondSnapshot,Missing outcome,11
+PIV,8,Development,Eligible,264
+PIV,8,Retrospective2026,Before selection cutoff,22
+PIV,8,Retrospective2026,Eligible,110
+PIV,8,SnapshotFuture,Not retrospective backtest,11
+RSV,1,Development,Eligible,286
+RSV,1,Retrospective2026,Eligible,121
+RSV,1,SnapshotFuture,Not retrospective backtest,11
+RSV,2,Development,Eligible,286
+RSV,2,Retrospective2026,Eligible,121
+RSV,2,SnapshotFuture,Not retrospective backtest,11
+RSV,4,Development,Eligible,275
+RSV,4,Retrospective2026,Before selection cutoff,11
+RSV,4,Retrospective2026,Eligible,121
+RSV,4,SnapshotFuture,Not retrospective backtest,11
+RSV,8,BeyondSnapshot,Missing outcome,11
+RSV,8,Development,Eligible,264
+RSV,8,Retrospective2026,Before selection cutoff,22
+RSV,8,Retrospective2026,Eligible,110
+RSV,8,SnapshotFuture,Not retrospective backtest,11
+RV/EV,1,Development,Eligible,286
+RV/EV,1,Retrospective2026,Eligible,121
+RV/EV,1,SnapshotFuture,Not retrospective backtest,11
+RV/EV,2,Development,Eligible,286
+RV/EV,2,Retrospective2026,Eligible,121
+RV/EV,2,SnapshotFuture,Not retrospective backtest,11
+RV/EV,4,Development,Eligible,275
+RV/EV,4,Retrospective2026,Before selection cutoff,11
+RV/EV,4,Retrospective2026,Eligible,121
+RV/EV,4,SnapshotFuture,Not retrospective backtest,11
+RV/EV,8,BeyondSnapshot,Missing outcome,11
+RV/EV,8,Development,Eligible,264
+RV/EV,8,Retrospective2026,Before selection cutoff,22
+RV/EV,8,Retrospective2026,Eligible,110
+RV/EV,8,SnapshotFuture,Not retrospective backtest,11
+SARS-CoV-2,1,Development,Eligible,286
+SARS-CoV-2,1,Retrospective2026,Eligible,121
+SARS-CoV-2,1,SnapshotFuture,Not retrospective backtest,11
+SARS-CoV-2,2,Development,Eligible,286
+SARS-CoV-2,2,Retrospective2026,Eligible,121
+SARS-CoV-2,2,SnapshotFuture,Not retrospective backtest,11
+SARS-CoV-2,4,Development,Eligible,275
+SARS-CoV-2,4,Retrospective2026,Before selection cutoff,11
+SARS-CoV-2,4,Retrospective2026,Eligible,121
+SARS-CoV-2,4,SnapshotFuture,Not retrospective backtest,11
+SARS-CoV-2,8,BeyondSnapshot,Missing outcome,11
+SARS-CoV-2,8,Development,Eligible,264
+SARS-CoV-2,8,Retrospective2026,Before selection cutoff,22
+SARS-CoV-2,8,Retrospective2026,Eligible,110
+SARS-CoV-2,8,SnapshotFuture,Not retrospective backtest,11

@@ -1,0 +1,12 @@
+Retrospective forecasting of aggregate weekly percent positivity, not incidence or case counts.
+All adjustments and model fitting occur within each expanding training window.
+Latest snapshot week must be eligible for snapshot forecasts; missing targets never imputed. Internal training gaps interpolated only for ETS/ARIMA.
+Forecasts and native interval endpoints clipped to 0-100%; evaluate empirical coverage.
+ETS uses ANN (simple exponential smoothing); ARIMA order search is restricted, nonseasonal and local to training.
+Common-support selection may exclude hard-to-predict weeks; inspect coverage and available-case metrics.
+2026 was previously explored; this is retrospective validation, not prospective or external validation.
+Frozen revised surveillance values do not reconstruct historical real-time reporting vintages or publication delays.
+Forecasts from snapshot end are illustrative, not current surveillance predictions.
+Overlapping horizons and serial dependence mean errors are not independent; no naive significance tests.
+All origins occur every four weeks; optional age extension includes RSV and influenza only. Do not pool overlapping ages.
+Native intervals do not incorporate all model-selection, imputation, or surveillance sampling uncertainty.

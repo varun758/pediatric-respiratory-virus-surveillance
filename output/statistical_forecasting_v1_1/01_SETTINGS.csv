@@ -1,0 +1,2 @@
+first_origin,holdout_start,origin_step_all,origin_step_age,min_train,min_train_coverage,min_selection_n,include_age_extension,horizons,models
+2024-01-06,2026-01-01,4,4,104,0.8,12,FALSE,1;2;4;8,Naive;SeasonalNaive;ETS;ARIMA;GAM

@@ -1,0 +1,9 @@
+Direct horizon models; training labels available at each origin.
+Elastic Net uses one purged chronological validation block; RF and XGB fixed settings.
+Retrospective evaluation excludes origins before 2026-01-01 even if target is in 2026.
+No prediction intervals for ML in this version. No formal superiority claims.
+Same-origin other-pathogen inputs assume simultaneous data availability; reporting delays not modeled.
+Missing features use training medians and indicators; no outcome imputation.
+Common support may exclude difficult targets; consult coverage and available-case results.
+Frozen snapshot has already been explored; this is not independent prospective validation.
+Do not interpret multipathogen predictive value as biological interaction.

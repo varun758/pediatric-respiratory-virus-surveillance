@@ -1,0 +1,10 @@
+Retrospective public surveillance evaluation; not prospective validation.
+2026 observations were explored in earlier scripts. Historical reporting delays and revisions are not reconstructed.
+Model selection is restricted to development outcomes before 2026-01-01; evaluation origins must be on or after that date.
+All-11 common support can exclude difficult targets; available-case metrics are supplementary.
+MAE differences and skill are descriptive; small and overlapping forecast samples limit inference.
+No formal superiority tests; no causal interpretation of multipathogen features.
+Prediction intervals are model-based and clipped in Script 11; ML intervals unavailable.
+Dashboard registry is provisional and must be monitored prospectively.
+Forecasts from the frozen snapshot are illustrative, not current observations.
+No statistical or ML models refitted by this script.
