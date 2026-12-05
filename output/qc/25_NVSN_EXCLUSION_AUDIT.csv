@@ -1,0 +1,178 @@
+pathogen,age_group,reason,n
+Adenovirus,0-11 months,Eligible,475
+Adenovirus,0-2 months,Eligible,428
+Adenovirus,0-2 months,Small denominator,47
+Adenovirus,12-17 years,Eligible,407
+Adenovirus,12-17 years,Small denominator,68
+Adenovirus,12-23 months,Eligible,473
+Adenovirus,12-23 months,Small denominator,2
+Adenovirus,12-59 months,Eligible,475
+Adenovirus,24-59 months,Eligible,474
+Adenovirus,24-59 months,Small denominator,1
+Adenovirus,3-5 months,Eligible,346
+Adenovirus,3-5 months,Small denominator,129
+Adenovirus,5-11 years,Eligible,473
+Adenovirus,5-11 years,Small denominator,2
+Adenovirus,5-17 years,Eligible,475
+Adenovirus,6-11 months,Eligible,468
+Adenovirus,6-11 months,Small denominator,7
+Adenovirus,All,Eligible,475
+EV-D68,0-11 months,Eligible,402
+EV-D68,0-11 months,Small denominator,73
+EV-D68,0-2 months,Eligible,223
+EV-D68,0-2 months,Small denominator,252
+EV-D68,12-17 years,Eligible,223
+EV-D68,12-17 years,Small denominator,252
+EV-D68,12-23 months,Eligible,377
+EV-D68,12-23 months,Small denominator,98
+EV-D68,12-59 months,Eligible,427
+EV-D68,12-59 months,Small denominator,48
+EV-D68,24-59 months,Eligible,398
+EV-D68,24-59 months,Small denominator,77
+EV-D68,3-5 months,Eligible,164
+EV-D68,3-5 months,Small denominator,311
+EV-D68,5-11 years,Eligible,376
+EV-D68,5-11 years,Small denominator,99
+EV-D68,5-17 years,Eligible,401
+EV-D68,5-17 years,Small denominator,74
+EV-D68,6-11 months,Eligible,326
+EV-D68,6-11 months,Small denominator,149
+EV-D68,All,Eligible,470
+EV-D68,All,Small denominator,5
+HCOV,0-11 months,Eligible,475
+HCOV,0-2 months,Eligible,403
+HCOV,0-2 months,Small denominator,72
+HCOV,12-17 years,Eligible,368
+HCOV,12-17 years,Small denominator,107
+HCOV,12-23 months,Eligible,469
+HCOV,12-23 months,Small denominator,6
+HCOV,12-59 months,Eligible,475
+HCOV,24-59 months,Eligible,471
+HCOV,24-59 months,Small denominator,4
+HCOV,3-5 months,Eligible,316
+HCOV,3-5 months,Small denominator,159
+HCOV,5-11 years,Eligible,466
+HCOV,5-11 years,Small denominator,9
+HCOV,5-17 years,Eligible,474
+HCOV,5-17 years,Small denominator,1
+HCOV,6-11 months,Eligible,453
+HCOV,6-11 months,Small denominator,22
+HCOV,All,Eligible,475
+HMPV,0-11 months,Eligible,475
+HMPV,0-2 months,Eligible,428
+HMPV,0-2 months,Small denominator,47
+HMPV,12-17 years,Eligible,407
+HMPV,12-17 years,Small denominator,68
+HMPV,12-23 months,Eligible,473
+HMPV,12-23 months,Small denominator,2
+HMPV,12-59 months,Eligible,475
+HMPV,24-59 months,Eligible,474
+HMPV,24-59 months,Small denominator,1
+HMPV,3-5 months,Eligible,346
+HMPV,3-5 months,Small denominator,129
+HMPV,5-11 years,Eligible,473
+HMPV,5-11 years,Small denominator,2
+HMPV,5-17 years,Eligible,475
+HMPV,6-11 months,Eligible,468
+HMPV,6-11 months,Small denominator,7
+HMPV,All,Eligible,475
+Influenza,0-11 months,Eligible,475
+Influenza,0-2 months,Eligible,428
+Influenza,0-2 months,Small denominator,47
+Influenza,12-17 years,Eligible,407
+Influenza,12-17 years,Small denominator,68
+Influenza,12-23 months,Eligible,473
+Influenza,12-23 months,Small denominator,2
+Influenza,12-59 months,Eligible,475
+Influenza,24-59 months,Eligible,474
+Influenza,24-59 months,Small denominator,1
+Influenza,3-5 months,Eligible,346
+Influenza,3-5 months,Small denominator,129
+Influenza,5-11 years,Eligible,473
+Influenza,5-11 years,Small denominator,2
+Influenza,5-17 years,Eligible,475
+Influenza,6-11 months,Eligible,468
+Influenza,6-11 months,Small denominator,7
+Influenza,All,Eligible,475
+PIV,0-11 months,Eligible,475
+PIV,0-2 months,Eligible,428
+PIV,0-2 months,Small denominator,47
+PIV,12-17 years,Eligible,407
+PIV,12-17 years,Small denominator,68
+PIV,12-23 months,Eligible,473
+PIV,12-23 months,Small denominator,2
+PIV,12-59 months,Eligible,475
+PIV,24-59 months,Eligible,474
+PIV,24-59 months,Small denominator,1
+PIV,3-5 months,Eligible,346
+PIV,3-5 months,Small denominator,129
+PIV,5-11 years,Eligible,473
+PIV,5-11 years,Small denominator,2
+PIV,5-17 years,Eligible,475
+PIV,6-11 months,Eligible,468
+PIV,6-11 months,Small denominator,7
+PIV,All,Eligible,475
+RSV,0-11 months,Eligible,475
+RSV,0-2 months,Eligible,428
+RSV,0-2 months,Small denominator,47
+RSV,12-17 years,Eligible,407
+RSV,12-17 years,Small denominator,68
+RSV,12-23 months,Eligible,473
+RSV,12-23 months,Small denominator,2
+RSV,12-59 months,Eligible,475
+RSV,24-59 months,Eligible,474
+RSV,24-59 months,Small denominator,1
+RSV,3-5 months,Eligible,347
+RSV,3-5 months,Small denominator,128
+RSV,5-11 years,Eligible,473
+RSV,5-11 years,Small denominator,2
+RSV,5-17 years,Eligible,475
+RSV,6-11 months,Eligible,468
+RSV,6-11 months,Small denominator,7
+RSV,All,Eligible,475
+RV/EV,0-11 months,Eligible,475
+RV/EV,0-2 months,Eligible,428
+RV/EV,0-2 months,Small denominator,47
+RV/EV,12-17 years,Eligible,407
+RV/EV,12-17 years,Small denominator,68
+RV/EV,12-23 months,Eligible,473
+RV/EV,12-23 months,Small denominator,2
+RV/EV,12-59 months,Eligible,475
+RV/EV,24-59 months,Eligible,474
+RV/EV,24-59 months,Small denominator,1
+RV/EV,3-5 months,Eligible,346
+RV/EV,3-5 months,Small denominator,129
+RV/EV,5-11 years,Eligible,473
+RV/EV,5-11 years,Small denominator,2
+RV/EV,5-17 years,Eligible,475
+RV/EV,6-11 months,Eligible,468
+RV/EV,6-11 months,Small denominator,7
+RV/EV,All,Eligible,475
+SARS-CoV-2,0-11 months,Eligible,349
+SARS-CoV-2,0-11 months,Missing positivity,126
+SARS-CoV-2,0-2 months,Eligible,314
+SARS-CoV-2,0-2 months,Missing positivity,126
+SARS-CoV-2,0-2 months,Small denominator,35
+SARS-CoV-2,12-17 years,Eligible,339
+SARS-CoV-2,12-17 years,Missing positivity,126
+SARS-CoV-2,12-17 years,Small denominator,10
+SARS-CoV-2,12-23 months,Eligible,347
+SARS-CoV-2,12-23 months,Missing positivity,126
+SARS-CoV-2,12-23 months,Small denominator,2
+SARS-CoV-2,12-59 months,Eligible,349
+SARS-CoV-2,12-59 months,Missing positivity,126
+SARS-CoV-2,24-59 months,Eligible,348
+SARS-CoV-2,24-59 months,Missing positivity,126
+SARS-CoV-2,24-59 months,Small denominator,1
+SARS-CoV-2,3-5 months,Eligible,258
+SARS-CoV-2,3-5 months,Missing positivity,126
+SARS-CoV-2,3-5 months,Small denominator,91
+SARS-CoV-2,5-11 years,Eligible,349
+SARS-CoV-2,5-11 years,Missing positivity,126
+SARS-CoV-2,5-17 years,Eligible,349
+SARS-CoV-2,5-17 years,Missing positivity,126
+SARS-CoV-2,6-11 months,Eligible,345
+SARS-CoV-2,6-11 months,Missing positivity,126
+SARS-CoV-2,6-11 months,Small denominator,4
+SARS-CoV-2,All,Eligible,349
+SARS-CoV-2,All,Missing positivity,126

@@ -1,0 +1,37 @@
+pathogen,age_group,seasons,complete_calendar_seasons,complete_eligible_seasons
+Adenovirus,All,10,8,8
+Adenovirus,0-11 months,10,8,8
+Adenovirus,12-59 months,10,8,8
+Adenovirus,5-17 years,10,8,8
+EV-D68,All,10,8,5
+EV-D68,0-11 months,10,8,5
+EV-D68,12-59 months,10,8,5
+EV-D68,5-17 years,10,8,4
+HCOV,All,10,8,8
+HCOV,0-11 months,10,8,8
+HCOV,12-59 months,10,8,8
+HCOV,5-17 years,10,8,8
+HMPV,All,10,8,8
+HMPV,0-11 months,10,8,8
+HMPV,12-59 months,10,8,8
+HMPV,5-17 years,10,8,8
+Influenza,All,10,8,8
+Influenza,0-11 months,10,8,8
+Influenza,12-59 months,10,8,8
+Influenza,5-17 years,10,8,8
+PIV,All,10,8,8
+PIV,0-11 months,10,8,8
+PIV,12-59 months,10,8,8
+PIV,5-17 years,10,8,8
+RSV,All,10,8,8
+RSV,0-11 months,10,8,8
+RSV,12-59 months,10,8,8
+RSV,5-17 years,10,8,8
+RV/EV,All,10,8,8
+RV/EV,0-11 months,10,8,8
+RV/EV,12-59 months,10,8,8
+RV/EV,5-17 years,10,8,8
+SARS-CoV-2,All,10,8,6
+SARS-CoV-2,0-11 months,10,8,6
+SARS-CoV-2,12-59 months,10,8,6
+SARS-CoV-2,5-17 years,10,8,6

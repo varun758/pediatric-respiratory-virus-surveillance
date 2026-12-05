@@ -1,0 +1,100 @@
+age_group,pathogen,rows,weeks,missing_positivity,small_denominator_missing,other_footnote,small_denominator
+--- 0-2 months,Adenovirus,475,475,0,0,0,47
+--- 0-2 months,EV-D68,475,475,0,0,0,252
+--- 0-2 months,HCOV,475,475,0,0,0,72
+--- 0-2 months,HMPV,475,475,0,0,0,47
+--- 0-2 months,Influenza,475,475,0,0,0,47
+--- 0-2 months,PIV,475,475,0,0,0,47
+--- 0-2 months,RSV,475,475,0,0,0,47
+--- 0-2 months,RV/EV,475,475,0,0,0,47
+--- 0-2 months,SARS-CoV-2,475,475,126,0,0,35
+--- 12-17 years,Adenovirus,475,475,0,0,0,68
+--- 12-17 years,EV-D68,475,475,0,0,0,252
+--- 12-17 years,HCOV,475,475,0,0,0,107
+--- 12-17 years,HMPV,475,475,0,0,0,68
+--- 12-17 years,Influenza,475,475,0,0,0,68
+--- 12-17 years,PIV,475,475,0,0,0,68
+--- 12-17 years,RSV,475,475,0,0,0,68
+--- 12-17 years,RV/EV,475,475,0,0,0,68
+--- 12-17 years,SARS-CoV-2,475,475,126,0,0,10
+--- 12-23 months,Adenovirus,475,475,0,0,0,2
+--- 12-23 months,EV-D68,475,475,0,0,0,98
+--- 12-23 months,HCOV,475,475,0,0,0,6
+--- 12-23 months,HMPV,475,475,0,0,0,2
+--- 12-23 months,Influenza,475,475,0,0,0,2
+--- 12-23 months,PIV,475,475,0,0,0,2
+--- 12-23 months,RSV,475,475,0,0,0,2
+--- 12-23 months,RV/EV,475,475,0,0,0,2
+--- 12-23 months,SARS-CoV-2,475,475,126,0,0,2
+--- 24-59 months,Adenovirus,475,475,0,0,0,1
+--- 24-59 months,EV-D68,475,475,0,0,0,77
+--- 24-59 months,HCOV,475,475,0,0,0,4
+--- 24-59 months,HMPV,475,475,0,0,0,1
+--- 24-59 months,Influenza,475,475,0,0,0,1
+--- 24-59 months,PIV,475,475,0,0,0,1
+--- 24-59 months,RSV,475,475,0,0,0,1
+--- 24-59 months,RV/EV,475,475,0,0,0,1
+--- 24-59 months,SARS-CoV-2,475,475,126,0,0,1
+--- 3-5 months,Adenovirus,475,475,0,0,0,129
+--- 3-5 months,EV-D68,475,475,0,0,0,311
+--- 3-5 months,HCOV,475,475,0,0,0,159
+--- 3-5 months,HMPV,475,475,0,0,0,129
+--- 3-5 months,Influenza,475,475,0,0,0,129
+--- 3-5 months,PIV,475,475,0,0,0,129
+--- 3-5 months,RSV,475,475,0,0,0,128
+--- 3-5 months,RV/EV,475,475,0,0,0,129
+--- 3-5 months,SARS-CoV-2,475,475,126,0,0,91
+--- 5-11 years,Adenovirus,475,475,0,0,0,2
+--- 5-11 years,EV-D68,475,475,0,0,0,99
+--- 5-11 years,HCOV,475,475,0,0,0,9
+--- 5-11 years,HMPV,475,475,0,0,0,2
+--- 5-11 years,Influenza,475,475,0,0,0,2
+--- 5-11 years,PIV,475,475,0,0,0,2
+--- 5-11 years,RSV,475,475,0,0,0,2
+--- 5-11 years,RV/EV,475,475,0,0,0,2
+--- 5-11 years,SARS-CoV-2,475,475,126,0,0,0
+--- 6-11 months,Adenovirus,475,475,0,0,0,7
+--- 6-11 months,EV-D68,475,475,0,0,0,149
+--- 6-11 months,HCOV,475,475,0,0,0,22
+--- 6-11 months,HMPV,475,475,0,0,0,7
+--- 6-11 months,Influenza,475,475,0,0,0,7
+--- 6-11 months,PIV,475,475,0,0,0,7
+--- 6-11 months,RSV,475,475,0,0,0,7
+--- 6-11 months,RV/EV,475,475,0,0,0,7
+--- 6-11 months,SARS-CoV-2,475,475,126,0,0,4
+0-11 months,Adenovirus,475,475,0,0,0,0
+0-11 months,EV-D68,475,475,0,0,0,73
+0-11 months,HCOV,475,475,0,0,0,0
+0-11 months,HMPV,475,475,0,0,0,0
+0-11 months,Influenza,475,475,0,0,0,0
+0-11 months,PIV,475,475,0,0,0,0
+0-11 months,RSV,475,475,0,0,0,0
+0-11 months,RV/EV,475,475,0,0,0,0
+0-11 months,SARS-CoV-2,475,475,126,0,0,0
+12-59 months,Adenovirus,475,475,0,0,0,0
+12-59 months,EV-D68,475,475,0,0,0,48
+12-59 months,HCOV,475,475,0,0,0,0
+12-59 months,HMPV,475,475,0,0,0,0
+12-59 months,Influenza,475,475,0,0,0,0
+12-59 months,PIV,475,475,0,0,0,0
+12-59 months,RSV,475,475,0,0,0,0
+12-59 months,RV/EV,475,475,0,0,0,0
+12-59 months,SARS-CoV-2,475,475,126,0,0,0
+5-17 years,Adenovirus,475,475,0,0,0,0
+5-17 years,EV-D68,475,475,0,0,0,74
+5-17 years,HCOV,475,475,0,0,0,1
+5-17 years,HMPV,475,475,0,0,0,0
+5-17 years,Influenza,475,475,0,0,0,0
+5-17 years,PIV,475,475,0,0,0,0
+5-17 years,RSV,475,475,0,0,0,0
+5-17 years,RV/EV,475,475,0,0,0,0
+5-17 years,SARS-CoV-2,475,475,126,0,0,0
+All,Adenovirus,475,475,0,0,0,0
+All,EV-D68,475,475,0,0,0,5
+All,HCOV,475,475,0,0,0,0
+All,HMPV,475,475,0,0,0,0
+All,Influenza,475,475,0,0,0,0
+All,PIV,475,475,0,0,0,0
+All,RSV,475,475,0,0,0,0
+All,RV/EV,475,475,0,0,0,0
+All,SARS-CoV-2,475,475,126,0,0,0

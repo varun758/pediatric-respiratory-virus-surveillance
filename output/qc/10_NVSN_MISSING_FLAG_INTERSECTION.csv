@@ -1,0 +1,4 @@
+small_denominator,missing_positivity,n
+FALSE,FALSE,42143
+FALSE,TRUE,1386
+TRUE,FALSE,3496

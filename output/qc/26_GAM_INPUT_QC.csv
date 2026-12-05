@@ -1,0 +1,37 @@
+pathogen,age_group,rows,eligible,missing,flagged
+Adenovirus,0-11 months,475,475,0,0
+Adenovirus,12-59 months,475,475,0,0
+Adenovirus,5-17 years,475,475,0,0
+Adenovirus,All,475,475,0,0
+EV-D68,0-11 months,475,402,0,73
+EV-D68,12-59 months,475,427,0,48
+EV-D68,5-17 years,475,401,0,74
+EV-D68,All,475,470,0,5
+HCOV,0-11 months,475,475,0,0
+HCOV,12-59 months,475,475,0,0
+HCOV,5-17 years,475,474,0,1
+HCOV,All,475,475,0,0
+HMPV,0-11 months,475,475,0,0
+HMPV,12-59 months,475,475,0,0
+HMPV,5-17 years,475,475,0,0
+HMPV,All,475,475,0,0
+Influenza,0-11 months,475,475,0,0
+Influenza,12-59 months,475,475,0,0
+Influenza,5-17 years,475,475,0,0
+Influenza,All,475,475,0,0
+PIV,0-11 months,475,475,0,0
+PIV,12-59 months,475,475,0,0
+PIV,5-17 years,475,475,0,0
+PIV,All,475,475,0,0
+RSV,0-11 months,475,475,0,0
+RSV,12-59 months,475,475,0,0
+RSV,5-17 years,475,475,0,0
+RSV,All,475,475,0,0
+RV/EV,0-11 months,475,475,0,0
+RV/EV,12-59 months,475,475,0,0
+RV/EV,5-17 years,475,475,0,0
+RV/EV,All,475,475,0,0
+SARS-CoV-2,0-11 months,475,349,126,0
+SARS-CoV-2,12-59 months,475,349,126,0
+SARS-CoV-2,5-17 years,475,349,126,0
+SARS-CoV-2,All,475,349,126,0
