@@ -1,0 +1,294 @@
+---
+title: "Pediatric respiratory virus surveillance"
+subtitle: "Public CDC NVSN data | Independent research portfolio"
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 2
+    number-sections: true
+    embed-resources: true
+    code-fold: true
+execute:
+  echo: false
+  warning: false
+  message: false
+  error: false
+---
+
+```{r}
+#| label: setup
+# Report is a presentation layer: read saved results, do not retrain models.
+library(dplyr)
+library(readr)
+library(ggplot2)
+library(knitr)
+root <- Sys.getenv('NVSN_REPO_ROOT')
+if(!nzchar(root)) stop('Run Script 15 from repository root to render this template.')
+mon <- file.path(root,'output','surveillance_monitoring')
+comp <- file.path(root,'output','comparative_validation')
+read <- function(dir,name) read_csv(file.path(dir,name),show_col_types=FALSE)
+# Compare upstream checksums rather than assuming older outputs match the data.
+fp <- read(mon,'00_INPUT_FINGERPRINT.csv')
+stopifnot(all(file.exists(file.path(root,fp$file))),identical(as.character(fp$md5),unname(tools::md5sum(file.path(root,fp$file)))))
+historical <- file.path(root,'data','processed','NVSN_HISTORICAL_COMPLETE.csv')
+hash <- unname(tools::md5sum(historical))
+matched <- function(dir) {
+  path <- file.path(dir,'00_INPUT_FINGERPRINT.csv')
+  if(!file.exists(path)) return(FALSE)
+  x <- read_csv(path,show_col_types=FALSE)
+  nrow(x)==1L && 'md5' %in% names(x) && isTRUE(x$md5==hash)
+}
+settings <- read(mon,'01_SETTINGS.csv')
+setting <- function(key) settings$value[match(key,settings$setting)]
+stale_days <- as.numeric(setting('stale_days'))
+stopifnot(length(stale_days)==1L,is.finite(stale_days),stale_days>=0)
+render_date <- Sys.Date()
+latest <- read(mon,'05_LATEST_MONITORING.csv') |> mutate(week_date=as.Date(week_date))
+stopifnot(nrow(latest)==36L,anyDuplicated(latest[c('pathogen','age_group')])==0L,
+          length(unique(latest$week_date))==1L,!anyNA(latest$week_date))
+snapshot <- unique(latest$week_date)
+stopifnot(snapshot<=render_date)
+age_days <- as.integer(render_date-snapshot)
+stale <- age_days>stale_days
+fresh <- read(mon,'02_DATA_FRESHNESS.csv') |> mutate(latest_week=as.Date(latest_week),age_days=as.integer(render_date-latest_week),freshness=if_else(age_days>stale_days,'Stale snapshot','Within configured lag'))
+recent <- read(mon,'04_MONITORING_HISTORY.csv') |> mutate(week_date=as.Date(week_date))
+alerts <- read(mon,'06_EXPLORATORY_FLAGS.csv')
+enroll <- read(mon,'07_ENROLLMENT_MONITORING.csv') |> mutate(week_date=as.Date(week_date))
+source_qc <- read(mon,'03_SOURCE_COMPARISON.csv')
+qc <- read(mon,'12_QC_SUMMARY.csv')
+all_age <- filter(latest,age_group=='All')
+comparison_ok <- matched(comp)
+fmt <- function(x,d=2) formatC(x,format='f',digits=d)
+tab <- function(x,caption=NULL) kable(x,digits=3,caption=caption)
+report_theme <- theme_minimal(base_size=12)+theme(panel.grid.minor=element_blank(),legend.position='bottom',plot.title.position='plot')
+# Optional upstream images are only displayed when their input fingerprint
+# matches the current historical dataset. Missing results are disclosed.
+show_image <- function(dir,name) {
+  if(!matched(dir) || !file.exists(file.path(dir,name))) {
+    cat('Section unavailable: missing output or unmatched historical snapshot.\n')
+  } else {
+    # Return the knitr image object for the top-level chunk to render.
+    knitr::include_graphics(file.path(dir,name))
+  }
+}
+```
+
+# Executive summary
+
+**Surveillance week ending:** `r snapshot`  
+**Report rendered:** `r render_date`  
+**Data age:** `r age_days` days (project threshold: `r stale_days` days)
+
+```{r}
+#| results: asis
+if(stale) cat('::: {.callout-warning}\n## Historical snapshot — stale data\nThese observations and any matching forecasts are not live surveillance. Do not use them as current clinical alerts.\n:::\n') else cat('::: {.callout-note}\n## Reporting age\nThe snapshot is within the configured reporting lag. This is not a guarantee of complete or real-time reporting.\n:::\n')
+cat(sprintf('The latest snapshot contains **%d** pathogen–age series, of which **%d** have eligible observations. **%d** series exceed their historical 90th percentile under the exploratory monitoring rules. **%d** of these are persistent elevations. The overall and age-specific series overlap; these are not independent outbreaks.\n',nrow(latest),sum(latest$eligible %in% TRUE),nrow(alerts),sum(alerts$monitoring_flag=='Persistent elevation',na.rm=TRUE)))
+```
+
+# Data provenance and quality
+
+Source datasets: [CDC NVSN weekly pathogen detections](https://data.cdc.gov/d/r229-z6ma) and [CDC NVSN historical positivity](https://data.cdc.gov/d/kipu-qxy8). This is an independent portfolio project, not an official CDC report.
+
+```{r}
+tab(fresh |> select(source,latest_week,age_days,freshness),'Source freshness at render time')
+```
+
+```{r}
+tab(qc,'Monitoring quality checks from Script 14')
+```
+
+Cross-source agreement is a diagnostic, not a reason to merge the two datasets. Differences are calculated as rolling weekly minus historical positivity.
+
+```{r}
+v <- source_qc$difference_pp
+finite <- is.finite(v)
+tab(tibble(overlap_rows=length(v),comparable=sum(finite),missing_pairs=sum(!finite),
+           mean_absolute_difference_pp=if(any(finite)) mean(abs(v[finite])) else NA_real_,
+           max_absolute_difference_pp=if(any(finite)) max(abs(v[finite])) else NA_real_))
+```
+
+# Respiratory virus monitoring
+
+```{r}
+tab(all_age |> select(pathogen,observed,change_1w_pp,mean4,reference_median,reference_p90,robust_z,activity,trend,monitoring_flag),'Overall population: latest observations (%); changes in percentage points')
+```
+
+```{r}
+#| fig-width: 10
+#| fig-height: 7
+#| fig-cap: "Observed positivity and historical 10th–90th percentile bands. Separate vertical scales by pathogen."
+ggplot(filter(recent,age_group=='All'),aes(week_date))+
+  geom_ribbon(aes(ymin=reference_p10,ymax=reference_p90),fill='#B9D7E8',alpha=.7)+
+  geom_line(aes(y=reference_median),linetype=2,colour='#64748B')+
+  geom_line(aes(y=observed),colour='#0072B2',linewidth=.8)+
+  facet_wrap(~pathogen,scales='free_y',ncol=3)+labs(x=NULL,y='Positivity (%)')+report_theme
+```
+
+Weekly changes and four-week trends measure different time windows. Elevated activity can be decreasing and still remain above its historical reference.
+
+## Age-specific activity
+
+```{r}
+#| fig-width: 10
+#| fig-height: 5
+#| fig-cap: "Activity relative to each series' own historical reference."
+ggplot(latest,aes(factor(age_group,levels=c('All','0-11 months','12-59 months','5-17 years')),pathogen,fill=activity))+
+  geom_tile(colour='white')+scale_fill_manual(values=c('Very elevated'='#A63603','Elevated'='#E6550D','Above typical'='#FDAE6B','Typical'='#D9E5EC','Below typical'='#6BAED6','Unavailable'='#BDBDBD','Insufficient reference'='#F0F0F0'))+
+  labs(x=NULL,y=NULL,fill='Activity')+report_theme
+```
+
+```{r}
+tab(latest |> count(age_group,activity),'Activity counts (nine pathogens per age classification)')
+```
+
+## Exploratory flags
+
+```{r}
+# Recompute display scope so an older saved monitoring run cannot look current.
+if(nrow(alerts)) tab(alerts |> mutate(alert_scope=if(stale) 'Historical snapshot only' else 'Exploratory snapshot flag') |> select(pathogen,age_group,observed,reference_p90,trend,monitoring_flag,alert_scope)) else cat('No elevated series under the configured rules.')
+```
+
+# Enrollment monitoring
+
+```{r}
+#| fig-width: 9
+#| fig-height: 4
+#| fig-cap: "Weekly enrollment and the preceding eight-week mean."
+ggplot(enroll,aes(week_date))+geom_line(aes(y=enrollment),colour='#0072B2')+geom_line(aes(y=prior_mean8),colour='#D55E00',linetype=2)+labs(x=NULL,y='Enrolled participants')+report_theme
+```
+
+```{r}
+tab(tail(enroll,8),'Recent weekly enrollment')
+```
+
+Enrollment is a surveillance volume measure, **not** a pathogen-specific testing denominator. Do not calculate infection counts from these positivity percentages.
+
+# Historical epidemiology and statistical modeling
+
+The following archived diagnostics are presented only when their recorded historical input checksum matches this report. They describe historical patterns, not causal effects or prospective predictive accuracy.
+
+## Historical positivity
+
+```{r}
+#| fig-width: 10
+#| fig-height: 7
+h <- read_csv(historical,show_col_types=FALSE) |> filter(age_group=='All') |> mutate(week_date=as.Date(week_date),eligible_pct=if_else(!is.na(small_denominator)&!small_denominator,positivity,NA_real_))
+ggplot(h,aes(week_date,eligible_pct))+geom_line(colour='#0072B2',linewidth=.4)+facet_wrap(~pathogen,ncol=3,scales='free_y')+labs(x=NULL,y='Eligible positivity (%)')+report_theme
+```
+
+## Generalized additive models
+
+```{r}
+#| out-width: "100%"
+show_image(file.path(root,'output','gam_refinement'),'06A_01_MEAN_STRUCTURE_COMPARISON.png')
+```
+
+GAMs describe nonlinear long-term and cyclic seasonal patterns. Serial dependence and sparse denominators limit formal inference.
+
+## Interrupted time series and age interactions
+
+```{r}
+#| out-width: "100%"
+show_image(file.path(root,'output','interrupted_time_series'),'07_02_ITS_CONTRASTS.png')
+```
+
+```{r}
+#| out-width: "100%"
+show_image(file.path(root,'output','age_interaction_v1_1'),'08_03_PAIRWISE_HEATMAP.png')
+```
+
+Segmented models compare modeled trajectories across predefined epidemiological periods. They do not estimate vaccine effectiveness or establish causal intervention effects.
+
+## Multipathogen associations and change points
+
+```{r}
+#| out-width: "100%"
+show_image(file.path(root,'output','multipathogen'),'09_03_ADJUSTED_CORRELATIONS.png')
+```
+
+```{r}
+#| out-width: "100%"
+show_image(file.path(root,'output','changepoint'),'10_04_SENSITIVITY.png')
+```
+
+Adjusted correlations are ecological associations, not patient-level coinfections or evidence of viral interference. Change points are exploratory and sensitive to model specifications.
+
+# Forecasting validation
+
+Five statistical methods and six ML configurations were evaluated with rolling origins and horizons of 1, 2, 4 and 8 weeks. Development outcomes (2024–2025) selected models; retrospective evaluation uses eligible 2026 origins and matched targets. MAE is measured in percentage points. Skill is one minus candidate MAE divided by reference MAE; positive values favor the candidate.
+
+```{r}
+if(comparison_ok) {
+  hs <- read(comp,'14_HORIZON_SUMMARY.csv')
+  tab(hs |> mutate(mean_skill_pct=100*mean_skill) |> select(-mean_skill),'Development-selected ML versus statistical forecasting')
+} else cat('Forecast evaluation withheld: comparison output missing or historical fingerprint differs.')
+```
+
+```{r}
+#| fig-width: 8
+#| fig-height: 4
+if(comparison_ok) {
+  ps <- read(comp,'13_PAIRED_STRATEGY_COMPARISON.csv')
+  print(ggplot(ps,aes(factor(horizon),pathogen,fill=100*skill))+geom_tile(colour='white')+geom_text(aes(label=ifelse(is.finite(skill),sprintf('%.1f',100*skill),'NA')),size=3)+scale_fill_gradient2(low='#D55E00',mid='white',high='#0072B2',midpoint=0,na.value='grey80')+labs(x='Horizon (weeks)',y=NULL,fill='Skill (%)')+report_theme)
+}
+```
+
+## Model registry and uncertainty
+
+```{r}
+if(comparison_ok) tab(read(comp,'17_MODEL_REGISTRY.csv') |> select(pathogen,horizon,model_id,development_n,n,mae_pp,registry_status),'Provisional development-selected models')
+```
+
+```{r}
+if(comparison_ok) tab(read(comp,'16_INTERVAL_METRICS.csv') |> filter(split=='Retrospective2026',pathogen=='RSV') |> select(model_id,horizon,level,n_interval,coverage,mean_width_pp,mean_interval_score),'RSV interval performance (only models providing intervals)')
+```
+
+The retrospective sample is small and forecast errors may be serially dependent. These results do not establish statistical superiority. No intervals are invented for point-only ML or benchmark forecasts.
+
+## Incremental value of other pathogens
+
+```{r}
+if(comparison_ok) tab(read(comp,'15_INCREMENTAL_MULTIPATHOGEN.csv') |> filter(split=='Retrospective2026') |> group_by(algorithm,horizon) |> summarise(improved=sum(improvement_pp>0,na.rm=TRUE),comparisons=n(),mean_skill_pct=100*mean(skill,na.rm=TRUE),.groups='drop'))
+```
+
+# Provisional snapshot forecasts
+
+```{r}
+# Recompute target status at render time; past targets remain historical.
+forecast <- read(mon,'08_FORECAST_MONITORING.csv')
+forecast_status <- read(mon,'09_FORECAST_STATUS.csv')
+forecast_ok <- comparison_ok && nrow(forecast)>0L && all(as.Date(forecast$origin)==snapshot)
+if(forecast_ok) {
+  forecast <- forecast |> mutate(origin=as.Date(origin),target_date=as.Date(target_date),target_status=case_when(target_date<render_date~'Elapsed target; outcome not in snapshot',target_date==render_date~'Target today',TRUE~'Future target as of render date'))
+  cat(if(stale) 'Historical forecasts from a stale origin; not current predictions.\n\n' else 'Provisional forecasts from the matched snapshot.\n\n')
+  print(tab(forecast |> select(pathogen,origin,target_date,horizon,model_id,prediction,lower95,upper95,target_status)))
+} else cat('Forecasts withheld: no matching forecast snapshot. Saved status: ',forecast_status$status[1])
+```
+
+```{r}
+#| fig-width: 10
+#| fig-height: 7
+if(forecast_ok) print(ggplot(forecast,aes(target_date,prediction))+geom_point(colour='#0072B2',size=2)+geom_errorbar(aes(ymin=lower95,ymax=upper95),width=2,na.rm=TRUE)+facet_wrap(~pathogen,ncol=3,scales='free_y')+labs(x=NULL,y='Predicted positivity (%)',title=paste('Snapshot forecasts from',snapshot),subtitle='Independent horizon models; error bars only where available')+report_theme)
+```
+
+# Methods and limitations
+
+- Seasonal references use previous `r setting('reference_years')` seasons, a circular calendar window of ±`r setting('season_window_days')` days, and at least `r setting('min_reference_n')` observations across `r setting('min_reference_seasons')` seasons. The current season is excluded.
+- Empirical percentiles are descriptive thresholds, not confidence intervals. Persistent elevation means two consecutive eligible weeks above their respective 90th percentiles.
+- Robust Z-score uses the historical median and scaled MAD; a zero MAD produces an unavailable score. Trend compares nonoverlapping four-week averages with a `r setting('trend_pp')` percentage-point threshold.
+- Historical percentages lack pathogen-specific testing denominators. No pooled positivity, population incidence, severity or individual risk is estimated. Age classifications overlap with the overall series.
+- Forecasts use a frozen data snapshot, not reconstructed real-time releases. Development and retrospective periods have previously been explored. Prospective validation is needed before operational use.
+- All monitoring flags are exploratory and are not validated clinical or CDC alert thresholds.
+
+# Reproducibility
+
+```{r}
+tab(fp,'Processed input checksums')
+```
+
+```{r}
+#| code-fold: true
+#| echo: true
+sessionInfo()
+```
