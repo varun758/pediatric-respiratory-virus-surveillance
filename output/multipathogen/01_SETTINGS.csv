@@ -1,0 +1,2 @@
+min_pairs,min_era_pairs,lag_min,lag_max,bootstrap_replicates,primary_block,block_lengths
+52,26,-12,12,999,13,8;13;26

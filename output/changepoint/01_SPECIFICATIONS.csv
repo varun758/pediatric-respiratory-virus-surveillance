@@ -1,0 +1,13 @@
+spec,signal,cost,algorithm,min_weeks,penalty_mult,min_coverage
+Primary,seasonal2,mean,Optimal,26,3,0.8
+LowerPenalty,seasonal2,mean,Optimal,26,1.5,0.8
+HigherPenalty,seasonal2,mean,Optimal,26,6,0.8
+Min52,seasonal2,mean,Optimal,52,3,0.8
+Harmonic3,seasonal3,mean,Optimal,26,3,0.8
+IncludeFlags,seasonal_flags,mean,Optimal,26,3,0.8
+AR1,innovation,mean,Optimal,26,3,0.8
+Raw,raw,mean,Optimal,26,3,0.8
+Binary,seasonal2,mean,Binary,26,3,0.8
+Variance,seasonal2,variance,Optimal,26,3,0.8
+MeanVariance,seasonal2,meanvariance,Optimal,26,3,0.8
+Trend,seasonal2,trend,Optimal,26,3,0.8

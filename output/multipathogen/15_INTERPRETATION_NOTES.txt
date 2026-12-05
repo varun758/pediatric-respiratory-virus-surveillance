@@ -1,0 +1,8 @@
+All correlations are ecological, not patient-level coinfection or viral interference.
+Primary: adjusted all-age zero-lag Pearson; BH across estimable pairs.
+Broad-age zero-lag tests: separate BH family; not tests of differences between age groups.
+LagScan: all-age exploratory omnibus test and within-pair simultaneous basic band; BH across pairs.
+Block lengths 8, 13, 26 weeks; conditional on residual filters, no refitting; approximate under local stationarity.
+Era correlations and age-specific lag scans are descriptive only. No causal or forecasting claims.
+Missing values are never filled; lag scan bootstrap support is restricted to common zero-lag date range.
+Historical adjustment uses full series and MUST NOT be reused as a forecasting feature without refitting within training folds.

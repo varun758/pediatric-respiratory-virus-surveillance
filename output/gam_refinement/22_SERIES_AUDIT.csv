@@ -1,0 +1,37 @@
+pathogen,age_group,independent_ok,ar_candidates,reference_ar_ok
+Adenovirus,All,TRUE,4,TRUE
+EV-D68,All,TRUE,4,TRUE
+HCOV,All,TRUE,4,TRUE
+HMPV,All,TRUE,4,TRUE
+Influenza,All,TRUE,4,TRUE
+PIV,All,TRUE,4,TRUE
+RSV,All,TRUE,4,TRUE
+RV/EV,All,TRUE,4,TRUE
+SARS-CoV-2,All,TRUE,4,TRUE
+Adenovirus,0-11 months,TRUE,4,TRUE
+EV-D68,0-11 months,TRUE,4,TRUE
+HCOV,0-11 months,TRUE,4,TRUE
+HMPV,0-11 months,TRUE,4,TRUE
+Influenza,0-11 months,TRUE,4,TRUE
+PIV,0-11 months,TRUE,4,TRUE
+RSV,0-11 months,TRUE,4,TRUE
+RV/EV,0-11 months,TRUE,4,TRUE
+SARS-CoV-2,0-11 months,TRUE,4,TRUE
+Adenovirus,12-59 months,TRUE,4,TRUE
+EV-D68,12-59 months,TRUE,4,TRUE
+HCOV,12-59 months,TRUE,4,TRUE
+HMPV,12-59 months,TRUE,4,TRUE
+Influenza,12-59 months,TRUE,4,TRUE
+PIV,12-59 months,TRUE,4,TRUE
+RSV,12-59 months,TRUE,3,TRUE
+RV/EV,12-59 months,TRUE,4,TRUE
+SARS-CoV-2,12-59 months,TRUE,4,TRUE
+Adenovirus,5-17 years,TRUE,4,TRUE
+EV-D68,5-17 years,TRUE,4,TRUE
+HCOV,5-17 years,TRUE,4,TRUE
+HMPV,5-17 years,TRUE,4,TRUE
+Influenza,5-17 years,TRUE,4,TRUE
+PIV,5-17 years,TRUE,4,TRUE
+RSV,5-17 years,TRUE,4,TRUE
+RV/EV,5-17 years,TRUE,4,TRUE
+SARS-CoV-2,5-17 years,TRUE,4,TRUE

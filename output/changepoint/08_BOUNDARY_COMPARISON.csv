@@ -1,0 +1,109 @@
+pathogen,age_group,boundary,boundary_date,nearest_change,offset_weeks,within_4_weeks,reason
+Adenovirus,All,Disruption,2020-03-07,NA,NA,NA,No primary change detected or model unavailable
+Adenovirus,All,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+Adenovirus,All,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+Adenovirus,0-11 months,Disruption,2020-03-07,NA,NA,NA,No primary change detected or model unavailable
+Adenovirus,0-11 months,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+Adenovirus,0-11 months,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+Adenovirus,12-59 months,Disruption,2020-03-07,2022-11-19,141,FALSE,
+Adenovirus,12-59 months,Resurgence,2021-07-03,2022-11-19,72,FALSE,
+Adenovirus,12-59 months,Recent,2023-07-01,2023-08-12,6,FALSE,
+Adenovirus,5-17 years,Disruption,2020-03-07,2022-12-31,147,FALSE,
+Adenovirus,5-17 years,Resurgence,2021-07-03,2022-12-31,78,FALSE,
+Adenovirus,5-17 years,Recent,2023-07-01,2023-09-02,9,FALSE,
+EV-D68,All,Disruption,2020-03-07,NA,NA,NA,No primary change detected or model unavailable
+EV-D68,All,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+EV-D68,All,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+EV-D68,0-11 months,Disruption,2020-03-07,NA,NA,NA,No primary change detected or model unavailable
+EV-D68,0-11 months,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+EV-D68,0-11 months,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+EV-D68,12-59 months,Disruption,2020-03-07,NA,NA,NA,No primary change detected or model unavailable
+EV-D68,12-59 months,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+EV-D68,12-59 months,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+EV-D68,5-17 years,Disruption,2020-03-07,NA,NA,NA,No primary change detected or model unavailable
+EV-D68,5-17 years,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+EV-D68,5-17 years,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+HCOV,All,Disruption,2020-03-07,NA,NA,NA,No primary change detected or model unavailable
+HCOV,All,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+HCOV,All,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+HCOV,0-11 months,Disruption,2020-03-07,NA,NA,NA,No primary change detected or model unavailable
+HCOV,0-11 months,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+HCOV,0-11 months,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+HCOV,12-59 months,Disruption,2020-03-07,NA,NA,NA,No primary change detected or model unavailable
+HCOV,12-59 months,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+HCOV,12-59 months,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+HCOV,5-17 years,Disruption,2020-03-07,2021-03-13,53,FALSE,
+HCOV,5-17 years,Resurgence,2021-07-03,2021-03-13,-16,FALSE,
+HCOV,5-17 years,Recent,2023-07-01,2021-03-13,-120,FALSE,
+HMPV,All,Disruption,2020-03-07,NA,NA,NA,No primary change detected or model unavailable
+HMPV,All,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+HMPV,All,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+HMPV,0-11 months,Disruption,2020-03-07,NA,NA,NA,No primary change detected or model unavailable
+HMPV,0-11 months,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+HMPV,0-11 months,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+HMPV,12-59 months,Disruption,2020-03-07,NA,NA,NA,No primary change detected or model unavailable
+HMPV,12-59 months,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+HMPV,12-59 months,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+HMPV,5-17 years,Disruption,2020-03-07,NA,NA,NA,No primary change detected or model unavailable
+HMPV,5-17 years,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+HMPV,5-17 years,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+Influenza,All,Disruption,2020-03-07,NA,NA,NA,No primary change detected or model unavailable
+Influenza,All,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+Influenza,All,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+Influenza,0-11 months,Disruption,2020-03-07,NA,NA,NA,No primary change detected or model unavailable
+Influenza,0-11 months,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+Influenza,0-11 months,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+Influenza,12-59 months,Disruption,2020-03-07,NA,NA,NA,No primary change detected or model unavailable
+Influenza,12-59 months,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+Influenza,12-59 months,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+Influenza,5-17 years,Disruption,2020-03-07,NA,NA,NA,No primary change detected or model unavailable
+Influenza,5-17 years,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+Influenza,5-17 years,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+PIV,All,Disruption,2020-03-07,NA,NA,NA,No primary change detected or model unavailable
+PIV,All,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+PIV,All,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+PIV,0-11 months,Disruption,2020-03-07,NA,NA,NA,No primary change detected or model unavailable
+PIV,0-11 months,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+PIV,0-11 months,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+PIV,12-59 months,Disruption,2020-03-07,NA,NA,NA,No primary change detected or model unavailable
+PIV,12-59 months,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+PIV,12-59 months,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+PIV,5-17 years,Disruption,2020-03-07,NA,NA,NA,No primary change detected or model unavailable
+PIV,5-17 years,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+PIV,5-17 years,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+RSV,All,Disruption,2020-03-07,NA,NA,NA,No primary change detected or model unavailable
+RSV,All,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+RSV,All,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+RSV,0-11 months,Disruption,2020-03-07,NA,NA,NA,No primary change detected or model unavailable
+RSV,0-11 months,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+RSV,0-11 months,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+RSV,12-59 months,Disruption,2020-03-07,NA,NA,NA,No primary change detected or model unavailable
+RSV,12-59 months,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+RSV,12-59 months,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+RSV,5-17 years,Disruption,2020-03-07,NA,NA,NA,No primary change detected or model unavailable
+RSV,5-17 years,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+RSV,5-17 years,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+RV/EV,All,Disruption,2020-03-07,NA,NA,NA,No primary change detected or model unavailable
+RV/EV,All,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+RV/EV,All,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+RV/EV,0-11 months,Disruption,2020-03-07,NA,NA,NA,No primary change detected or model unavailable
+RV/EV,0-11 months,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+RV/EV,0-11 months,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+RV/EV,12-59 months,Disruption,2020-03-07,NA,NA,NA,No primary change detected or model unavailable
+RV/EV,12-59 months,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+RV/EV,12-59 months,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+RV/EV,5-17 years,Disruption,2020-03-07,NA,NA,NA,No primary change detected or model unavailable
+RV/EV,5-17 years,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+RV/EV,5-17 years,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+SARS-CoV-2,All,Disruption,2020-03-07,NA,NA,NA,No pre-pandemic baseline
+SARS-CoV-2,All,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+SARS-CoV-2,All,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+SARS-CoV-2,0-11 months,Disruption,2020-03-07,NA,NA,NA,No pre-pandemic baseline
+SARS-CoV-2,0-11 months,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+SARS-CoV-2,0-11 months,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+SARS-CoV-2,12-59 months,Disruption,2020-03-07,NA,NA,NA,No pre-pandemic baseline
+SARS-CoV-2,12-59 months,Resurgence,2021-07-03,NA,NA,NA,No primary change detected or model unavailable
+SARS-CoV-2,12-59 months,Recent,2023-07-01,NA,NA,NA,No primary change detected or model unavailable
+SARS-CoV-2,5-17 years,Disruption,2020-03-07,NA,NA,NA,No pre-pandemic baseline
+SARS-CoV-2,5-17 years,Resurgence,2021-07-03,2022-09-10,62,FALSE,
+SARS-CoV-2,5-17 years,Recent,2023-07-01,2022-09-10,-42,FALSE,

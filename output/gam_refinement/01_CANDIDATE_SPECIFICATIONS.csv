@@ -1,0 +1,6 @@
+model,k_time,k_season,era_specific,complexity
+A12,12,12,FALSE,1
+A24,24,12,FALSE,2
+A36,36,12,FALSE,4
+A24S18,24,18,FALSE,3
+B24,24,12,TRUE,5

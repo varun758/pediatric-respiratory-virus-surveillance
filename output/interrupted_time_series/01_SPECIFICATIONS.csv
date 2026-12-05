@@ -1,0 +1,10 @@
+spec,harmonics,bandwidth,shift,era_season,include_flags
+Primary,2,8,0,FALSE,FALSE
+HAC4,2,4,0,FALSE,FALSE
+HAC12,2,12,0,FALSE,FALSE
+Harmonic3,3,8,0,FALSE,FALSE
+EraSeason,2,8,0,TRUE,FALSE
+Earlier4wk,2,8,-4,FALSE,FALSE
+Later4wk,2,8,4,FALSE,FALSE
+IncludeFlags,2,8,0,FALSE,TRUE
+RSV_Oct2023,2,8,0,FALSE,FALSE

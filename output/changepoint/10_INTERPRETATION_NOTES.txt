@@ -1,0 +1,8 @@
+Exploratory retrospective segmentation; no calibrated change-point p-values or confidence intervals.
+Exact optimal partitioning, not PELT; greedy binary segmentation is a sensitivity.
+Seasonal filter estimated on full history; may absorb structural changes. Not for prospective forecasting.
+Penalties, minimum coverage and autocorrelation inflation are heuristic; agreement is not statistical replication.
+Variance-only cost fixes global standardized center; mean changes may also drive variance results.
+Boundaries compared after detection, not causal tests. Report dates as first week of new segment.
+Weekly positivity is not incidence; unweighted observations, no testing denominators.
+No imputation; missing weeks preserved, splits require adjacent observed weeks.

@@ -1,0 +1,1729 @@
+age_group,virus_a,virus_b,method,metric,n,r
+All,Adenovirus,EV-D68,raw,pearson,470,-0.13642028990976188
+All,Adenovirus,EV-D68,raw,spearman,470,-0.19063962876330148
+All,Adenovirus,EV-D68,seasonal,pearson,470,-0.00881675814797258
+All,Adenovirus,EV-D68,seasonal,spearman,470,-0.018828055869850344
+All,Adenovirus,EV-D68,adjusted,pearson,470,-0.13962585316326387
+All,Adenovirus,EV-D68,adjusted,spearman,470,-0.11371271726859289
+All,Adenovirus,EV-D68,adjusted_flags,pearson,475,-0.1429232433818084
+All,Adenovirus,EV-D68,adjusted_flags,spearman,475,-0.11678511244604434
+All,Adenovirus,EV-D68,innovation,pearson,464,-0.04612123865172783
+All,Adenovirus,EV-D68,innovation,spearman,464,-0.05963837909652432
+All,Adenovirus,EV-D68,first_difference,pearson,464,-0.0038359901657734237
+All,Adenovirus,EV-D68,first_difference,spearman,464,-0.0017040895206534492
+All,Adenovirus,HCOV,raw,pearson,475,0.10927387460829856
+All,Adenovirus,HCOV,raw,spearman,475,0.1559825502832064
+All,Adenovirus,HCOV,seasonal,pearson,475,-0.02946162866921949
+All,Adenovirus,HCOV,seasonal,spearman,475,-0.036368807349722025
+All,Adenovirus,HCOV,adjusted,pearson,475,-0.006978221173626922
+All,Adenovirus,HCOV,adjusted,spearman,475,0.0013696191334628452
+All,Adenovirus,HCOV,adjusted_flags,pearson,475,-0.006978221173626922
+All,Adenovirus,HCOV,adjusted_flags,spearman,475,0.0013696191334628452
+All,Adenovirus,HCOV,innovation,pearson,474,-0.01193045119500078
+All,Adenovirus,HCOV,innovation,spearman,474,-0.02085718752684962
+All,Adenovirus,HCOV,first_difference,pearson,474,-0.03981749583467544
+All,Adenovirus,HCOV,first_difference,spearman,474,-0.0628152718937901
+All,Adenovirus,HMPV,raw,pearson,475,0.4126260950861252
+All,Adenovirus,HMPV,raw,spearman,475,0.48868510565426593
+All,Adenovirus,HMPV,seasonal,pearson,475,0.31964906482440925
+All,Adenovirus,HMPV,seasonal,spearman,475,0.3444023312189632
+All,Adenovirus,HMPV,adjusted,pearson,475,0.16832061387126585
+All,Adenovirus,HMPV,adjusted,spearman,475,0.1196418074225026
+All,Adenovirus,HMPV,adjusted_flags,pearson,475,0.16832061387126585
+All,Adenovirus,HMPV,adjusted_flags,spearman,475,0.1196418074225026
+All,Adenovirus,HMPV,innovation,pearson,474,0.17303447445826028
+All,Adenovirus,HMPV,innovation,spearman,474,0.10052568196255353
+All,Adenovirus,HMPV,first_difference,pearson,474,0.13453955784382
+All,Adenovirus,HMPV,first_difference,spearman,474,0.08496496968671893
+All,Adenovirus,Influenza,raw,pearson,475,0.0387688506860405
+All,Adenovirus,Influenza,raw,spearman,475,0.2674241557748529
+All,Adenovirus,Influenza,seasonal,pearson,475,-0.06590214038376026
+All,Adenovirus,Influenza,seasonal,spearman,475,-0.009816088993892025
+All,Adenovirus,Influenza,adjusted,pearson,475,-0.09610144831246499
+All,Adenovirus,Influenza,adjusted,spearman,475,-0.09903873608070807
+All,Adenovirus,Influenza,adjusted_flags,pearson,475,-0.09610144831246499
+All,Adenovirus,Influenza,adjusted_flags,spearman,475,-0.09903873608070807
+All,Adenovirus,Influenza,innovation,pearson,474,-0.09033758783024566
+All,Adenovirus,Influenza,innovation,spearman,474,-0.10142250479947831
+All,Adenovirus,Influenza,first_difference,pearson,474,-0.07479178720943697
+All,Adenovirus,Influenza,first_difference,spearman,474,0.025006951989053235
+All,Adenovirus,PIV,raw,pearson,475,0.2209617263208386
+All,Adenovirus,PIV,raw,spearman,475,0.2533610886925212
+All,Adenovirus,PIV,seasonal,pearson,475,0.2549420189004249
+All,Adenovirus,PIV,seasonal,spearman,475,0.2315979822975159
+All,Adenovirus,PIV,adjusted,pearson,475,-0.019213880613418558
+All,Adenovirus,PIV,adjusted,spearman,475,0.002254519396032896
+All,Adenovirus,PIV,adjusted_flags,pearson,475,-0.019213880613418558
+All,Adenovirus,PIV,adjusted_flags,spearman,475,0.002254519396032896
+All,Adenovirus,PIV,innovation,pearson,474,0.013514698364909723
+All,Adenovirus,PIV,innovation,spearman,474,-0.0027314278148605656
+All,Adenovirus,PIV,first_difference,pearson,474,0.07066969314418697
+All,Adenovirus,PIV,first_difference,spearman,474,0.02455974845430064
+All,Adenovirus,RSV,raw,pearson,475,-0.0011162422357165178
+All,Adenovirus,RSV,raw,spearman,475,0.11338076751131713
+All,Adenovirus,RSV,seasonal,pearson,475,0.03899612984889985
+All,Adenovirus,RSV,seasonal,spearman,475,0.1002468942273778
+All,Adenovirus,RSV,adjusted,pearson,475,-0.048472435119429454
+All,Adenovirus,RSV,adjusted,spearman,475,-0.0441814140712914
+All,Adenovirus,RSV,adjusted_flags,pearson,475,-0.048472435119429454
+All,Adenovirus,RSV,adjusted_flags,spearman,475,-0.0441814140712914
+All,Adenovirus,RSV,innovation,pearson,474,0.05628523259466721
+All,Adenovirus,RSV,innovation,spearman,474,0.032108206931812905
+All,Adenovirus,RSV,first_difference,pearson,474,0.048669377443653454
+All,Adenovirus,RSV,first_difference,spearman,474,0.02378614238063523
+All,Adenovirus,RV/EV,raw,pearson,475,-0.03802065333746098
+All,Adenovirus,RV/EV,raw,spearman,475,-0.0708576905864016
+All,Adenovirus,RV/EV,seasonal,pearson,475,0.14334078104395648
+All,Adenovirus,RV/EV,seasonal,spearman,475,0.08760893298025405
+All,Adenovirus,RV/EV,adjusted,pearson,475,-0.015318900722740189
+All,Adenovirus,RV/EV,adjusted,spearman,475,-0.01825371321080064
+All,Adenovirus,RV/EV,adjusted_flags,pearson,475,-0.015318900722740189
+All,Adenovirus,RV/EV,adjusted_flags,spearman,475,-0.01825371321080064
+All,Adenovirus,RV/EV,innovation,pearson,474,-0.07992146396610629
+All,Adenovirus,RV/EV,innovation,spearman,474,-0.07456311718896354
+All,Adenovirus,RV/EV,first_difference,pearson,474,-0.09453984420562261
+All,Adenovirus,RV/EV,first_difference,spearman,474,-0.08737857951342777
+All,Adenovirus,SARS-CoV-2,raw,pearson,349,-0.1746715222865887
+All,Adenovirus,SARS-CoV-2,raw,spearman,349,-0.20704178146065114
+All,Adenovirus,SARS-CoV-2,seasonal,pearson,349,-0.1566958417443296
+All,Adenovirus,SARS-CoV-2,seasonal,spearman,349,-0.1114943469730546
+All,Adenovirus,SARS-CoV-2,adjusted,pearson,349,-0.12196639097634776
+All,Adenovirus,SARS-CoV-2,adjusted,spearman,349,-0.10592742106228914
+All,Adenovirus,SARS-CoV-2,adjusted_flags,pearson,349,-0.12196639097634776
+All,Adenovirus,SARS-CoV-2,adjusted_flags,spearman,349,-0.10592742106228914
+All,Adenovirus,SARS-CoV-2,innovation,pearson,348,-0.12220714135316445
+All,Adenovirus,SARS-CoV-2,innovation,spearman,348,-0.08778591720299649
+All,Adenovirus,SARS-CoV-2,first_difference,pearson,348,-0.06568441128166458
+All,Adenovirus,SARS-CoV-2,first_difference,spearman,348,-0.08664257049555536
+All,EV-D68,HCOV,raw,pearson,470,-0.28135176321988953
+All,EV-D68,HCOV,raw,spearman,470,-0.33012916360731875
+All,EV-D68,HCOV,seasonal,pearson,470,-0.008939480640901616
+All,EV-D68,HCOV,seasonal,spearman,470,0.015888866642589365
+All,EV-D68,HCOV,adjusted,pearson,470,-0.2688580691438138
+All,EV-D68,HCOV,adjusted,spearman,470,-0.3418514073968339
+All,EV-D68,HCOV,adjusted_flags,pearson,475,-0.2662127655083648
+All,EV-D68,HCOV,adjusted_flags,spearman,475,-0.3394875125266628
+All,EV-D68,HCOV,innovation,pearson,464,-0.13471992874995378
+All,EV-D68,HCOV,innovation,spearman,464,-0.18386075721283782
+All,EV-D68,HCOV,first_difference,pearson,464,-0.07503994222570932
+All,EV-D68,HCOV,first_difference,spearman,464,-0.059233571777241666
+All,EV-D68,HMPV,raw,pearson,470,-0.19336175010986922
+All,EV-D68,HMPV,raw,spearman,470,-0.1908916341373801
+All,EV-D68,HMPV,seasonal,pearson,470,0.08951762728751483
+All,EV-D68,HMPV,seasonal,spearman,470,0.09125200393683605
+All,EV-D68,HMPV,adjusted,pearson,470,0.1138886433507152
+All,EV-D68,HMPV,adjusted,spearman,470,0.11304442301685388
+All,EV-D68,HMPV,adjusted_flags,pearson,475,0.10239192764220509
+All,EV-D68,HMPV,adjusted_flags,spearman,475,0.09806347589002287
+All,EV-D68,HMPV,innovation,pearson,464,0.08929334733422487
+All,EV-D68,HMPV,innovation,spearman,464,0.07320336731237251
+All,EV-D68,HMPV,first_difference,pearson,464,0.08863631727295444
+All,EV-D68,HMPV,first_difference,spearman,464,-0.023410165159645478
+All,EV-D68,Influenza,raw,pearson,470,-0.22798402621099742
+All,EV-D68,Influenza,raw,spearman,470,-0.22278582648635242
+All,EV-D68,Influenza,seasonal,pearson,470,0.02065588023892303
+All,EV-D68,Influenza,seasonal,spearman,470,0.09442715355684772
+All,EV-D68,Influenza,adjusted,pearson,470,-3.1748756922353016e-4
+All,EV-D68,Influenza,adjusted,spearman,470,-0.021989042262792097
+All,EV-D68,Influenza,adjusted_flags,pearson,475,0.0075107599759432035
+All,EV-D68,Influenza,adjusted_flags,spearman,475,-0.01684400875606738
+All,EV-D68,Influenza,innovation,pearson,464,-0.011523196863197721
+All,EV-D68,Influenza,innovation,spearman,464,-0.030288273267393327
+All,EV-D68,Influenza,first_difference,pearson,464,-0.02811683800333202
+All,EV-D68,Influenza,first_difference,spearman,464,-0.017649220684260856
+All,EV-D68,PIV,raw,pearson,470,0.07599103167981112
+All,EV-D68,PIV,raw,spearman,470,0.15971963927796085
+All,EV-D68,PIV,seasonal,pearson,470,0.0482286450059468
+All,EV-D68,PIV,seasonal,spearman,470,-0.028093734471395414
+All,EV-D68,PIV,adjusted,pearson,470,-0.1029924332327854
+All,EV-D68,PIV,adjusted,spearman,470,-0.10895837348598617
+All,EV-D68,PIV,adjusted_flags,pearson,475,-0.09019949143268628
+All,EV-D68,PIV,adjusted_flags,spearman,475,-0.10424008644097209
+All,EV-D68,PIV,innovation,pearson,464,-0.11900858613837571
+All,EV-D68,PIV,innovation,spearman,464,-0.13344945307601194
+All,EV-D68,PIV,first_difference,pearson,464,-0.07984835598355997
+All,EV-D68,PIV,first_difference,spearman,464,-0.040010313348898784
+All,EV-D68,RSV,raw,pearson,470,-0.12214490942281535
+All,EV-D68,RSV,raw,spearman,470,-0.12259628498266441
+All,EV-D68,RSV,seasonal,pearson,470,-0.04177908985586081
+All,EV-D68,RSV,seasonal,spearman,470,8.44787906252601e-4
+All,EV-D68,RSV,adjusted,pearson,470,-0.2538652502189557
+All,EV-D68,RSV,adjusted,spearman,470,-0.27491194830255056
+All,EV-D68,RSV,adjusted_flags,pearson,475,-0.2517567019740615
+All,EV-D68,RSV,adjusted_flags,spearman,475,-0.26902110077875246
+All,EV-D68,RSV,innovation,pearson,464,-0.03497460174703328
+All,EV-D68,RSV,innovation,spearman,464,-0.051226945225916955
+All,EV-D68,RSV,first_difference,pearson,464,0.008431488241878216
+All,EV-D68,RSV,first_difference,spearman,464,0.011596572769835736
+All,EV-D68,RV/EV,raw,pearson,470,0.41686703957038806
+All,EV-D68,RV/EV,raw,spearman,470,0.33113963432451843
+All,EV-D68,RV/EV,seasonal,pearson,470,0.23817317643881122
+All,EV-D68,RV/EV,seasonal,spearman,470,0.2157073857654554
+All,EV-D68,RV/EV,adjusted,pearson,470,0.2797620709936536
+All,EV-D68,RV/EV,adjusted,spearman,470,0.1937504894168925
+All,EV-D68,RV/EV,adjusted_flags,pearson,475,0.2678046823093822
+All,EV-D68,RV/EV,adjusted_flags,spearman,475,0.1780667230249861
+All,EV-D68,RV/EV,innovation,pearson,464,0.13175678004922461
+All,EV-D68,RV/EV,innovation,spearman,464,0.12312696852994806
+All,EV-D68,RV/EV,first_difference,pearson,464,0.12556409420466788
+All,EV-D68,RV/EV,first_difference,spearman,464,0.08960803117126008
+All,EV-D68,SARS-CoV-2,raw,pearson,347,0.22247676604633015
+All,EV-D68,SARS-CoV-2,raw,spearman,347,0.19409956763319872
+All,EV-D68,SARS-CoV-2,seasonal,pearson,347,0.19345111110495455
+All,EV-D68,SARS-CoV-2,seasonal,spearman,347,0.12275783948408264
+All,EV-D68,SARS-CoV-2,adjusted,pearson,347,0.14082019660108125
+All,EV-D68,SARS-CoV-2,adjusted,spearman,347,0.1726214444376153
+All,EV-D68,SARS-CoV-2,adjusted_flags,pearson,349,0.1399680687895331
+All,EV-D68,SARS-CoV-2,adjusted_flags,spearman,349,0.1681883495419707
+All,EV-D68,SARS-CoV-2,innovation,pearson,344,-0.034071996740698454
+All,EV-D68,SARS-CoV-2,innovation,spearman,344,0.06353857446488634
+All,EV-D68,SARS-CoV-2,first_difference,pearson,344,-0.05387256434473923
+All,EV-D68,SARS-CoV-2,first_difference,spearman,344,-0.046959785807898544
+All,HCOV,HMPV,raw,pearson,475,0.31064228887057
+All,HCOV,HMPV,raw,spearman,475,0.4190377561391579
+All,HCOV,HMPV,seasonal,pearson,475,-9.776454788585336e-4
+All,HCOV,HMPV,seasonal,spearman,475,0.024396956650748234
+All,HCOV,HMPV,adjusted,pearson,475,-0.021670062034708927
+All,HCOV,HMPV,adjusted,spearman,475,-0.029901970115161314
+All,HCOV,HMPV,adjusted_flags,pearson,475,-0.021670062034708927
+All,HCOV,HMPV,adjusted_flags,spearman,475,-0.029901970115161314
+All,HCOV,HMPV,innovation,pearson,474,0.0232986541183392
+All,HCOV,HMPV,innovation,spearman,474,-0.0041018461265428414
+All,HCOV,HMPV,first_difference,pearson,474,0.03648134939375048
+All,HCOV,HMPV,first_difference,spearman,474,0.04559303942746394
+All,HCOV,Influenza,raw,pearson,475,0.5235421336277774
+All,HCOV,Influenza,raw,spearman,475,0.5844089229253501
+All,HCOV,Influenza,seasonal,pearson,475,0.11774866099617048
+All,HCOV,Influenza,seasonal,spearman,475,0.029238770791461147
+All,HCOV,Influenza,adjusted,pearson,475,0.1137964254777035
+All,HCOV,Influenza,adjusted,spearman,475,0.09726456871889326
+All,HCOV,Influenza,adjusted_flags,pearson,475,0.1137964254777035
+All,HCOV,Influenza,adjusted_flags,spearman,475,0.09726456871889326
+All,HCOV,Influenza,innovation,pearson,474,0.09582903885489387
+All,HCOV,Influenza,innovation,spearman,474,0.06369983083863753
+All,HCOV,Influenza,first_difference,pearson,474,0.10937506169138193
+All,HCOV,Influenza,first_difference,spearman,474,0.09380856545667246
+All,HCOV,PIV,raw,pearson,475,-0.2189215150004031
+All,HCOV,PIV,raw,spearman,475,-0.14750753914150935
+All,HCOV,PIV,seasonal,pearson,475,0.16065978622263746
+All,HCOV,PIV,seasonal,spearman,475,0.172850032751275
+All,HCOV,PIV,adjusted,pearson,475,0.056932762713753485
+All,HCOV,PIV,adjusted,spearman,475,0.05253024594248091
+All,HCOV,PIV,adjusted_flags,pearson,475,0.056932762713753485
+All,HCOV,PIV,adjusted_flags,spearman,475,0.05253024594248091
+All,HCOV,PIV,innovation,pearson,474,0.021981604946317134
+All,HCOV,PIV,innovation,spearman,474,-0.005016247096720581
+All,HCOV,PIV,first_difference,pearson,474,-0.07019289117984336
+All,HCOV,PIV,first_difference,spearman,474,-0.08380115733733322
+All,HCOV,RSV,raw,pearson,475,0.27684430192549103
+All,HCOV,RSV,raw,spearman,475,0.38255175270335445
+All,HCOV,RSV,seasonal,pearson,475,0.26774803244009743
+All,HCOV,RSV,seasonal,spearman,475,0.2173778825320934
+All,HCOV,RSV,adjusted,pearson,475,0.1583012236391234
+All,HCOV,RSV,adjusted,spearman,475,0.18553457358959569
+All,HCOV,RSV,adjusted_flags,pearson,475,0.1583012236391234
+All,HCOV,RSV,adjusted_flags,spearman,475,0.18553457358959569
+All,HCOV,RSV,innovation,pearson,474,0.037257772365089585
+All,HCOV,RSV,innovation,spearman,474,0.054515030853285976
+All,HCOV,RSV,first_difference,pearson,474,-0.027899386926825094
+All,HCOV,RSV,first_difference,spearman,474,0.0027881455260451342
+All,HCOV,RV/EV,raw,pearson,475,-0.3913607014621587
+All,HCOV,RV/EV,raw,spearman,475,-0.42917684609504025
+All,HCOV,RV/EV,seasonal,pearson,475,-0.10612520453536171
+All,HCOV,RV/EV,seasonal,spearman,475,-0.12395165128009895
+All,HCOV,RV/EV,adjusted,pearson,475,0.027597891383499867
+All,HCOV,RV/EV,adjusted,spearman,475,-0.020531970283116572
+All,HCOV,RV/EV,adjusted_flags,pearson,475,0.027597891383499867
+All,HCOV,RV/EV,adjusted_flags,spearman,475,-0.020531970283116572
+All,HCOV,RV/EV,innovation,pearson,474,0.0016089281411278593
+All,HCOV,RV/EV,innovation,spearman,474,-0.036407638036939444
+All,HCOV,RV/EV,first_difference,pearson,474,-0.05019893045745987
+All,HCOV,RV/EV,first_difference,spearman,474,-0.04714967408737562
+All,HCOV,SARS-CoV-2,raw,pearson,349,-0.1589189408189982
+All,HCOV,SARS-CoV-2,raw,spearman,349,-0.2393553269637881
+All,HCOV,SARS-CoV-2,seasonal,pearson,349,-0.20288353982825552
+All,HCOV,SARS-CoV-2,seasonal,spearman,349,-0.16485722754668508
+All,HCOV,SARS-CoV-2,adjusted,pearson,349,-0.3316549404254118
+All,HCOV,SARS-CoV-2,adjusted,spearman,349,-0.23519894984967601
+All,HCOV,SARS-CoV-2,adjusted_flags,pearson,349,-0.3316549404254118
+All,HCOV,SARS-CoV-2,adjusted_flags,spearman,349,-0.23519894984967601
+All,HCOV,SARS-CoV-2,innovation,pearson,348,-0.19520814004638035
+All,HCOV,SARS-CoV-2,innovation,spearman,348,-0.1359797174647856
+All,HCOV,SARS-CoV-2,first_difference,pearson,348,-0.133773903134678
+All,HCOV,SARS-CoV-2,first_difference,spearman,348,-0.09041492245150348
+All,HMPV,Influenza,raw,pearson,475,0.18755390816193135
+All,HMPV,Influenza,raw,spearman,475,0.5569339061467691
+All,HMPV,Influenza,seasonal,pearson,475,-0.05890453206847317
+All,HMPV,Influenza,seasonal,spearman,475,0.028260263465812698
+All,HMPV,Influenza,adjusted,pearson,475,-0.14802301425480593
+All,HMPV,Influenza,adjusted,spearman,475,-0.08057810199362887
+All,HMPV,Influenza,adjusted_flags,pearson,475,-0.14802301425480593
+All,HMPV,Influenza,adjusted_flags,spearman,475,-0.08057810199362887
+All,HMPV,Influenza,innovation,pearson,474,-0.12138837522080184
+All,HMPV,Influenza,innovation,spearman,474,-0.11303207305066533
+All,HMPV,Influenza,first_difference,pearson,474,-0.0948214129353207
+All,HMPV,Influenza,first_difference,spearman,474,-0.10145285991023321
+All,HMPV,PIV,raw,pearson,475,0.10949002928933327
+All,HMPV,PIV,raw,spearman,475,0.1814554019243233
+All,HMPV,PIV,seasonal,pearson,475,0.19082488589792984
+All,HMPV,PIV,seasonal,spearman,475,0.14600820741354498
+All,HMPV,PIV,adjusted,pearson,475,0.1408357614112263
+All,HMPV,PIV,adjusted,spearman,475,0.10447835896517166
+All,HMPV,PIV,adjusted_flags,pearson,475,0.1408357614112263
+All,HMPV,PIV,adjusted_flags,spearman,475,0.10447835896517166
+All,HMPV,PIV,innovation,pearson,474,0.06253065095639701
+All,HMPV,PIV,innovation,spearman,474,0.05036422511842001
+All,HMPV,PIV,first_difference,pearson,474,0.011282663443222025
+All,HMPV,PIV,first_difference,spearman,474,0.003582368986531401
+All,HMPV,RSV,raw,pearson,475,-0.054638532688887714
+All,HMPV,RSV,raw,spearman,475,0.20543800827052525
+All,HMPV,RSV,seasonal,pearson,475,-0.004750025045968799
+All,HMPV,RSV,seasonal,spearman,475,0.031901197520980404
+All,HMPV,RSV,adjusted,pearson,475,-0.07040066938827234
+All,HMPV,RSV,adjusted,spearman,475,-0.04841321471959869
+All,HMPV,RSV,adjusted_flags,pearson,475,-0.07040066938827234
+All,HMPV,RSV,adjusted_flags,spearman,475,-0.04841321471959869
+All,HMPV,RSV,innovation,pearson,474,-0.06333451534074849
+All,HMPV,RSV,innovation,spearman,474,-0.07280586726537489
+All,HMPV,RSV,first_difference,pearson,474,-0.09226588201256909
+All,HMPV,RSV,first_difference,spearman,474,-0.08932312690816528
+All,HMPV,RV/EV,raw,pearson,475,-0.181999111632227
+All,HMPV,RV/EV,raw,spearman,475,-0.2405371923451303
+All,HMPV,RV/EV,seasonal,pearson,475,0.04381093452825242
+All,HMPV,RV/EV,seasonal,spearman,475,0.030154350880925315
+All,HMPV,RV/EV,adjusted,pearson,475,0.08839505972004628
+All,HMPV,RV/EV,adjusted,spearman,475,0.08488469871626196
+All,HMPV,RV/EV,adjusted_flags,pearson,475,0.08839505972004628
+All,HMPV,RV/EV,adjusted_flags,spearman,475,0.08488469871626196
+All,HMPV,RV/EV,innovation,pearson,474,0.04345066260135214
+All,HMPV,RV/EV,innovation,spearman,474,0.03499654212202437
+All,HMPV,RV/EV,first_difference,pearson,474,0.03372459280021777
+All,HMPV,RV/EV,first_difference,spearman,474,0.0025215234351042134
+All,HMPV,SARS-CoV-2,raw,pearson,349,-0.07199739260055668
+All,HMPV,SARS-CoV-2,raw,spearman,349,-0.26552619797431026
+All,HMPV,SARS-CoV-2,seasonal,pearson,349,0.07830078010274703
+All,HMPV,SARS-CoV-2,seasonal,spearman,349,0.09063785340240235
+All,HMPV,SARS-CoV-2,adjusted,pearson,349,-0.04896692944788075
+All,HMPV,SARS-CoV-2,adjusted,spearman,349,0.0649300605530227
+All,HMPV,SARS-CoV-2,adjusted_flags,pearson,349,-0.04896692944788075
+All,HMPV,SARS-CoV-2,adjusted_flags,spearman,349,0.0649300605530227
+All,HMPV,SARS-CoV-2,innovation,pearson,348,-0.0572402793241994
+All,HMPV,SARS-CoV-2,innovation,spearman,348,0.03389961295414818
+All,HMPV,SARS-CoV-2,first_difference,pearson,348,-0.10911787691713233
+All,HMPV,SARS-CoV-2,first_difference,spearman,348,-0.020857209384932747
+All,Influenza,PIV,raw,pearson,475,-0.34948383459686583
+All,Influenza,PIV,raw,spearman,475,-0.16670605993268506
+All,Influenza,PIV,seasonal,pearson,475,-0.005986632326427314
+All,Influenza,PIV,seasonal,spearman,475,-0.016187303702293702
+All,Influenza,PIV,adjusted,pearson,475,0.006445134586039122
+All,Influenza,PIV,adjusted,spearman,475,-0.024887721910882933
+All,Influenza,PIV,adjusted_flags,pearson,475,0.006445134586039122
+All,Influenza,PIV,adjusted_flags,spearman,475,-0.024887721910882933
+All,Influenza,PIV,innovation,pearson,474,0.01112351106198364
+All,Influenza,PIV,innovation,spearman,474,-0.0640324632063473
+All,Influenza,PIV,first_difference,pearson,474,-0.08249176813685694
+All,Influenza,PIV,first_difference,spearman,474,-0.12661027636564992
+All,Influenza,RSV,raw,pearson,475,0.39494151626532686
+All,Influenza,RSV,raw,spearman,475,0.5195228032946027
+All,Influenza,RSV,seasonal,pearson,475,0.30572626794474317
+All,Influenza,RSV,seasonal,spearman,475,0.2897577525347247
+All,Influenza,RSV,adjusted,pearson,475,0.09343218440948889
+All,Influenza,RSV,adjusted,spearman,475,0.01969129823814935
+All,Influenza,RSV,adjusted_flags,pearson,475,0.09343218440948889
+All,Influenza,RSV,adjusted_flags,spearman,475,0.01969129823814935
+All,Influenza,RSV,innovation,pearson,474,-0.023533848124728377
+All,Influenza,RSV,innovation,spearman,474,0.019794949948800874
+All,Influenza,RSV,first_difference,pearson,474,-0.013962596649116444
+All,Influenza,RSV,first_difference,spearman,474,0.0836654930033466
+All,Influenza,RV/EV,raw,pearson,475,-0.49018567259820056
+All,Influenza,RV/EV,raw,spearman,475,-0.45399894140308583
+All,Influenza,RV/EV,seasonal,pearson,475,-0.3006239587171601
+All,Influenza,RV/EV,seasonal,spearman,475,-0.22168212788113242
+All,Influenza,RV/EV,adjusted,pearson,475,-0.17814875803593194
+All,Influenza,RV/EV,adjusted,spearman,475,-0.13022825119388193
+All,Influenza,RV/EV,adjusted_flags,pearson,475,-0.17814875803593194
+All,Influenza,RV/EV,adjusted_flags,spearman,475,-0.13022825119388193
+All,Influenza,RV/EV,innovation,pearson,474,-0.07586504357944461
+All,Influenza,RV/EV,innovation,spearman,474,-0.06963898627130892
+All,Influenza,RV/EV,first_difference,pearson,474,-0.13228392166794062
+All,Influenza,RV/EV,first_difference,spearman,474,-0.14005082968896487
+All,Influenza,SARS-CoV-2,raw,pearson,349,-0.22450714599039368
+All,Influenza,SARS-CoV-2,raw,spearman,349,-0.35745913661189105
+All,Influenza,SARS-CoV-2,seasonal,pearson,349,-0.3477048445836185
+All,Influenza,SARS-CoV-2,seasonal,spearman,349,-0.32073228224201444
+All,Influenza,SARS-CoV-2,adjusted,pearson,349,-0.17407738245097173
+All,Influenza,SARS-CoV-2,adjusted,spearman,349,-0.1297912402783463
+All,Influenza,SARS-CoV-2,adjusted_flags,pearson,349,-0.17407738245097173
+All,Influenza,SARS-CoV-2,adjusted_flags,spearman,349,-0.1297912402783463
+All,Influenza,SARS-CoV-2,innovation,pearson,348,-0.0699890885924336
+All,Influenza,SARS-CoV-2,innovation,spearman,348,-0.03434836176785393
+All,Influenza,SARS-CoV-2,first_difference,pearson,348,-0.0571158501553985
+All,Influenza,SARS-CoV-2,first_difference,spearman,348,-0.06705902626314604
+All,PIV,RSV,raw,pearson,475,-0.0740092425270867
+All,PIV,RSV,raw,spearman,475,0.05843103197001435
+All,PIV,RSV,seasonal,pearson,475,0.1523164113770964
+All,PIV,RSV,seasonal,spearman,475,0.09083031480413616
+All,PIV,RSV,adjusted,pearson,475,0.004768702263878414
+All,PIV,RSV,adjusted,spearman,475,-0.06996668887408393
+All,PIV,RSV,adjusted_flags,pearson,475,0.004768702263878414
+All,PIV,RSV,adjusted_flags,spearman,475,-0.06996668887408393
+All,PIV,RSV,innovation,pearson,474,-0.05508707443973649
+All,PIV,RSV,innovation,spearman,474,-0.06377848171691038
+All,PIV,RSV,first_difference,pearson,474,-0.15210543457539655
+All,PIV,RSV,first_difference,spearman,474,-0.084521659975113
+All,PIV,RV/EV,raw,pearson,475,0.19829346515709156
+All,PIV,RV/EV,raw,spearman,475,0.2721911374837838
+All,PIV,RV/EV,seasonal,pearson,475,0.12962811378262368
+All,PIV,RV/EV,seasonal,spearman,475,0.013932896276431956
+All,PIV,RV/EV,adjusted,pearson,475,-0.11105745831065314
+All,PIV,RV/EV,adjusted,spearman,475,-0.10755082046142904
+All,PIV,RV/EV,adjusted_flags,pearson,475,-0.11105745831065314
+All,PIV,RV/EV,adjusted_flags,spearman,475,-0.10755082046142904
+All,PIV,RV/EV,innovation,pearson,474,-0.21884879878811056
+All,PIV,RV/EV,innovation,spearman,474,-0.17091247131933188
+All,PIV,RV/EV,first_difference,pearson,474,-0.2375851556301508
+All,PIV,RV/EV,first_difference,spearman,474,-0.17667116775199468
+All,PIV,SARS-CoV-2,raw,pearson,349,-0.2381578517849127
+All,PIV,SARS-CoV-2,raw,spearman,349,-0.29800611864524473
+All,PIV,SARS-CoV-2,seasonal,pearson,349,-0.2081286240993699
+All,PIV,SARS-CoV-2,seasonal,spearman,349,-0.2957666520812455
+All,PIV,SARS-CoV-2,adjusted,pearson,349,-0.2856241067667534
+All,PIV,SARS-CoV-2,adjusted,spearman,349,-0.27196465623103305
+All,PIV,SARS-CoV-2,adjusted_flags,pearson,349,-0.2856241067667534
+All,PIV,SARS-CoV-2,adjusted_flags,spearman,349,-0.27196465623103305
+All,PIV,SARS-CoV-2,innovation,pearson,348,-0.02081782084994463
+All,PIV,SARS-CoV-2,innovation,spearman,348,-0.04798138489692587
+All,PIV,SARS-CoV-2,first_difference,pearson,348,0.01670893426131803
+All,PIV,SARS-CoV-2,first_difference,spearman,348,0.02311422154067797
+All,RSV,RV/EV,raw,pearson,475,-0.41400364506929377
+All,RSV,RV/EV,raw,spearman,475,-0.3763344300470638
+All,RSV,RV/EV,seasonal,pearson,475,-0.4050007931793388
+All,RSV,RV/EV,seasonal,spearman,475,-0.37185472989995455
+All,RSV,RV/EV,adjusted,pearson,475,-0.3383296397394546
+All,RSV,RV/EV,adjusted,spearman,475,-0.2774674586690105
+All,RSV,RV/EV,adjusted_flags,pearson,475,-0.3383296397394546
+All,RSV,RV/EV,adjusted_flags,spearman,475,-0.2774674586690105
+All,RSV,RV/EV,innovation,pearson,474,-0.12932328439139382
+All,RSV,RV/EV,innovation,spearman,474,-0.16474322262959298
+All,RSV,RV/EV,first_difference,pearson,474,-0.16568201971624613
+All,RSV,RV/EV,first_difference,spearman,474,-0.16731757045314474
+All,RSV,SARS-CoV-2,raw,pearson,349,-0.10235796403110523
+All,RSV,SARS-CoV-2,raw,spearman,349,-0.1558907162288986
+All,RSV,SARS-CoV-2,seasonal,pearson,349,-0.19166649686130066
+All,RSV,SARS-CoV-2,seasonal,spearman,349,-0.06218188490691207
+All,RSV,SARS-CoV-2,adjusted,pearson,349,-0.23784353063127497
+All,RSV,SARS-CoV-2,adjusted,spearman,349,-0.20302087597216537
+All,RSV,SARS-CoV-2,adjusted_flags,pearson,349,-0.23784353063127497
+All,RSV,SARS-CoV-2,adjusted_flags,spearman,349,-0.20302087597216537
+All,RSV,SARS-CoV-2,innovation,pearson,348,-0.12300082376723537
+All,RSV,SARS-CoV-2,innovation,spearman,348,-0.10796879373414536
+All,RSV,SARS-CoV-2,first_difference,pearson,348,-0.0962845361709341
+All,RSV,SARS-CoV-2,first_difference,spearman,348,-0.0996563933939694
+All,RV/EV,SARS-CoV-2,raw,pearson,349,-0.16536389945966445
+All,RV/EV,SARS-CoV-2,raw,spearman,349,-0.07994696700922437
+All,RV/EV,SARS-CoV-2,seasonal,pearson,349,-0.07026946541204349
+All,RV/EV,SARS-CoV-2,seasonal,spearman,349,0.0041130887687552044
+All,RV/EV,SARS-CoV-2,adjusted,pearson,349,-0.1767997917047703
+All,RV/EV,SARS-CoV-2,adjusted,spearman,349,-0.10077462701314097
+All,RV/EV,SARS-CoV-2,adjusted_flags,pearson,349,-0.1767997917047703
+All,RV/EV,SARS-CoV-2,adjusted_flags,spearman,349,-0.10077462701314097
+All,RV/EV,SARS-CoV-2,innovation,pearson,348,-0.14044884431584231
+All,RV/EV,SARS-CoV-2,innovation,spearman,348,-0.12332078677967771
+All,RV/EV,SARS-CoV-2,first_difference,pearson,348,-0.14802372458797855
+All,RV/EV,SARS-CoV-2,first_difference,spearman,348,-0.10391813429575592
+0-11 months,Adenovirus,EV-D68,raw,pearson,402,-0.1702809384760891
+0-11 months,Adenovirus,EV-D68,raw,spearman,402,-0.1853232102891675
+0-11 months,Adenovirus,EV-D68,seasonal,pearson,402,-0.03193325440373736
+0-11 months,Adenovirus,EV-D68,seasonal,spearman,402,-0.01067403217864412
+0-11 months,Adenovirus,EV-D68,adjusted,pearson,402,0.0035873216847959757
+0-11 months,Adenovirus,EV-D68,adjusted,spearman,402,0.021309915463553996
+0-11 months,Adenovirus,EV-D68,adjusted_flags,pearson,475,0.017104054714725644
+0-11 months,Adenovirus,EV-D68,adjusted_flags,spearman,475,0.031166785168431122
+0-11 months,Adenovirus,EV-D68,innovation,pearson,386,0.01733882768648252
+0-11 months,Adenovirus,EV-D68,innovation,spearman,386,0.02855390181574059
+0-11 months,Adenovirus,EV-D68,first_difference,pearson,386,0.06774657212848965
+0-11 months,Adenovirus,EV-D68,first_difference,spearman,386,0.040252379827145315
+0-11 months,Adenovirus,HCOV,raw,pearson,475,0.14625816594191876
+0-11 months,Adenovirus,HCOV,raw,spearman,475,0.17805944459823883
+0-11 months,Adenovirus,HCOV,seasonal,pearson,475,-0.012903380958255823
+0-11 months,Adenovirus,HCOV,seasonal,spearman,475,-0.047936557701028434
+0-11 months,Adenovirus,HCOV,adjusted,pearson,475,0.011110165613587587
+0-11 months,Adenovirus,HCOV,adjusted,spearman,475,-0.0122831277747608
+0-11 months,Adenovirus,HCOV,adjusted_flags,pearson,475,0.011110165613587587
+0-11 months,Adenovirus,HCOV,adjusted_flags,spearman,475,-0.0122831277747608
+0-11 months,Adenovirus,HCOV,innovation,pearson,474,0.01094372200454878
+0-11 months,Adenovirus,HCOV,innovation,spearman,474,-0.006079949519207069
+0-11 months,Adenovirus,HCOV,first_difference,pearson,474,0.024283533580358396
+0-11 months,Adenovirus,HCOV,first_difference,spearman,474,-0.0041052115867267445
+0-11 months,Adenovirus,HMPV,raw,pearson,475,0.30126385759863356
+0-11 months,Adenovirus,HMPV,raw,spearman,475,0.3403661614684924
+0-11 months,Adenovirus,HMPV,seasonal,pearson,475,0.1337095486597804
+0-11 months,Adenovirus,HMPV,seasonal,spearman,475,0.1253220542047598
+0-11 months,Adenovirus,HMPV,adjusted,pearson,475,0.04976525448447121
+0-11 months,Adenovirus,HMPV,adjusted,spearman,475,0.03250617235568443
+0-11 months,Adenovirus,HMPV,adjusted_flags,pearson,475,0.04976525448447121
+0-11 months,Adenovirus,HMPV,adjusted_flags,spearman,475,0.03250617235568443
+0-11 months,Adenovirus,HMPV,innovation,pearson,474,0.08826249217607897
+0-11 months,Adenovirus,HMPV,innovation,spearman,474,0.07230973572234438
+0-11 months,Adenovirus,HMPV,first_difference,pearson,474,0.10228047259726417
+0-11 months,Adenovirus,HMPV,first_difference,spearman,474,0.10436514999747704
+0-11 months,Adenovirus,Influenza,raw,pearson,475,0.08347840076464028
+0-11 months,Adenovirus,Influenza,raw,spearman,475,0.1342946822684101
+0-11 months,Adenovirus,Influenza,seasonal,pearson,475,-0.004700442680457642
+0-11 months,Adenovirus,Influenza,seasonal,spearman,475,1.2910160733180676e-4
+0-11 months,Adenovirus,Influenza,adjusted,pearson,475,-0.009800330747637295
+0-11 months,Adenovirus,Influenza,adjusted,spearman,475,0.021922639808754942
+0-11 months,Adenovirus,Influenza,adjusted_flags,pearson,475,-0.009800330747637295
+0-11 months,Adenovirus,Influenza,adjusted_flags,spearman,475,0.021922639808754942
+0-11 months,Adenovirus,Influenza,innovation,pearson,474,-0.013985846088196339
+0-11 months,Adenovirus,Influenza,innovation,spearman,474,-0.009467120580641801
+0-11 months,Adenovirus,Influenza,first_difference,pearson,474,-0.015962142163977774
+0-11 months,Adenovirus,Influenza,first_difference,spearman,474,0.036807972435562795
+0-11 months,Adenovirus,PIV,raw,pearson,475,0.10007291963427098
+0-11 months,Adenovirus,PIV,raw,spearman,475,0.0991353366077
+0-11 months,Adenovirus,PIV,seasonal,pearson,475,0.026203926150620428
+0-11 months,Adenovirus,PIV,seasonal,spearman,475,-0.007948426539169962
+0-11 months,Adenovirus,PIV,adjusted,pearson,475,-0.06782526703223674
+0-11 months,Adenovirus,PIV,adjusted,spearman,475,-0.03522391234975002
+0-11 months,Adenovirus,PIV,adjusted_flags,pearson,475,-0.06782526703223674
+0-11 months,Adenovirus,PIV,adjusted_flags,spearman,475,-0.03522391234975002
+0-11 months,Adenovirus,PIV,innovation,pearson,474,-0.07117043728265428
+0-11 months,Adenovirus,PIV,innovation,spearman,474,-0.0442162730131991
+0-11 months,Adenovirus,PIV,first_difference,pearson,474,-0.05310550367271335
+0-11 months,Adenovirus,PIV,first_difference,spearman,474,-0.0418533004197811
+0-11 months,Adenovirus,RSV,raw,pearson,475,-0.11597225611350918
+0-11 months,Adenovirus,RSV,raw,spearman,475,-0.08427058681057187
+0-11 months,Adenovirus,RSV,seasonal,pearson,475,-0.09666339569865717
+0-11 months,Adenovirus,RSV,seasonal,spearman,475,-0.09982980533985743
+0-11 months,Adenovirus,RSV,adjusted,pearson,475,-0.08932079013278296
+0-11 months,Adenovirus,RSV,adjusted,spearman,475,-0.06581416310694829
+0-11 months,Adenovirus,RSV,adjusted_flags,pearson,475,-0.08932079013278296
+0-11 months,Adenovirus,RSV,adjusted_flags,spearman,475,-0.06581416310694829
+0-11 months,Adenovirus,RSV,innovation,pearson,474,-0.0434338898424944
+0-11 months,Adenovirus,RSV,innovation,spearman,474,-0.027998304160862464
+0-11 months,Adenovirus,RSV,first_difference,pearson,474,-0.039996676111389115
+0-11 months,Adenovirus,RSV,first_difference,spearman,474,-0.022187539065252736
+0-11 months,Adenovirus,RV/EV,raw,pearson,475,0.05071699955420528
+0-11 months,Adenovirus,RV/EV,raw,spearman,475,0.050094760937897505
+0-11 months,Adenovirus,RV/EV,seasonal,pearson,475,0.14984209360585976
+0-11 months,Adenovirus,RV/EV,seasonal,spearman,475,0.1322979078373521
+0-11 months,Adenovirus,RV/EV,adjusted,pearson,475,0.06267780871762176
+0-11 months,Adenovirus,RV/EV,adjusted,spearman,475,0.0663826356658586
+0-11 months,Adenovirus,RV/EV,adjusted_flags,pearson,475,0.06267780871762176
+0-11 months,Adenovirus,RV/EV,adjusted_flags,spearman,475,0.0663826356658586
+0-11 months,Adenovirus,RV/EV,innovation,pearson,474,0.03358612380224842
+0-11 months,Adenovirus,RV/EV,innovation,spearman,474,0.031966455062375616
+0-11 months,Adenovirus,RV/EV,first_difference,pearson,474,0.004557154665929658
+0-11 months,Adenovirus,RV/EV,first_difference,spearman,474,-0.019072325387981134
+0-11 months,Adenovirus,SARS-CoV-2,raw,pearson,349,-0.2115487261985097
+0-11 months,Adenovirus,SARS-CoV-2,raw,spearman,349,-0.18029617366517856
+0-11 months,Adenovirus,SARS-CoV-2,seasonal,pearson,349,-0.12473265267061634
+0-11 months,Adenovirus,SARS-CoV-2,seasonal,spearman,349,-0.06398097308284048
+0-11 months,Adenovirus,SARS-CoV-2,adjusted,pearson,349,-0.11830082729158724
+0-11 months,Adenovirus,SARS-CoV-2,adjusted,spearman,349,-0.09892161982864482
+0-11 months,Adenovirus,SARS-CoV-2,adjusted_flags,pearson,349,-0.11830082729158724
+0-11 months,Adenovirus,SARS-CoV-2,adjusted_flags,spearman,349,-0.09892161982864482
+0-11 months,Adenovirus,SARS-CoV-2,innovation,pearson,348,-0.11178080518827845
+0-11 months,Adenovirus,SARS-CoV-2,innovation,spearman,348,-0.0893813103522308
+0-11 months,Adenovirus,SARS-CoV-2,first_difference,pearson,348,-0.08188766033487525
+0-11 months,Adenovirus,SARS-CoV-2,first_difference,spearman,348,-0.059829906140454164
+0-11 months,EV-D68,HCOV,raw,pearson,402,-0.23068820660518877
+0-11 months,EV-D68,HCOV,raw,spearman,402,-0.28544965339776196
+0-11 months,EV-D68,HCOV,seasonal,pearson,402,-0.002606658135277652
+0-11 months,EV-D68,HCOV,seasonal,spearman,402,-0.012948170329188836
+0-11 months,EV-D68,HCOV,adjusted,pearson,402,-0.16030252846852852
+0-11 months,EV-D68,HCOV,adjusted,spearman,402,-0.2177559508509937
+0-11 months,EV-D68,HCOV,adjusted_flags,pearson,475,-0.12323780145215961
+0-11 months,EV-D68,HCOV,adjusted_flags,spearman,475,-0.168513651963117
+0-11 months,EV-D68,HCOV,innovation,pearson,386,-0.1264429011746209
+0-11 months,EV-D68,HCOV,innovation,spearman,386,-0.18733858823026192
+0-11 months,EV-D68,HCOV,first_difference,pearson,386,-0.040315480168130045
+0-11 months,EV-D68,HCOV,first_difference,spearman,386,-0.043925205725416416
+0-11 months,EV-D68,HMPV,raw,pearson,402,-0.2022467299256715
+0-11 months,EV-D68,HMPV,raw,spearman,402,-0.26336409586387727
+0-11 months,EV-D68,HMPV,seasonal,pearson,402,0.04367957634013205
+0-11 months,EV-D68,HMPV,seasonal,spearman,402,0.019149198212294997
+0-11 months,EV-D68,HMPV,adjusted,pearson,402,0.0981711650835308
+0-11 months,EV-D68,HMPV,adjusted,spearman,402,0.12938331184002513
+0-11 months,EV-D68,HMPV,adjusted_flags,pearson,475,0.09336520960612683
+0-11 months,EV-D68,HMPV,adjusted_flags,spearman,475,0.09689652276633502
+0-11 months,EV-D68,HMPV,innovation,pearson,386,0.07334784337316048
+0-11 months,EV-D68,HMPV,innovation,spearman,386,0.10468011323536085
+0-11 months,EV-D68,HMPV,first_difference,pearson,386,0.03964224480063998
+0-11 months,EV-D68,HMPV,first_difference,spearman,386,0.04728315032841747
+0-11 months,EV-D68,Influenza,raw,pearson,402,-0.1860071494572122
+0-11 months,EV-D68,Influenza,raw,spearman,402,-0.20627178458761683
+0-11 months,EV-D68,Influenza,seasonal,pearson,402,-0.005896185783416154
+0-11 months,EV-D68,Influenza,seasonal,spearman,402,0.026671134344968244
+0-11 months,EV-D68,Influenza,adjusted,pearson,402,0.02998751677534746
+0-11 months,EV-D68,Influenza,adjusted,spearman,402,2.171342873511381e-4
+0-11 months,EV-D68,Influenza,adjusted_flags,pearson,475,5.207628747165949e-5
+0-11 months,EV-D68,Influenza,adjusted_flags,spearman,475,-0.03936904808558998
+0-11 months,EV-D68,Influenza,innovation,pearson,386,0.004006611946514856
+0-11 months,EV-D68,Influenza,innovation,spearman,386,0.006397996107599674
+0-11 months,EV-D68,Influenza,first_difference,pearson,386,-0.028763354275452308
+0-11 months,EV-D68,Influenza,first_difference,spearman,386,0.008841883913626237
+0-11 months,EV-D68,PIV,raw,pearson,402,-0.09239343974721442
+0-11 months,EV-D68,PIV,raw,spearman,402,0.018833680948769096
+0-11 months,EV-D68,PIV,seasonal,pearson,402,-0.06284545200939853
+0-11 months,EV-D68,PIV,seasonal,spearman,402,-0.04112372884400734
+0-11 months,EV-D68,PIV,adjusted,pearson,402,-0.13410954949369766
+0-11 months,EV-D68,PIV,adjusted,spearman,402,-0.09520724317867232
+0-11 months,EV-D68,PIV,adjusted_flags,pearson,475,-0.10976672550554809
+0-11 months,EV-D68,PIV,adjusted_flags,spearman,475,-0.11568243020059453
+0-11 months,EV-D68,PIV,innovation,pearson,386,-0.08531626207862611
+0-11 months,EV-D68,PIV,innovation,spearman,386,-0.0453933582985276
+0-11 months,EV-D68,PIV,first_difference,pearson,386,-0.0431326881442336
+0-11 months,EV-D68,PIV,first_difference,spearman,386,0.0036528923527828013
+0-11 months,EV-D68,RSV,raw,pearson,402,-0.11863772303238254
+0-11 months,EV-D68,RSV,raw,spearman,402,-0.11641913073403883
+0-11 months,EV-D68,RSV,seasonal,pearson,402,-0.0544341343580856
+0-11 months,EV-D68,RSV,seasonal,spearman,402,-0.013184238115924504
+0-11 months,EV-D68,RSV,adjusted,pearson,402,-0.18794871055289397
+0-11 months,EV-D68,RSV,adjusted,spearman,402,-0.23142238843837037
+0-11 months,EV-D68,RSV,adjusted_flags,pearson,475,-0.17918914129843966
+0-11 months,EV-D68,RSV,adjusted_flags,spearman,475,-0.21863407588218495
+0-11 months,EV-D68,RSV,innovation,pearson,386,-0.06108917067608586
+0-11 months,EV-D68,RSV,innovation,spearman,386,-0.0902138629334677
+0-11 months,EV-D68,RSV,first_difference,pearson,386,-0.012802519818877473
+0-11 months,EV-D68,RSV,first_difference,spearman,386,-0.0025821118725225527
+0-11 months,EV-D68,RV/EV,raw,pearson,402,0.25210491103928917
+0-11 months,EV-D68,RV/EV,raw,spearman,402,0.24625608854825018
+0-11 months,EV-D68,RV/EV,seasonal,pearson,402,0.14432157517117525
+0-11 months,EV-D68,RV/EV,seasonal,spearman,402,0.1053239150660272
+0-11 months,EV-D68,RV/EV,adjusted,pearson,402,0.2254991814745987
+0-11 months,EV-D68,RV/EV,adjusted,spearman,402,0.21329689368667512
+0-11 months,EV-D68,RV/EV,adjusted_flags,pearson,475,0.20923835016407205
+0-11 months,EV-D68,RV/EV,adjusted_flags,spearman,475,0.17044267407162728
+0-11 months,EV-D68,RV/EV,innovation,pearson,386,0.24464159792052087
+0-11 months,EV-D68,RV/EV,innovation,spearman,386,0.20806022109793648
+0-11 months,EV-D68,RV/EV,first_difference,pearson,386,0.24226895795396514
+0-11 months,EV-D68,RV/EV,first_difference,spearman,386,0.21198663160527886
+0-11 months,EV-D68,SARS-CoV-2,raw,pearson,317,0.21049748837886573
+0-11 months,EV-D68,SARS-CoV-2,raw,spearman,317,0.22537515796082008
+0-11 months,EV-D68,SARS-CoV-2,seasonal,pearson,317,0.14840942279159192
+0-11 months,EV-D68,SARS-CoV-2,seasonal,spearman,317,0.16846345041246033
+0-11 months,EV-D68,SARS-CoV-2,adjusted,pearson,317,0.08619463827590379
+0-11 months,EV-D68,SARS-CoV-2,adjusted,spearman,317,0.12317154117559306
+0-11 months,EV-D68,SARS-CoV-2,adjusted_flags,pearson,349,0.09168384068897735
+0-11 months,EV-D68,SARS-CoV-2,adjusted_flags,spearman,349,0.15759905147712674
+0-11 months,EV-D68,SARS-CoV-2,innovation,pearson,308,0.024103465436486803
+0-11 months,EV-D68,SARS-CoV-2,innovation,spearman,308,0.09034806311932272
+0-11 months,EV-D68,SARS-CoV-2,first_difference,pearson,308,0.0037287839570862955
+0-11 months,EV-D68,SARS-CoV-2,first_difference,spearman,308,0.045839524535371184
+0-11 months,HCOV,HMPV,raw,pearson,475,0.2678650730827255
+0-11 months,HCOV,HMPV,raw,spearman,475,0.3708095782442549
+0-11 months,HCOV,HMPV,seasonal,pearson,475,-0.04360462480878319
+0-11 months,HCOV,HMPV,seasonal,spearman,475,-0.017908621143327412
+0-11 months,HCOV,HMPV,adjusted,pearson,475,-0.07972868245467807
+0-11 months,HCOV,HMPV,adjusted,spearman,475,-0.07647025232478065
+0-11 months,HCOV,HMPV,adjusted_flags,pearson,475,-0.07972868245467807
+0-11 months,HCOV,HMPV,adjusted_flags,spearman,475,-0.07647025232478065
+0-11 months,HCOV,HMPV,innovation,pearson,474,-0.060724151834070324
+0-11 months,HCOV,HMPV,innovation,spearman,474,-0.08106015299173351
+0-11 months,HCOV,HMPV,first_difference,pearson,474,-0.027226729943305154
+0-11 months,HCOV,HMPV,first_difference,spearman,474,-0.05790499252811873
+0-11 months,HCOV,Influenza,raw,pearson,475,0.4164444517518596
+0-11 months,HCOV,Influenza,raw,spearman,475,0.5165588740417719
+0-11 months,HCOV,Influenza,seasonal,pearson,475,0.0733648136099678
+0-11 months,HCOV,Influenza,seasonal,spearman,475,0.02155336218431409
+0-11 months,HCOV,Influenza,adjusted,pearson,475,0.10646443786490081
+0-11 months,HCOV,Influenza,adjusted,spearman,475,0.0604167529770069
+0-11 months,HCOV,Influenza,adjusted_flags,pearson,475,0.10646443786490081
+0-11 months,HCOV,Influenza,adjusted_flags,spearman,475,0.0604167529770069
+0-11 months,HCOV,Influenza,innovation,pearson,474,0.0781628193735213
+0-11 months,HCOV,Influenza,innovation,spearman,474,0.0381803251672951
+0-11 months,HCOV,Influenza,first_difference,pearson,474,0.06073787703071088
+0-11 months,HCOV,Influenza,first_difference,spearman,474,0.07848720046363675
+0-11 months,HCOV,PIV,raw,pearson,475,-0.12182027537068717
+0-11 months,HCOV,PIV,raw,spearman,475,-0.041564231310401566
+0-11 months,HCOV,PIV,seasonal,pearson,475,0.08346460842357978
+0-11 months,HCOV,PIV,seasonal,spearman,475,0.1127450047307397
+0-11 months,HCOV,PIV,adjusted,pearson,475,-0.053227350731855326
+0-11 months,HCOV,PIV,adjusted,spearman,475,-0.03506804987151422
+0-11 months,HCOV,PIV,adjusted_flags,pearson,475,-0.053227350731855326
+0-11 months,HCOV,PIV,adjusted_flags,spearman,475,-0.03506804987151422
+0-11 months,HCOV,PIV,innovation,pearson,474,-0.06791176017453472
+0-11 months,HCOV,PIV,innovation,spearman,474,-0.05401112436670128
+0-11 months,HCOV,PIV,first_difference,pearson,474,-0.11948594554867618
+0-11 months,HCOV,PIV,first_difference,spearman,474,-0.11663037836298461
+0-11 months,HCOV,RSV,raw,pearson,475,0.186868166431457
+0-11 months,HCOV,RSV,raw,spearman,475,0.29009031662292023
+0-11 months,HCOV,RSV,seasonal,pearson,475,0.16087821481433662
+0-11 months,HCOV,RSV,seasonal,spearman,475,0.1447849332937705
+0-11 months,HCOV,RSV,adjusted,pearson,475,0.10512158943800777
+0-11 months,HCOV,RSV,adjusted,spearman,475,0.09936703262250934
+0-11 months,HCOV,RSV,adjusted_flags,pearson,475,0.10512158943800777
+0-11 months,HCOV,RSV,adjusted_flags,spearman,475,0.09936703262250934
+0-11 months,HCOV,RSV,innovation,pearson,474,0.06587294005673051
+0-11 months,HCOV,RSV,innovation,spearman,474,0.020509681354079667
+0-11 months,HCOV,RSV,first_difference,pearson,474,0.018666015931812358
+0-11 months,HCOV,RSV,first_difference,spearman,474,0.00404257084676265
+0-11 months,HCOV,RV/EV,raw,pearson,475,-0.2386931903769365
+0-11 months,HCOV,RV/EV,raw,spearman,475,-0.2586642133436274
+0-11 months,HCOV,RV/EV,seasonal,pearson,475,-0.06868441292011424
+0-11 months,HCOV,RV/EV,seasonal,spearman,475,-0.042681013777929544
+0-11 months,HCOV,RV/EV,adjusted,pearson,475,0.042236748979191066
+0-11 months,HCOV,RV/EV,adjusted,spearman,475,0.035355365330675896
+0-11 months,HCOV,RV/EV,adjusted_flags,pearson,475,0.042236748979191066
+0-11 months,HCOV,RV/EV,adjusted_flags,spearman,475,0.035355365330675896
+0-11 months,HCOV,RV/EV,innovation,pearson,474,0.02501731212781807
+0-11 months,HCOV,RV/EV,innovation,spearman,474,0.023255250551781553
+0-11 months,HCOV,RV/EV,first_difference,pearson,474,-0.04582764486504051
+0-11 months,HCOV,RV/EV,first_difference,spearman,474,-0.02144868950900898
+0-11 months,HCOV,SARS-CoV-2,raw,pearson,349,-0.15917028288064664
+0-11 months,HCOV,SARS-CoV-2,raw,spearman,349,-0.18478153380644946
+0-11 months,HCOV,SARS-CoV-2,seasonal,pearson,349,-0.1295455578780503
+0-11 months,HCOV,SARS-CoV-2,seasonal,spearman,349,-0.1043702626787302
+0-11 months,HCOV,SARS-CoV-2,adjusted,pearson,349,-0.2687293494444169
+0-11 months,HCOV,SARS-CoV-2,adjusted,spearman,349,-0.19753242903722104
+0-11 months,HCOV,SARS-CoV-2,adjusted_flags,pearson,349,-0.2687293494444169
+0-11 months,HCOV,SARS-CoV-2,adjusted_flags,spearman,349,-0.19753242903722104
+0-11 months,HCOV,SARS-CoV-2,innovation,pearson,348,-0.2114081253245734
+0-11 months,HCOV,SARS-CoV-2,innovation,spearman,348,-0.14302074580572197
+0-11 months,HCOV,SARS-CoV-2,first_difference,pearson,348,-0.14968719422884028
+0-11 months,HCOV,SARS-CoV-2,first_difference,spearman,348,-0.0723057051212686
+0-11 months,HMPV,Influenza,raw,pearson,475,0.15277300450738293
+0-11 months,HMPV,Influenza,raw,spearman,475,0.4187979138367735
+0-11 months,HMPV,Influenza,seasonal,pearson,475,-0.035909003746863066
+0-11 months,HMPV,Influenza,seasonal,spearman,475,-0.00853839737094038
+0-11 months,HMPV,Influenza,adjusted,pearson,475,-0.007035428313259034
+0-11 months,HMPV,Influenza,adjusted,spearman,475,0.021058118117333536
+0-11 months,HMPV,Influenza,adjusted_flags,pearson,475,-0.007035428313259034
+0-11 months,HMPV,Influenza,adjusted_flags,spearman,475,0.021058118117333536
+0-11 months,HMPV,Influenza,innovation,pearson,474,-0.03408723874300559
+0-11 months,HMPV,Influenza,innovation,spearman,474,-0.0014822535504871316
+0-11 months,HMPV,Influenza,first_difference,pearson,474,-0.04047191315987235
+0-11 months,HMPV,Influenza,first_difference,spearman,474,-0.013760560693015227
+0-11 months,HMPV,PIV,raw,pearson,475,0.16053549068801334
+0-11 months,HMPV,PIV,raw,spearman,475,0.19233343993059554
+0-11 months,HMPV,PIV,seasonal,pearson,475,0.12017164140915987
+0-11 months,HMPV,PIV,seasonal,spearman,475,0.07413153136004566
+0-11 months,HMPV,PIV,adjusted,pearson,475,-0.035415426087883714
+0-11 months,HMPV,PIV,adjusted,spearman,475,-0.028219842234028847
+0-11 months,HMPV,PIV,adjusted_flags,pearson,475,-0.035415426087883714
+0-11 months,HMPV,PIV,adjusted_flags,spearman,475,-0.028219842234028847
+0-11 months,HMPV,PIV,innovation,pearson,474,-0.09829109296874533
+0-11 months,HMPV,PIV,innovation,spearman,474,-0.05501882465952932
+0-11 months,HMPV,PIV,first_difference,pearson,474,-0.18247902933531474
+0-11 months,HMPV,PIV,first_difference,spearman,474,-0.148733406389948
+0-11 months,HMPV,RSV,raw,pearson,475,-0.06902146583130041
+0-11 months,HMPV,RSV,raw,spearman,475,0.15909040929214824
+0-11 months,HMPV,RSV,seasonal,pearson,475,0.007968630942287704
+0-11 months,HMPV,RSV,seasonal,spearman,475,0.04312497550652505
+0-11 months,HMPV,RSV,adjusted,pearson,475,-0.00903562989744354
+0-11 months,HMPV,RSV,adjusted,spearman,475,-0.005681254513797523
+0-11 months,HMPV,RSV,adjusted_flags,pearson,475,-0.00903562989744354
+0-11 months,HMPV,RSV,adjusted_flags,spearman,475,-0.005681254513797523
+0-11 months,HMPV,RSV,innovation,pearson,474,0.03195909065118128
+0-11 months,HMPV,RSV,innovation,spearman,474,0.02247730547499694
+0-11 months,HMPV,RSV,first_difference,pearson,474,0.009223179704585506
+0-11 months,HMPV,RSV,first_difference,spearman,474,0.02108010924404098
+0-11 months,HMPV,RV/EV,raw,pearson,475,-0.07063828230312758
+0-11 months,HMPV,RV/EV,raw,spearman,475,-0.11322800628858619
+0-11 months,HMPV,RV/EV,seasonal,pearson,475,0.0036137347885130894
+0-11 months,HMPV,RV/EV,seasonal,spearman,475,-0.018468695939401737
+0-11 months,HMPV,RV/EV,adjusted,pearson,475,-0.04956742276151831
+0-11 months,HMPV,RV/EV,adjusted,spearman,475,-0.015722291581522677
+0-11 months,HMPV,RV/EV,adjusted_flags,pearson,475,-0.04956742276151831
+0-11 months,HMPV,RV/EV,adjusted_flags,spearman,475,-0.015722291581522677
+0-11 months,HMPV,RV/EV,innovation,pearson,474,-0.05929843203554387
+0-11 months,HMPV,RV/EV,innovation,spearman,474,-0.01711372122601846
+0-11 months,HMPV,RV/EV,first_difference,pearson,474,-0.07079027163134723
+0-11 months,HMPV,RV/EV,first_difference,spearman,474,-0.0484871398093085
+0-11 months,HMPV,SARS-CoV-2,raw,pearson,349,-0.07170441771452414
+0-11 months,HMPV,SARS-CoV-2,raw,spearman,349,-0.08881782154984778
+0-11 months,HMPV,SARS-CoV-2,seasonal,pearson,349,0.14752756281426535
+0-11 months,HMPV,SARS-CoV-2,seasonal,spearman,349,0.1522966392366649
+0-11 months,HMPV,SARS-CoV-2,adjusted,pearson,349,0.029976884067082047
+0-11 months,HMPV,SARS-CoV-2,adjusted,spearman,349,0.021476421019944385
+0-11 months,HMPV,SARS-CoV-2,adjusted_flags,pearson,349,0.029976884067082047
+0-11 months,HMPV,SARS-CoV-2,adjusted_flags,spearman,349,0.021476421019944385
+0-11 months,HMPV,SARS-CoV-2,innovation,pearson,348,0.04894628839873367
+0-11 months,HMPV,SARS-CoV-2,innovation,spearman,348,0.018965901639157547
+0-11 months,HMPV,SARS-CoV-2,first_difference,pearson,348,0.030105242376473912
+0-11 months,HMPV,SARS-CoV-2,first_difference,spearman,348,0.00786420469275388
+0-11 months,Influenza,PIV,raw,pearson,475,-0.25997930472748937
+0-11 months,Influenza,PIV,raw,spearman,475,-0.18611363503799913
+0-11 months,Influenza,PIV,seasonal,pearson,475,0.022281044269140488
+0-11 months,Influenza,PIV,seasonal,spearman,475,0.055108023222613475
+0-11 months,Influenza,PIV,adjusted,pearson,475,0.02313486728389067
+0-11 months,Influenza,PIV,adjusted,spearman,475,0.013025154098948038
+0-11 months,Influenza,PIV,adjusted_flags,pearson,475,0.02313486728389067
+0-11 months,Influenza,PIV,adjusted_flags,spearman,475,0.013025154098948038
+0-11 months,Influenza,PIV,innovation,pearson,474,-0.04858100807288299
+0-11 months,Influenza,PIV,innovation,spearman,474,-0.05060322012245538
+0-11 months,Influenza,PIV,first_difference,pearson,474,-0.10258060243854768
+0-11 months,Influenza,PIV,first_difference,spearman,474,-0.11590541641891502
+0-11 months,Influenza,RSV,raw,pearson,475,0.33002280278154156
+0-11 months,Influenza,RSV,raw,spearman,475,0.4509323641322515
+0-11 months,Influenza,RSV,seasonal,pearson,475,0.22022428382932757
+0-11 months,Influenza,RSV,seasonal,spearman,475,0.2292462727929279
+0-11 months,Influenza,RSV,adjusted,pearson,475,0.01716124499017492
+0-11 months,Influenza,RSV,adjusted,spearman,475,0.020812903442522904
+0-11 months,Influenza,RSV,adjusted_flags,pearson,475,0.01716124499017492
+0-11 months,Influenza,RSV,adjusted_flags,spearman,475,0.020812903442522904
+0-11 months,Influenza,RSV,innovation,pearson,474,-0.05574419351293312
+0-11 months,Influenza,RSV,innovation,spearman,474,0.006800202261212752
+0-11 months,Influenza,RSV,first_difference,pearson,474,-0.06992247124644979
+0-11 months,Influenza,RSV,first_difference,spearman,474,-0.002399051772924742
+0-11 months,Influenza,RV/EV,raw,pearson,475,-0.3140756223570212
+0-11 months,Influenza,RV/EV,raw,spearman,475,-0.285452163102057
+0-11 months,Influenza,RV/EV,seasonal,pearson,475,-0.1401331165577821
+0-11 months,Influenza,RV/EV,seasonal,spearman,475,-0.0965342992626764
+0-11 months,Influenza,RV/EV,adjusted,pearson,475,-0.046757663121153856
+0-11 months,Influenza,RV/EV,adjusted,spearman,475,-0.019657595216634283
+0-11 months,Influenza,RV/EV,adjusted_flags,pearson,475,-0.046757663121153856
+0-11 months,Influenza,RV/EV,adjusted_flags,spearman,475,-0.019657595216634283
+0-11 months,Influenza,RV/EV,innovation,pearson,474,-0.028931922420049414
+0-11 months,Influenza,RV/EV,innovation,spearman,474,-0.013011931439646298
+0-11 months,Influenza,RV/EV,first_difference,pearson,474,-0.02011787496636722
+0-11 months,Influenza,RV/EV,first_difference,spearman,474,0.015213782289386513
+0-11 months,Influenza,SARS-CoV-2,raw,pearson,349,-0.1482409028838772
+0-11 months,Influenza,SARS-CoV-2,raw,spearman,349,-0.09734997065244093
+0-11 months,Influenza,SARS-CoV-2,seasonal,pearson,349,-0.2636944579794656
+0-11 months,Influenza,SARS-CoV-2,seasonal,spearman,349,-0.221031800923116
+0-11 months,Influenza,SARS-CoV-2,adjusted,pearson,349,-0.19860796965789848
+0-11 months,Influenza,SARS-CoV-2,adjusted,spearman,349,-0.22665349273787172
+0-11 months,Influenza,SARS-CoV-2,adjusted_flags,pearson,349,-0.19860796965789848
+0-11 months,Influenza,SARS-CoV-2,adjusted_flags,spearman,349,-0.22665349273787172
+0-11 months,Influenza,SARS-CoV-2,innovation,pearson,348,-0.09493890082079356
+0-11 months,Influenza,SARS-CoV-2,innovation,spearman,348,-0.11072051234813797
+0-11 months,Influenza,SARS-CoV-2,first_difference,pearson,348,-0.054091097101038925
+0-11 months,Influenza,SARS-CoV-2,first_difference,spearman,348,-0.08604877496498442
+0-11 months,PIV,RSV,raw,pearson,475,-0.17250703415923227
+0-11 months,PIV,RSV,raw,spearman,475,-0.01993296492567563
+0-11 months,PIV,RSV,seasonal,pearson,475,0.05136551440181099
+0-11 months,PIV,RSV,seasonal,spearman,475,0.015302963290579384
+0-11 months,PIV,RSV,adjusted,pearson,475,-0.0631823824714337
+0-11 months,PIV,RSV,adjusted,spearman,475,-0.1236759807187365
+0-11 months,PIV,RSV,adjusted_flags,pearson,475,-0.0631823824714337
+0-11 months,PIV,RSV,adjusted_flags,spearman,475,-0.1236759807187365
+0-11 months,PIV,RSV,innovation,pearson,474,-0.06332568198329755
+0-11 months,PIV,RSV,innovation,spearman,474,-0.07699487163596364
+0-11 months,PIV,RSV,first_difference,pearson,474,-0.13954880690927585
+0-11 months,PIV,RSV,first_difference,spearman,474,-0.0976097673509534
+0-11 months,PIV,RV/EV,raw,pearson,475,0.16541378212414073
+0-11 months,PIV,RV/EV,raw,spearman,475,0.2107777791542335
+0-11 months,PIV,RV/EV,seasonal,pearson,475,0.1474319303798351
+0-11 months,PIV,RV/EV,seasonal,spearman,475,0.07442679670135874
+0-11 months,PIV,RV/EV,adjusted,pearson,475,-0.050390587422329214
+0-11 months,PIV,RV/EV,adjusted,spearman,475,-0.013129286358114195
+0-11 months,PIV,RV/EV,adjusted_flags,pearson,475,-0.050390587422329214
+0-11 months,PIV,RV/EV,adjusted_flags,spearman,475,-0.013129286358114195
+0-11 months,PIV,RV/EV,innovation,pearson,474,-0.09260288756497091
+0-11 months,PIV,RV/EV,innovation,spearman,474,-0.0437501144409717
+0-11 months,PIV,RV/EV,first_difference,pearson,474,-0.14184096766505852
+0-11 months,PIV,RV/EV,first_difference,spearman,474,-0.10541034952263484
+0-11 months,PIV,SARS-CoV-2,raw,pearson,349,-0.22414536450901562
+0-11 months,PIV,SARS-CoV-2,raw,spearman,349,-0.19351153816165134
+0-11 months,PIV,SARS-CoV-2,seasonal,pearson,349,-0.10843406489994067
+0-11 months,PIV,SARS-CoV-2,seasonal,spearman,349,-0.1188403178680819
+0-11 months,PIV,SARS-CoV-2,adjusted,pearson,349,-0.2258260010501328
+0-11 months,PIV,SARS-CoV-2,adjusted,spearman,349,-0.21860459864214432
+0-11 months,PIV,SARS-CoV-2,adjusted_flags,pearson,349,-0.2258260010501328
+0-11 months,PIV,SARS-CoV-2,adjusted_flags,spearman,349,-0.21860459864214432
+0-11 months,PIV,SARS-CoV-2,innovation,pearson,348,-0.07424672570772947
+0-11 months,PIV,SARS-CoV-2,innovation,spearman,348,-0.0907759624394965
+0-11 months,PIV,SARS-CoV-2,first_difference,pearson,348,-2.3135974936507096e-4
+0-11 months,PIV,SARS-CoV-2,first_difference,spearman,348,-0.01553607036619461
+0-11 months,RSV,RV/EV,raw,pearson,475,-0.3692651524113827
+0-11 months,RSV,RV/EV,raw,spearman,475,-0.32006755233935397
+0-11 months,RSV,RV/EV,seasonal,pearson,475,-0.35973011973560903
+0-11 months,RSV,RV/EV,seasonal,spearman,475,-0.3232367217373291
+0-11 months,RSV,RV/EV,adjusted,pearson,475,-0.24893912900274293
+0-11 months,RSV,RV/EV,adjusted,spearman,475,-0.2247712729328906
+0-11 months,RSV,RV/EV,adjusted_flags,pearson,475,-0.24893912900274293
+0-11 months,RSV,RV/EV,adjusted_flags,spearman,475,-0.2247712729328906
+0-11 months,RSV,RV/EV,innovation,pearson,474,-0.14084002626360434
+0-11 months,RSV,RV/EV,innovation,spearman,474,-0.12487477692813671
+0-11 months,RSV,RV/EV,first_difference,pearson,474,-0.11597750748062455
+0-11 months,RSV,RV/EV,first_difference,spearman,474,-0.1003945185400807
+0-11 months,RSV,SARS-CoV-2,raw,pearson,349,-0.14254485327714117
+0-11 months,RSV,SARS-CoV-2,raw,spearman,349,-0.08119536466977169
+0-11 months,RSV,SARS-CoV-2,seasonal,pearson,349,-0.24166975497998475
+0-11 months,RSV,SARS-CoV-2,seasonal,spearman,349,-0.15771648764238427
+0-11 months,RSV,SARS-CoV-2,adjusted,pearson,349,-0.30722914086706293
+0-11 months,RSV,SARS-CoV-2,adjusted,spearman,349,-0.27149321777915786
+0-11 months,RSV,SARS-CoV-2,adjusted_flags,pearson,349,-0.30722914086706293
+0-11 months,RSV,SARS-CoV-2,adjusted_flags,spearman,349,-0.27149321777915786
+0-11 months,RSV,SARS-CoV-2,innovation,pearson,348,-0.1804989395959118
+0-11 months,RSV,SARS-CoV-2,innovation,spearman,348,-0.17472558981567984
+0-11 months,RSV,SARS-CoV-2,first_difference,pearson,348,-0.13910252316371852
+0-11 months,RSV,SARS-CoV-2,first_difference,spearman,348,-0.13622355952516366
+0-11 months,RV/EV,SARS-CoV-2,raw,pearson,349,-0.20565046266588938
+0-11 months,RV/EV,SARS-CoV-2,raw,spearman,349,-0.1548254387882148
+0-11 months,RV/EV,SARS-CoV-2,seasonal,pearson,349,-0.09660832989453168
+0-11 months,RV/EV,SARS-CoV-2,seasonal,spearman,349,-0.047520149053594356
+0-11 months,RV/EV,SARS-CoV-2,adjusted,pearson,349,-0.13390566881255406
+0-11 months,RV/EV,SARS-CoV-2,adjusted,spearman,349,-0.10571626180360494
+0-11 months,RV/EV,SARS-CoV-2,adjusted_flags,pearson,349,-0.13390566881255406
+0-11 months,RV/EV,SARS-CoV-2,adjusted_flags,spearman,349,-0.10571626180360494
+0-11 months,RV/EV,SARS-CoV-2,innovation,pearson,348,-0.13073219547840165
+0-11 months,RV/EV,SARS-CoV-2,innovation,spearman,348,-0.12328263174094893
+0-11 months,RV/EV,SARS-CoV-2,first_difference,pearson,348,-0.1310325067639536
+0-11 months,RV/EV,SARS-CoV-2,first_difference,spearman,348,-0.12329213930812273
+12-59 months,Adenovirus,EV-D68,raw,pearson,427,-0.0881705912761182
+12-59 months,Adenovirus,EV-D68,raw,spearman,427,-0.10760999465460398
+12-59 months,Adenovirus,EV-D68,seasonal,pearson,427,0.021229116318700534
+12-59 months,Adenovirus,EV-D68,seasonal,spearman,427,0.026481708251984485
+12-59 months,Adenovirus,EV-D68,adjusted,pearson,427,-0.09418707590113791
+12-59 months,Adenovirus,EV-D68,adjusted,spearman,427,-0.07114511798845778
+12-59 months,Adenovirus,EV-D68,adjusted_flags,pearson,475,-0.12693613659287864
+12-59 months,Adenovirus,EV-D68,adjusted_flags,spearman,475,-0.08903879206579365
+12-59 months,Adenovirus,EV-D68,innovation,pearson,412,-0.08275972754004773
+12-59 months,Adenovirus,EV-D68,innovation,spearman,412,-0.048388228715152415
+12-59 months,Adenovirus,EV-D68,first_difference,pearson,412,-0.0713564218373842
+12-59 months,Adenovirus,EV-D68,first_difference,spearman,412,-0.054389836897277714
+12-59 months,Adenovirus,HCOV,raw,pearson,475,0.09977140331062824
+12-59 months,Adenovirus,HCOV,raw,spearman,475,0.11809888436492899
+12-59 months,Adenovirus,HCOV,seasonal,pearson,475,-0.02275699811022936
+12-59 months,Adenovirus,HCOV,seasonal,spearman,475,-0.004828041809661905
+12-59 months,Adenovirus,HCOV,adjusted,pearson,475,0.028557636122796645
+12-59 months,Adenovirus,HCOV,adjusted,spearman,475,0.0517313387713513
+12-59 months,Adenovirus,HCOV,adjusted_flags,pearson,475,0.028557636122796645
+12-59 months,Adenovirus,HCOV,adjusted_flags,spearman,475,0.0517313387713513
+12-59 months,Adenovirus,HCOV,innovation,pearson,474,0.044412823977965254
+12-59 months,Adenovirus,HCOV,innovation,spearman,474,0.05170850159090558
+12-59 months,Adenovirus,HCOV,first_difference,pearson,474,0.0437314750042946
+12-59 months,Adenovirus,HCOV,first_difference,spearman,474,-0.007277304122758946
+12-59 months,Adenovirus,HMPV,raw,pearson,475,0.30318787816049053
+12-59 months,Adenovirus,HMPV,raw,spearman,475,0.3657771570925376
+12-59 months,Adenovirus,HMPV,seasonal,pearson,475,0.2107232917863605
+12-59 months,Adenovirus,HMPV,seasonal,spearman,475,0.2307482406686858
+12-59 months,Adenovirus,HMPV,adjusted,pearson,475,0.07525562205124024
+12-59 months,Adenovirus,HMPV,adjusted,spearman,475,0.03081038411367211
+12-59 months,Adenovirus,HMPV,adjusted_flags,pearson,475,0.07525562205124024
+12-59 months,Adenovirus,HMPV,adjusted_flags,spearman,475,0.03081038411367211
+12-59 months,Adenovirus,HMPV,innovation,pearson,474,0.09496708015623483
+12-59 months,Adenovirus,HMPV,innovation,spearman,474,0.04448704387349942
+12-59 months,Adenovirus,HMPV,first_difference,pearson,474,0.09043756041015555
+12-59 months,Adenovirus,HMPV,first_difference,spearman,474,0.09040864854586798
+12-59 months,Adenovirus,Influenza,raw,pearson,475,0.05954176720192706
+12-59 months,Adenovirus,Influenza,raw,spearman,475,0.17142573783829612
+12-59 months,Adenovirus,Influenza,seasonal,pearson,475,-0.034618071914583735
+12-59 months,Adenovirus,Influenza,seasonal,spearman,475,-0.011849019421226183
+12-59 months,Adenovirus,Influenza,adjusted,pearson,475,-0.08699223535404534
+12-59 months,Adenovirus,Influenza,adjusted,spearman,475,-0.08985505461345095
+12-59 months,Adenovirus,Influenza,adjusted_flags,pearson,475,-0.08699223535404534
+12-59 months,Adenovirus,Influenza,adjusted_flags,spearman,475,-0.08985505461345095
+12-59 months,Adenovirus,Influenza,innovation,pearson,474,-0.09702107461219459
+12-59 months,Adenovirus,Influenza,innovation,spearman,474,-0.13024917848988626
+12-59 months,Adenovirus,Influenza,first_difference,pearson,474,-0.07942838985388416
+12-59 months,Adenovirus,Influenza,first_difference,spearman,474,-0.0830191018160908
+12-59 months,Adenovirus,PIV,raw,pearson,475,0.1229555417403755
+12-59 months,Adenovirus,PIV,raw,spearman,475,0.162131881923956
+12-59 months,Adenovirus,PIV,seasonal,pearson,475,0.16036877210099199
+12-59 months,Adenovirus,PIV,seasonal,spearman,475,0.15928966123424715
+12-59 months,Adenovirus,PIV,adjusted,pearson,475,-0.03370733679228461
+12-59 months,Adenovirus,PIV,adjusted,spearman,475,-0.013268353310678032
+12-59 months,Adenovirus,PIV,adjusted_flags,pearson,475,-0.03370733679228461
+12-59 months,Adenovirus,PIV,adjusted_flags,spearman,475,-0.013268353310678032
+12-59 months,Adenovirus,PIV,innovation,pearson,474,-0.00995896734622317
+12-59 months,Adenovirus,PIV,innovation,spearman,474,-0.017713067961739392
+12-59 months,Adenovirus,PIV,first_difference,pearson,474,0.06945543777646077
+12-59 months,Adenovirus,PIV,first_difference,spearman,474,-0.010646870022462389
+12-59 months,Adenovirus,RSV,raw,pearson,475,-0.05603097415452706
+12-59 months,Adenovirus,RSV,raw,spearman,475,0.013054387732226872
+12-59 months,Adenovirus,RSV,seasonal,pearson,475,-0.052929827877667736
+12-59 months,Adenovirus,RSV,seasonal,spearman,475,-0.019787592585335263
+12-59 months,Adenovirus,RSV,adjusted,pearson,475,-0.07670357026867736
+12-59 months,Adenovirus,RSV,adjusted,spearman,475,-0.0712184034173296
+12-59 months,Adenovirus,RSV,adjusted_flags,pearson,475,-0.07670357026867736
+12-59 months,Adenovirus,RSV,adjusted_flags,spearman,475,-0.0712184034173296
+12-59 months,Adenovirus,RSV,innovation,pearson,474,0.022868888717725827
+12-59 months,Adenovirus,RSV,innovation,spearman,474,0.009469937589175928
+12-59 months,Adenovirus,RSV,first_difference,pearson,474,0.05630428151000373
+12-59 months,Adenovirus,RSV,first_difference,spearman,474,0.029052207655508498
+12-59 months,Adenovirus,RV/EV,raw,pearson,475,-0.05620296888773211
+12-59 months,Adenovirus,RV/EV,raw,spearman,475,-0.06341895015649265
+12-59 months,Adenovirus,RV/EV,seasonal,pearson,475,0.06992782256737914
+12-59 months,Adenovirus,RV/EV,seasonal,spearman,475,0.06174080025081317
+12-59 months,Adenovirus,RV/EV,adjusted,pearson,475,-0.06377378235802875
+12-59 months,Adenovirus,RV/EV,adjusted,spearman,475,-0.05640463780448887
+12-59 months,Adenovirus,RV/EV,adjusted_flags,pearson,475,-0.06377378235802875
+12-59 months,Adenovirus,RV/EV,adjusted_flags,spearman,475,-0.05640463780448887
+12-59 months,Adenovirus,RV/EV,innovation,pearson,474,-0.1150915128486904
+12-59 months,Adenovirus,RV/EV,innovation,spearman,474,-0.09532762513504037
+12-59 months,Adenovirus,RV/EV,first_difference,pearson,474,-0.17487827924353325
+12-59 months,Adenovirus,RV/EV,first_difference,spearman,474,-0.11258162648150698
+12-59 months,Adenovirus,SARS-CoV-2,raw,pearson,349,-0.12240648780650036
+12-59 months,Adenovirus,SARS-CoV-2,raw,spearman,349,-0.11188572798094247
+12-59 months,Adenovirus,SARS-CoV-2,seasonal,pearson,349,-0.09122497662957837
+12-59 months,Adenovirus,SARS-CoV-2,seasonal,spearman,349,-1.470775050460852e-4
+12-59 months,Adenovirus,SARS-CoV-2,adjusted,pearson,349,-0.07655267813918473
+12-59 months,Adenovirus,SARS-CoV-2,adjusted,spearman,349,-0.08292856437110957
+12-59 months,Adenovirus,SARS-CoV-2,adjusted_flags,pearson,349,-0.07655267813918473
+12-59 months,Adenovirus,SARS-CoV-2,adjusted_flags,spearman,349,-0.08292856437110957
+12-59 months,Adenovirus,SARS-CoV-2,innovation,pearson,348,-0.06674150771253208
+12-59 months,Adenovirus,SARS-CoV-2,innovation,spearman,348,-0.029805064768178246
+12-59 months,Adenovirus,SARS-CoV-2,first_difference,pearson,348,-0.028191870337944278
+12-59 months,Adenovirus,SARS-CoV-2,first_difference,spearman,348,-0.046493298021697785
+12-59 months,EV-D68,HCOV,raw,pearson,427,-0.2620545889434955
+12-59 months,EV-D68,HCOV,raw,spearman,427,-0.28487121968999846
+12-59 months,EV-D68,HCOV,seasonal,pearson,427,-0.0022339026538757962
+12-59 months,EV-D68,HCOV,seasonal,spearman,427,0.03150480011692708
+12-59 months,EV-D68,HCOV,adjusted,pearson,427,-0.2236724886980518
+12-59 months,EV-D68,HCOV,adjusted,spearman,427,-0.27913751853853314
+12-59 months,EV-D68,HCOV,adjusted_flags,pearson,475,-0.22120565472762901
+12-59 months,EV-D68,HCOV,adjusted_flags,spearman,475,-0.2836436213392751
+12-59 months,EV-D68,HCOV,innovation,pearson,412,-0.05907744780256203
+12-59 months,EV-D68,HCOV,innovation,spearman,412,-0.11949155116223961
+12-59 months,EV-D68,HCOV,first_difference,pearson,412,0.009876217847753251
+12-59 months,EV-D68,HCOV,first_difference,spearman,412,0.014829744822840293
+12-59 months,EV-D68,HMPV,raw,pearson,427,-0.1581673578625465
+12-59 months,EV-D68,HMPV,raw,spearman,427,-0.15710167439716222
+12-59 months,EV-D68,HMPV,seasonal,pearson,427,0.09651957831539854
+12-59 months,EV-D68,HMPV,seasonal,spearman,427,0.07600707585621805
+12-59 months,EV-D68,HMPV,adjusted,pearson,427,0.14184104321023347
+12-59 months,EV-D68,HMPV,adjusted,spearman,427,0.16269163934117958
+12-59 months,EV-D68,HMPV,adjusted_flags,pearson,475,0.0827800302792041
+12-59 months,EV-D68,HMPV,adjusted_flags,spearman,475,0.05833097262889165
+12-59 months,EV-D68,HMPV,innovation,pearson,412,0.06941458175881828
+12-59 months,EV-D68,HMPV,innovation,spearman,412,0.08823967975801682
+12-59 months,EV-D68,HMPV,first_difference,pearson,412,0.04607720086656515
+12-59 months,EV-D68,HMPV,first_difference,spearman,412,-0.04446480242658483
+12-59 months,EV-D68,Influenza,raw,pearson,427,-0.21498529529129545
+12-59 months,EV-D68,Influenza,raw,spearman,427,-0.1994641751671459
+12-59 months,EV-D68,Influenza,seasonal,pearson,427,0.01868210155680837
+12-59 months,EV-D68,Influenza,seasonal,spearman,427,0.04835055382674446
+12-59 months,EV-D68,Influenza,adjusted,pearson,427,-0.0061138454835492784
+12-59 months,EV-D68,Influenza,adjusted,spearman,427,-0.040576383072450324
+12-59 months,EV-D68,Influenza,adjusted_flags,pearson,475,0.008884346216907094
+12-59 months,EV-D68,Influenza,adjusted_flags,spearman,475,-0.053880830146848864
+12-59 months,EV-D68,Influenza,innovation,pearson,412,-0.041998621324295035
+12-59 months,EV-D68,Influenza,innovation,spearman,412,-0.07602675638310778
+12-59 months,EV-D68,Influenza,first_difference,pearson,412,-0.038681989367804065
+12-59 months,EV-D68,Influenza,first_difference,spearman,412,-0.08290637650654031
+12-59 months,EV-D68,PIV,raw,pearson,427,0.03601466683531022
+12-59 months,EV-D68,PIV,raw,spearman,427,0.13041952567550508
+12-59 months,EV-D68,PIV,seasonal,pearson,427,-0.03024064887858911
+12-59 months,EV-D68,PIV,seasonal,spearman,427,-0.06408083557281366
+12-59 months,EV-D68,PIV,adjusted,pearson,427,-0.15167431767177408
+12-59 months,EV-D68,PIV,adjusted,spearman,427,-0.14357571813599537
+12-59 months,EV-D68,PIV,adjusted_flags,pearson,475,-0.09919005719139655
+12-59 months,EV-D68,PIV,adjusted_flags,spearman,475,-0.13122097873126595
+12-59 months,EV-D68,PIV,innovation,pearson,412,-0.07143551041162306
+12-59 months,EV-D68,PIV,innovation,spearman,412,-0.08452921604099493
+12-59 months,EV-D68,PIV,first_difference,pearson,412,-0.040087871274466405
+12-59 months,EV-D68,PIV,first_difference,spearman,412,-0.055529622852755735
+12-59 months,EV-D68,RSV,raw,pearson,427,-0.11230052006711025
+12-59 months,EV-D68,RSV,raw,spearman,427,-0.07382705682843972
+12-59 months,EV-D68,RSV,seasonal,pearson,427,-0.03449165131643241
+12-59 months,EV-D68,RSV,seasonal,spearman,427,0.0061061184993597035
+12-59 months,EV-D68,RSV,adjusted,pearson,427,-0.2891586953338707
+12-59 months,EV-D68,RSV,adjusted,spearman,427,-0.34150559862931223
+12-59 months,EV-D68,RSV,adjusted_flags,pearson,475,-0.23561152481239936
+12-59 months,EV-D68,RSV,adjusted_flags,spearman,475,-0.2804958039178362
+12-59 months,EV-D68,RSV,innovation,pearson,412,-0.11459245298617074
+12-59 months,EV-D68,RSV,innovation,spearman,412,-0.1156851685949673
+12-59 months,EV-D68,RSV,first_difference,pearson,412,-0.08431276336106142
+12-59 months,EV-D68,RSV,first_difference,spearman,412,-0.07588379482574718
+12-59 months,EV-D68,RV/EV,raw,pearson,427,0.4132737978634828
+12-59 months,EV-D68,RV/EV,raw,spearman,427,0.3495516251317147
+12-59 months,EV-D68,RV/EV,seasonal,pearson,427,0.2543898980444632
+12-59 months,EV-D68,RV/EV,seasonal,spearman,427,0.24416196970431314
+12-59 months,EV-D68,RV/EV,adjusted,pearson,427,0.2609333020008139
+12-59 months,EV-D68,RV/EV,adjusted,spearman,427,0.22826278954560822
+12-59 months,EV-D68,RV/EV,adjusted_flags,pearson,475,0.20641637645926542
+12-59 months,EV-D68,RV/EV,adjusted_flags,spearman,475,0.1717287634574149
+12-59 months,EV-D68,RV/EV,innovation,pearson,412,0.12630603216444114
+12-59 months,EV-D68,RV/EV,innovation,spearman,412,0.13241022450330253
+12-59 months,EV-D68,RV/EV,first_difference,pearson,412,0.10660011731478261
+12-59 months,EV-D68,RV/EV,first_difference,spearman,412,0.15911713836443375
+12-59 months,EV-D68,SARS-CoV-2,raw,pearson,333,0.27035706126585796
+12-59 months,EV-D68,SARS-CoV-2,raw,spearman,333,0.25860511192690444
+12-59 months,EV-D68,SARS-CoV-2,seasonal,pearson,333,0.24967209259911133
+12-59 months,EV-D68,SARS-CoV-2,seasonal,spearman,333,0.17665515598565162
+12-59 months,EV-D68,SARS-CoV-2,adjusted,pearson,333,0.161177987607196
+12-59 months,EV-D68,SARS-CoV-2,adjusted,spearman,333,0.1322246422167063
+12-59 months,EV-D68,SARS-CoV-2,adjusted_flags,pearson,349,0.1601122614666444
+12-59 months,EV-D68,SARS-CoV-2,adjusted_flags,spearman,349,0.16150803844905215
+12-59 months,EV-D68,SARS-CoV-2,innovation,pearson,327,0.0368388301656068
+12-59 months,EV-D68,SARS-CoV-2,innovation,spearman,327,0.06938837005300318
+12-59 months,EV-D68,SARS-CoV-2,first_difference,pearson,327,0.015070401517672909
+12-59 months,EV-D68,SARS-CoV-2,first_difference,spearman,327,0.010908997210257227
+12-59 months,HCOV,HMPV,raw,pearson,475,0.24476766481224096
+12-59 months,HCOV,HMPV,raw,spearman,475,0.3669763203822939
+12-59 months,HCOV,HMPV,seasonal,pearson,475,-0.0323288745855275
+12-59 months,HCOV,HMPV,seasonal,spearman,475,-0.023112434847356658
+12-59 months,HCOV,HMPV,adjusted,pearson,475,-0.06405412069440584
+12-59 months,HCOV,HMPV,adjusted,spearman,475,-0.05202279712684539
+12-59 months,HCOV,HMPV,adjusted_flags,pearson,475,-0.06405412069440584
+12-59 months,HCOV,HMPV,adjusted_flags,spearman,475,-0.05202279712684539
+12-59 months,HCOV,HMPV,innovation,pearson,474,7.122768168064142e-5
+12-59 months,HCOV,HMPV,innovation,spearman,474,-0.020535485152252272
+12-59 months,HCOV,HMPV,first_difference,pearson,474,0.05901614758654291
+12-59 months,HCOV,HMPV,first_difference,spearman,474,0.07402681520699918
+12-59 months,HCOV,Influenza,raw,pearson,475,0.47535173792586716
+12-59 months,HCOV,Influenza,raw,spearman,475,0.5320851915551694
+12-59 months,HCOV,Influenza,seasonal,pearson,475,0.07928123172754328
+12-59 months,HCOV,Influenza,seasonal,spearman,475,-0.003961840565673304
+12-59 months,HCOV,Influenza,adjusted,pearson,475,0.013965029461303647
+12-59 months,HCOV,Influenza,adjusted,spearman,475,0.03402023300992615
+12-59 months,HCOV,Influenza,adjusted_flags,pearson,475,0.013965029461303647
+12-59 months,HCOV,Influenza,adjusted_flags,spearman,475,0.03402023300992615
+12-59 months,HCOV,Influenza,innovation,pearson,474,-0.012130958808659593
+12-59 months,HCOV,Influenza,innovation,spearman,474,-9.716989237618898e-4
+12-59 months,HCOV,Influenza,first_difference,pearson,474,-0.004003228891651559
+12-59 months,HCOV,Influenza,first_difference,spearman,474,-0.017340897868864627
+12-59 months,HCOV,PIV,raw,pearson,475,-0.19474092588535108
+12-59 months,HCOV,PIV,raw,spearman,475,-0.12009004176402122
+12-59 months,HCOV,PIV,seasonal,pearson,475,0.16755257520553538
+12-59 months,HCOV,PIV,seasonal,spearman,475,0.16861778422228316
+12-59 months,HCOV,PIV,adjusted,pearson,475,0.06484143285316464
+12-59 months,HCOV,PIV,adjusted,spearman,475,0.09201227193075762
+12-59 months,HCOV,PIV,adjusted_flags,pearson,475,0.06484143285316464
+12-59 months,HCOV,PIV,adjusted_flags,spearman,475,0.09201227193075762
+12-59 months,HCOV,PIV,innovation,pearson,474,0.036449825970043925
+12-59 months,HCOV,PIV,innovation,spearman,474,0.044434084113057826
+12-59 months,HCOV,PIV,first_difference,pearson,474,-0.03328118856830932
+12-59 months,HCOV,PIV,first_difference,spearman,474,-0.046933826058053005
+12-59 months,HCOV,RSV,raw,pearson,475,0.2554944405471561
+12-59 months,HCOV,RSV,raw,spearman,475,0.37183304783485127
+12-59 months,HCOV,RSV,seasonal,pearson,475,0.26608215431349724
+12-59 months,HCOV,RSV,seasonal,spearman,475,0.24068268213347957
+12-59 months,HCOV,RSV,adjusted,pearson,475,0.09874983090383246
+12-59 months,HCOV,RSV,adjusted,spearman,475,0.08543156103214102
+12-59 months,HCOV,RSV,adjusted_flags,pearson,475,0.09874983090383246
+12-59 months,HCOV,RSV,adjusted_flags,spearman,475,0.08543156103214102
+12-59 months,HCOV,RSV,innovation,pearson,474,0.010611676680168493
+12-59 months,HCOV,RSV,innovation,spearman,474,5.893745255101251e-4
+12-59 months,HCOV,RSV,first_difference,pearson,474,-0.032843961600721075
+12-59 months,HCOV,RSV,first_difference,spearman,474,-0.04378391777453057
+12-59 months,HCOV,RV/EV,raw,pearson,475,-0.37950240657647855
+12-59 months,HCOV,RV/EV,raw,spearman,475,-0.4377971597783761
+12-59 months,HCOV,RV/EV,seasonal,pearson,475,-0.13847596137932278
+12-59 months,HCOV,RV/EV,seasonal,spearman,475,-0.13027471881490768
+12-59 months,HCOV,RV/EV,adjusted,pearson,475,-0.034385592914477035
+12-59 months,HCOV,RV/EV,adjusted,spearman,475,-0.03437417072091994
+12-59 months,HCOV,RV/EV,adjusted_flags,pearson,475,-0.034385592914477035
+12-59 months,HCOV,RV/EV,adjusted_flags,spearman,475,-0.03437417072091994
+12-59 months,HCOV,RV/EV,innovation,pearson,474,-0.04267862477077511
+12-59 months,HCOV,RV/EV,innovation,spearman,474,-0.0409323171444548
+12-59 months,HCOV,RV/EV,first_difference,pearson,474,-0.058868436067924045
+12-59 months,HCOV,RV/EV,first_difference,spearman,474,-0.060555116948524494
+12-59 months,HCOV,SARS-CoV-2,raw,pearson,349,-0.07390745200338315
+12-59 months,HCOV,SARS-CoV-2,raw,spearman,349,-0.07374397793945316
+12-59 months,HCOV,SARS-CoV-2,seasonal,pearson,349,-0.08900663280899096
+12-59 months,HCOV,SARS-CoV-2,seasonal,spearman,349,-0.006403658588225329
+12-59 months,HCOV,SARS-CoV-2,adjusted,pearson,349,-0.19514048228221356
+12-59 months,HCOV,SARS-CoV-2,adjusted,spearman,349,-0.16689005885923183
+12-59 months,HCOV,SARS-CoV-2,adjusted_flags,pearson,349,-0.19514048228221356
+12-59 months,HCOV,SARS-CoV-2,adjusted_flags,spearman,349,-0.16689005885923183
+12-59 months,HCOV,SARS-CoV-2,innovation,pearson,348,-0.1061531016980659
+12-59 months,HCOV,SARS-CoV-2,innovation,spearman,348,-0.05597002494599211
+12-59 months,HCOV,SARS-CoV-2,first_difference,pearson,348,-0.031071850423705014
+12-59 months,HCOV,SARS-CoV-2,first_difference,spearman,348,0.0450319017966097
+12-59 months,HMPV,Influenza,raw,pearson,475,0.1369277155100646
+12-59 months,HMPV,Influenza,raw,spearman,475,0.4535086651058927
+12-59 months,HMPV,Influenza,seasonal,pearson,475,-0.07586916079623375
+12-59 months,HMPV,Influenza,seasonal,spearman,475,0.041521786596050804
+12-59 months,HMPV,Influenza,adjusted,pearson,475,-0.15102603767302866
+12-59 months,HMPV,Influenza,adjusted,spearman,475,-0.07110464172344486
+12-59 months,HMPV,Influenza,adjusted_flags,pearson,475,-0.15102603767302866
+12-59 months,HMPV,Influenza,adjusted_flags,spearman,475,-0.07110464172344486
+12-59 months,HMPV,Influenza,innovation,pearson,474,-0.10841159438305129
+12-59 months,HMPV,Influenza,innovation,spearman,474,-0.10866018848604105
+12-59 months,HMPV,Influenza,first_difference,pearson,474,-0.08370404422892645
+12-59 months,HMPV,Influenza,first_difference,spearman,474,-0.09209251284692697
+12-59 months,HMPV,PIV,raw,pearson,475,0.08755914584458353
+12-59 months,HMPV,PIV,raw,spearman,475,0.15666208785781252
+12-59 months,HMPV,PIV,seasonal,pearson,475,0.15179946003057027
+12-59 months,HMPV,PIV,seasonal,spearman,475,0.13720455270715878
+12-59 months,HMPV,PIV,adjusted,pearson,475,0.13405413404214733
+12-59 months,HMPV,PIV,adjusted,spearman,475,0.12845923445993984
+12-59 months,HMPV,PIV,adjusted_flags,pearson,475,0.13405413404214733
+12-59 months,HMPV,PIV,adjusted_flags,spearman,475,0.12845923445993984
+12-59 months,HMPV,PIV,innovation,pearson,474,0.04639454984865959
+12-59 months,HMPV,PIV,innovation,spearman,474,0.050714210258699995
+12-59 months,HMPV,PIV,first_difference,pearson,474,-0.020389595837650824
+12-59 months,HMPV,PIV,first_difference,spearman,474,-0.05739097829904251
+12-59 months,HMPV,RSV,raw,pearson,475,-0.12204377374856354
+12-59 months,HMPV,RSV,raw,spearman,475,0.11922018644815277
+12-59 months,HMPV,RSV,seasonal,pearson,475,-0.09730486658309921
+12-59 months,HMPV,RSV,seasonal,spearman,475,-0.05977303646308622
+12-59 months,HMPV,RSV,adjusted,pearson,475,-0.15080154574027774
+12-59 months,HMPV,RSV,adjusted,spearman,475,-0.08383049955491854
+12-59 months,HMPV,RSV,adjusted_flags,pearson,475,-0.15080154574027774
+12-59 months,HMPV,RSV,adjusted_flags,spearman,475,-0.08383049955491854
+12-59 months,HMPV,RSV,innovation,pearson,474,-0.1058944962638474
+12-59 months,HMPV,RSV,innovation,spearman,474,-0.0706365453334141
+12-59 months,HMPV,RSV,first_difference,pearson,474,-0.12725533697660263
+12-59 months,HMPV,RSV,first_difference,spearman,474,-0.10993428716302547
+12-59 months,HMPV,RV/EV,raw,pearson,475,-0.2046229805308928
+12-59 months,HMPV,RV/EV,raw,spearman,475,-0.2531291972290571
+12-59 months,HMPV,RV/EV,seasonal,pearson,475,0.013595703909419155
+12-59 months,HMPV,RV/EV,seasonal,spearman,475,0.013900984777655228
+12-59 months,HMPV,RV/EV,adjusted,pearson,475,0.008557775645651813
+12-59 months,HMPV,RV/EV,adjusted,spearman,475,0.009783281733746128
+12-59 months,HMPV,RV/EV,adjusted_flags,pearson,475,0.008557775645651813
+12-59 months,HMPV,RV/EV,adjusted_flags,spearman,475,0.009783281733746128
+12-59 months,HMPV,RV/EV,innovation,pearson,474,-0.03172036123592229
+12-59 months,HMPV,RV/EV,innovation,spearman,474,-0.04275176661647698
+12-59 months,HMPV,RV/EV,first_difference,pearson,474,-0.06352682564851307
+12-59 months,HMPV,RV/EV,first_difference,spearman,474,-0.08786973618492368
+12-59 months,HMPV,SARS-CoV-2,raw,pearson,349,0.006068620255761568
+12-59 months,HMPV,SARS-CoV-2,raw,spearman,349,-0.10972620134606105
+12-59 months,HMPV,SARS-CoV-2,seasonal,pearson,349,0.11151873271743654
+12-59 months,HMPV,SARS-CoV-2,seasonal,spearman,349,0.12419326153542139
+12-59 months,HMPV,SARS-CoV-2,adjusted,pearson,349,-0.059712455300987406
+12-59 months,HMPV,SARS-CoV-2,adjusted,spearman,349,0.015219557638290965
+12-59 months,HMPV,SARS-CoV-2,adjusted_flags,pearson,349,-0.059712455300987406
+12-59 months,HMPV,SARS-CoV-2,adjusted_flags,spearman,349,0.015219557638290965
+12-59 months,HMPV,SARS-CoV-2,innovation,pearson,348,-0.07663651763852343
+12-59 months,HMPV,SARS-CoV-2,innovation,spearman,348,-0.008589439539497156
+12-59 months,HMPV,SARS-CoV-2,first_difference,pearson,348,-0.12188122219035367
+12-59 months,HMPV,SARS-CoV-2,first_difference,spearman,348,-0.04096503696044449
+12-59 months,Influenza,PIV,raw,pearson,475,-0.34845082031611063
+12-59 months,Influenza,PIV,raw,spearman,475,-0.21459916220919129
+12-59 months,Influenza,PIV,seasonal,pearson,475,-0.011573181455289981
+12-59 months,Influenza,PIV,seasonal,spearman,475,0.010589466966000254
+12-59 months,Influenza,PIV,adjusted,pearson,475,0.060157345779228794
+12-59 months,Influenza,PIV,adjusted,spearman,475,0.047403691656542686
+12-59 months,Influenza,PIV,adjusted_flags,pearson,475,0.060157345779228794
+12-59 months,Influenza,PIV,adjusted_flags,spearman,475,0.047403691656542686
+12-59 months,Influenza,PIV,innovation,pearson,474,0.05936321102091457
+12-59 months,Influenza,PIV,innovation,spearman,474,0.024370447890271887
+12-59 months,Influenza,PIV,first_difference,pearson,474,-0.032739278417494216
+12-59 months,Influenza,PIV,first_difference,spearman,474,-0.04539134897697933
+12-59 months,Influenza,RSV,raw,pearson,475,0.40178174397223537
+12-59 months,Influenza,RSV,raw,spearman,475,0.5085781503966702
+12-59 months,Influenza,RSV,seasonal,pearson,475,0.31593467772467126
+12-59 months,Influenza,RSV,seasonal,spearman,475,0.2735881401194721
+12-59 months,Influenza,RSV,adjusted,pearson,475,0.04947733120881982
+12-59 months,Influenza,RSV,adjusted,spearman,475,6.899601946041573e-4
+12-59 months,Influenza,RSV,adjusted_flags,pearson,475,0.04947733120881982
+12-59 months,Influenza,RSV,adjusted_flags,spearman,475,6.899601946041573e-4
+12-59 months,Influenza,RSV,innovation,pearson,474,-0.03657387870639918
+12-59 months,Influenza,RSV,innovation,spearman,474,0.00802357272741358
+12-59 months,Influenza,RSV,first_difference,pearson,474,-0.056136280488236344
+12-59 months,Influenza,RSV,first_difference,spearman,474,0.03679372873108725
+12-59 months,Influenza,RV/EV,raw,pearson,475,-0.5060029682623904
+12-59 months,Influenza,RV/EV,raw,spearman,475,-0.49378017260081525
+12-59 months,Influenza,RV/EV,seasonal,pearson,475,-0.32148583141829873
+12-59 months,Influenza,RV/EV,seasonal,spearman,475,-0.2122618534422429
+12-59 months,Influenza,RV/EV,adjusted,pearson,475,-0.1398770971725023
+12-59 months,Influenza,RV/EV,adjusted,spearman,475,-0.10819509682620547
+12-59 months,Influenza,RV/EV,adjusted_flags,pearson,475,-0.1398770971725023
+12-59 months,Influenza,RV/EV,adjusted_flags,spearman,475,-0.10819509682620547
+12-59 months,Influenza,RV/EV,innovation,pearson,474,-0.11027160316617053
+12-59 months,Influenza,RV/EV,innovation,spearman,474,-0.11146085837067046
+12-59 months,Influenza,RV/EV,first_difference,pearson,474,-0.13470446263459604
+12-59 months,Influenza,RV/EV,first_difference,spearman,474,-0.16466323399899346
+12-59 months,Influenza,SARS-CoV-2,raw,pearson,349,-0.12004626476777262
+12-59 months,Influenza,SARS-CoV-2,raw,spearman,349,-0.11700341193354345
+12-59 months,Influenza,SARS-CoV-2,seasonal,pearson,349,-0.1905728087993009
+12-59 months,Influenza,SARS-CoV-2,seasonal,spearman,349,-0.10370657896594067
+12-59 months,Influenza,SARS-CoV-2,adjusted,pearson,349,-0.12342811736928291
+12-59 months,Influenza,SARS-CoV-2,adjusted,spearman,349,-0.09262551695908083
+12-59 months,Influenza,SARS-CoV-2,adjusted_flags,pearson,349,-0.12342811736928291
+12-59 months,Influenza,SARS-CoV-2,adjusted_flags,spearman,349,-0.09262551695908083
+12-59 months,Influenza,SARS-CoV-2,innovation,pearson,348,-0.05960770731442094
+12-59 months,Influenza,SARS-CoV-2,innovation,spearman,348,-0.013013430858371627
+12-59 months,Influenza,SARS-CoV-2,first_difference,pearson,348,-0.0480488040845448
+12-59 months,Influenza,SARS-CoV-2,first_difference,spearman,348,-0.0262665945556684
+12-59 months,PIV,RSV,raw,pearson,475,-0.10450164594769557
+12-59 months,PIV,RSV,raw,spearman,475,-0.00995343785963585
+12-59 months,PIV,RSV,seasonal,pearson,475,0.08554500524455068
+12-59 months,PIV,RSV,seasonal,spearman,475,0.01075507084912579
+12-59 months,PIV,RSV,adjusted,pearson,475,-0.047575612312937124
+12-59 months,PIV,RSV,adjusted,spearman,475,-0.08847401452253117
+12-59 months,PIV,RSV,adjusted_flags,pearson,475,-0.047575612312937124
+12-59 months,PIV,RSV,adjusted_flags,spearman,475,-0.08847401452253117
+12-59 months,PIV,RSV,innovation,pearson,474,-0.15796161973780345
+12-59 months,PIV,RSV,innovation,spearman,474,-0.11843689830458344
+12-59 months,PIV,RSV,first_difference,pearson,474,-0.23586571837541145
+12-59 months,PIV,RSV,first_difference,spearman,474,-0.19500453306023108
+12-59 months,PIV,RV/EV,raw,pearson,475,0.11742504373044849
+12-59 months,PIV,RV/EV,raw,spearman,475,0.19033176204149252
+12-59 months,PIV,RV/EV,seasonal,pearson,475,-0.0019549220410133034
+12-59 months,PIV,RV/EV,seasonal,spearman,475,-0.05554828993556115
+12-59 months,PIV,RV/EV,adjusted,pearson,475,-0.22241897369501726
+12-59 months,PIV,RV/EV,adjusted,spearman,475,-0.20965921878411584
+12-59 months,PIV,RV/EV,adjusted_flags,pearson,475,-0.22241897369501726
+12-59 months,PIV,RV/EV,adjusted_flags,spearman,475,-0.20965921878411584
+12-59 months,PIV,RV/EV,innovation,pearson,474,-0.21943548728986612
+12-59 months,PIV,RV/EV,innovation,spearman,474,-0.18569556870472542
+12-59 months,PIV,RV/EV,first_difference,pearson,474,-0.20574709414512532
+12-59 months,PIV,RV/EV,first_difference,spearman,474,-0.15027231137074434
+12-59 months,PIV,SARS-CoV-2,raw,pearson,349,-0.1431943526357968
+12-59 months,PIV,SARS-CoV-2,raw,spearman,349,-0.16292467383190093
+12-59 months,PIV,SARS-CoV-2,seasonal,pearson,349,-0.10307864735818353
+12-59 months,PIV,SARS-CoV-2,seasonal,spearman,349,-0.09968241421655115
+12-59 months,PIV,SARS-CoV-2,adjusted,pearson,349,-0.14631244380087555
+12-59 months,PIV,SARS-CoV-2,adjusted,spearman,349,-0.1417906192217031
+12-59 months,PIV,SARS-CoV-2,adjusted_flags,pearson,349,-0.14631244380087555
+12-59 months,PIV,SARS-CoV-2,adjusted_flags,spearman,349,-0.1417906192217031
+12-59 months,PIV,SARS-CoV-2,innovation,pearson,348,0.01669399980843037
+12-59 months,PIV,SARS-CoV-2,innovation,spearman,348,-0.0366379488306762
+12-59 months,PIV,SARS-CoV-2,first_difference,pearson,348,0.07389349970769687
+12-59 months,PIV,SARS-CoV-2,first_difference,spearman,348,0.046112928125445714
+12-59 months,RSV,RV/EV,raw,pearson,475,-0.43766546682639085
+12-59 months,RSV,RV/EV,raw,spearman,475,-0.4162062626454877
+12-59 months,RSV,RV/EV,seasonal,pearson,475,-0.4606716680708077
+12-59 months,RSV,RV/EV,seasonal,spearman,475,-0.4341442959595562
+12-59 months,RSV,RV/EV,adjusted,pearson,475,-0.3478329909698062
+12-59 months,RSV,RV/EV,adjusted,spearman,475,-0.3041163594018552
+12-59 months,RSV,RV/EV,adjusted_flags,pearson,475,-0.3478329909698062
+12-59 months,RSV,RV/EV,adjusted_flags,spearman,475,-0.3041163594018552
+12-59 months,RSV,RV/EV,innovation,pearson,474,-0.17376428135053354
+12-59 months,RSV,RV/EV,innovation,spearman,474,-0.18269421513212478
+12-59 months,RSV,RV/EV,first_difference,pearson,474,-0.13901106842652194
+12-59 months,RSV,RV/EV,first_difference,spearman,474,-0.1099667261191581
+12-59 months,RSV,SARS-CoV-2,raw,pearson,349,-0.10810987533182354
+12-59 months,RSV,SARS-CoV-2,raw,spearman,349,-0.0756358647661525
+12-59 months,RSV,SARS-CoV-2,seasonal,pearson,349,-0.1494359400403787
+12-59 months,RSV,SARS-CoV-2,seasonal,spearman,349,-0.02660719578810676
+12-59 months,RSV,SARS-CoV-2,adjusted,pearson,349,-0.15133283003650078
+12-59 months,RSV,SARS-CoV-2,adjusted,spearman,349,-0.16249805919799
+12-59 months,RSV,SARS-CoV-2,adjusted_flags,pearson,349,-0.15133283003650078
+12-59 months,RSV,SARS-CoV-2,adjusted_flags,spearman,349,-0.16249805919799
+12-59 months,RSV,SARS-CoV-2,innovation,pearson,348,-0.08316249774386945
+12-59 months,RSV,SARS-CoV-2,innovation,spearman,348,-0.054610395767410294
+12-59 months,RSV,SARS-CoV-2,first_difference,pearson,348,-0.06481929163986049
+12-59 months,RSV,SARS-CoV-2,first_difference,spearman,348,-0.05208015488552945
+12-59 months,RV/EV,SARS-CoV-2,raw,pearson,349,-0.14265755116548223
+12-59 months,RV/EV,SARS-CoV-2,raw,spearman,349,-0.03954514298616232
+12-59 months,RV/EV,SARS-CoV-2,seasonal,pearson,349,-0.1079114360769224
+12-59 months,RV/EV,SARS-CoV-2,seasonal,spearman,349,-0.013847869352266149
+12-59 months,RV/EV,SARS-CoV-2,adjusted,pearson,349,-0.12678549814102424
+12-59 months,RV/EV,SARS-CoV-2,adjusted,spearman,349,-0.07321890835180035
+12-59 months,RV/EV,SARS-CoV-2,adjusted_flags,pearson,349,-0.12678549814102424
+12-59 months,RV/EV,SARS-CoV-2,adjusted_flags,spearman,349,-0.07321890835180035
+12-59 months,RV/EV,SARS-CoV-2,innovation,pearson,348,-0.08153139723796585
+12-59 months,RV/EV,SARS-CoV-2,innovation,spearman,348,-0.049979683865572395
+12-59 months,RV/EV,SARS-CoV-2,first_difference,pearson,348,-0.05482379052814414
+12-59 months,RV/EV,SARS-CoV-2,first_difference,spearman,348,-0.011599751591186773
+5-17 years,Adenovirus,EV-D68,raw,pearson,401,-0.05230403179797054
+5-17 years,Adenovirus,EV-D68,raw,spearman,401,-0.09690261987467629
+5-17 years,Adenovirus,EV-D68,seasonal,pearson,401,-0.012158911760986397
+5-17 years,Adenovirus,EV-D68,seasonal,spearman,401,0.016334352210365225
+5-17 years,Adenovirus,EV-D68,adjusted,pearson,401,-0.0188601786814161
+5-17 years,Adenovirus,EV-D68,adjusted,spearman,401,-0.04321342166970634
+5-17 years,Adenovirus,EV-D68,adjusted_flags,pearson,475,-0.02959930795266498
+5-17 years,Adenovirus,EV-D68,adjusted_flags,spearman,475,-0.03337573270480743
+5-17 years,Adenovirus,EV-D68,innovation,pearson,382,-0.01449361521591724
+5-17 years,Adenovirus,EV-D68,innovation,spearman,382,-0.04561908914667145
+5-17 years,Adenovirus,EV-D68,first_difference,pearson,382,0.05338344988193936
+5-17 years,Adenovirus,EV-D68,first_difference,spearman,382,0.03324435364661513
+5-17 years,Adenovirus,HCOV,raw,pearson,474,0.011140600460412948
+5-17 years,Adenovirus,HCOV,raw,spearman,474,0.05056117592710746
+5-17 years,Adenovirus,HCOV,seasonal,pearson,474,0.002896879675805869
+5-17 years,Adenovirus,HCOV,seasonal,spearman,474,0.028525760838792467
+5-17 years,Adenovirus,HCOV,adjusted,pearson,474,0.049581902254243075
+5-17 years,Adenovirus,HCOV,adjusted,spearman,474,0.0691842084135594
+5-17 years,Adenovirus,HCOV,adjusted_flags,pearson,475,0.052384577183482064
+5-17 years,Adenovirus,HCOV,adjusted_flags,spearman,475,0.07328212564172903
+5-17 years,Adenovirus,HCOV,innovation,pearson,472,0.04390255167131491
+5-17 years,Adenovirus,HCOV,innovation,spearman,472,0.06904050509894215
+5-17 years,Adenovirus,HCOV,first_difference,pearson,472,0.003990844715209038
+5-17 years,Adenovirus,HCOV,first_difference,spearman,472,0.009442255836143451
+5-17 years,Adenovirus,HMPV,raw,pearson,475,0.13047337630820163
+5-17 years,Adenovirus,HMPV,raw,spearman,475,0.2129324077421337
+5-17 years,Adenovirus,HMPV,seasonal,pearson,475,0.1165396699099836
+5-17 years,Adenovirus,HMPV,seasonal,spearman,475,0.1664224970467867
+5-17 years,Adenovirus,HMPV,adjusted,pearson,475,0.0357319771089822
+5-17 years,Adenovirus,HMPV,adjusted,spearman,475,0.08238317312268009
+5-17 years,Adenovirus,HMPV,adjusted_flags,pearson,475,0.0357319771089822
+5-17 years,Adenovirus,HMPV,adjusted_flags,spearman,475,0.08238317312268009
+5-17 years,Adenovirus,HMPV,innovation,pearson,474,0.016683174810995693
+5-17 years,Adenovirus,HMPV,innovation,spearman,474,0.05276330226642423
+5-17 years,Adenovirus,HMPV,first_difference,pearson,474,-0.03192304280582009
+5-17 years,Adenovirus,HMPV,first_difference,spearman,474,0.03137910463097865
+5-17 years,Adenovirus,Influenza,raw,pearson,475,-0.03797054972937403
+5-17 years,Adenovirus,Influenza,raw,spearman,475,0.19376546780900078
+5-17 years,Adenovirus,Influenza,seasonal,pearson,475,-0.041212209758026815
+5-17 years,Adenovirus,Influenza,seasonal,spearman,475,0.10113224237063244
+5-17 years,Adenovirus,Influenza,adjusted,pearson,475,-0.08108901118852636
+5-17 years,Adenovirus,Influenza,adjusted,spearman,475,-0.022782570723159347
+5-17 years,Adenovirus,Influenza,adjusted_flags,pearson,475,-0.08108901118852636
+5-17 years,Adenovirus,Influenza,adjusted_flags,spearman,475,-0.022782570723159347
+5-17 years,Adenovirus,Influenza,innovation,pearson,474,-0.09302360508426852
+5-17 years,Adenovirus,Influenza,innovation,spearman,474,-0.07673153767819342
+5-17 years,Adenovirus,Influenza,first_difference,pearson,474,-0.08075596134418389
+5-17 years,Adenovirus,Influenza,first_difference,spearman,474,-0.02849676795287876
+5-17 years,Adenovirus,PIV,raw,pearson,475,0.11199509588682047
+5-17 years,Adenovirus,PIV,raw,spearman,475,0.11334657663778296
+5-17 years,Adenovirus,PIV,seasonal,pearson,475,0.12161090613958614
+5-17 years,Adenovirus,PIV,seasonal,spearman,475,0.10395713781848512
+5-17 years,Adenovirus,PIV,adjusted,pearson,475,-0.021459779699590745
+5-17 years,Adenovirus,PIV,adjusted,spearman,475,-0.020840672044967215
+5-17 years,Adenovirus,PIV,adjusted_flags,pearson,475,-0.021459779699590745
+5-17 years,Adenovirus,PIV,adjusted_flags,spearman,475,-0.020840672044967215
+5-17 years,Adenovirus,PIV,innovation,pearson,474,-0.01083764546483962
+5-17 years,Adenovirus,PIV,innovation,spearman,474,-0.01621194045407361
+5-17 years,Adenovirus,PIV,first_difference,pearson,474,0.042323243815530445
+5-17 years,Adenovirus,PIV,first_difference,spearman,474,0.012704382923132477
+5-17 years,Adenovirus,RSV,raw,pearson,475,-0.02981938302780535
+5-17 years,Adenovirus,RSV,raw,spearman,475,0.03823948114662717
+5-17 years,Adenovirus,RSV,seasonal,pearson,475,0.023023096669666294
+5-17 years,Adenovirus,RSV,seasonal,spearman,475,0.07012747803985017
+5-17 years,Adenovirus,RSV,adjusted,pearson,475,0.08322422592504389
+5-17 years,Adenovirus,RSV,adjusted,spearman,475,0.07914443592227029
+5-17 years,Adenovirus,RSV,adjusted_flags,pearson,475,0.08322422592504389
+5-17 years,Adenovirus,RSV,adjusted_flags,spearman,475,0.07914443592227029
+5-17 years,Adenovirus,RSV,innovation,pearson,474,0.07014252301122009
+5-17 years,Adenovirus,RSV,innovation,spearman,474,0.059809542053007654
+5-17 years,Adenovirus,RSV,first_difference,pearson,474,0.06717597202816504
+5-17 years,Adenovirus,RSV,first_difference,spearman,474,0.05055875659354202
+5-17 years,Adenovirus,RV/EV,raw,pearson,475,-0.027483906216446436
+5-17 years,Adenovirus,RV/EV,raw,spearman,475,-0.048836072734226965
+5-17 years,Adenovirus,RV/EV,seasonal,pearson,475,0.03298147799492508
+5-17 years,Adenovirus,RV/EV,seasonal,spearman,475,-0.012862237499930014
+5-17 years,Adenovirus,RV/EV,adjusted,pearson,475,-0.019153943291573234
+5-17 years,Adenovirus,RV/EV,adjusted,spearman,475,-0.02585122523359776
+5-17 years,Adenovirus,RV/EV,adjusted_flags,pearson,475,-0.019153943291573234
+5-17 years,Adenovirus,RV/EV,adjusted_flags,spearman,475,-0.02585122523359776
+5-17 years,Adenovirus,RV/EV,innovation,pearson,474,0.005465280310975934
+5-17 years,Adenovirus,RV/EV,innovation,spearman,474,-0.0042668101463013385
+5-17 years,Adenovirus,RV/EV,first_difference,pearson,474,0.03753862878587377
+5-17 years,Adenovirus,RV/EV,first_difference,spearman,474,0.04450176512766172
+5-17 years,Adenovirus,SARS-CoV-2,raw,pearson,349,-0.2196550645498794
+5-17 years,Adenovirus,SARS-CoV-2,raw,spearman,349,-0.30738275636196827
+5-17 years,Adenovirus,SARS-CoV-2,seasonal,pearson,349,-0.25069487816697705
+5-17 years,Adenovirus,SARS-CoV-2,seasonal,spearman,349,-0.3040475955227462
+5-17 years,Adenovirus,SARS-CoV-2,adjusted,pearson,349,-0.07517763500116681
+5-17 years,Adenovirus,SARS-CoV-2,adjusted,spearman,349,-0.08745070362894687
+5-17 years,Adenovirus,SARS-CoV-2,adjusted_flags,pearson,349,-0.07517763500116681
+5-17 years,Adenovirus,SARS-CoV-2,adjusted_flags,spearman,349,-0.08745070362894687
+5-17 years,Adenovirus,SARS-CoV-2,innovation,pearson,348,-0.061925437896471
+5-17 years,Adenovirus,SARS-CoV-2,innovation,spearman,348,-0.05700163468714434
+5-17 years,Adenovirus,SARS-CoV-2,first_difference,pearson,348,-0.04297298840740617
+5-17 years,Adenovirus,SARS-CoV-2,first_difference,spearman,348,-0.0946894558929531
+5-17 years,EV-D68,HCOV,raw,pearson,401,-0.25351414905484126
+5-17 years,EV-D68,HCOV,raw,spearman,401,-0.2928688065316373
+5-17 years,EV-D68,HCOV,seasonal,pearson,401,-0.04559056415378297
+5-17 years,EV-D68,HCOV,seasonal,spearman,401,-0.04791966426468033
+5-17 years,EV-D68,HCOV,adjusted,pearson,401,-0.10517620065553311
+5-17 years,EV-D68,HCOV,adjusted,spearman,401,-0.16586816540737712
+5-17 years,EV-D68,HCOV,adjusted_flags,pearson,475,-0.12291708446867244
+5-17 years,EV-D68,HCOV,adjusted_flags,spearman,475,-0.18838701369955038
+5-17 years,EV-D68,HCOV,innovation,pearson,382,-0.12992789312771313
+5-17 years,EV-D68,HCOV,innovation,spearman,382,-0.19164568360714376
+5-17 years,EV-D68,HCOV,first_difference,pearson,382,-0.06915611253102223
+5-17 years,EV-D68,HCOV,first_difference,spearman,382,-0.05132172613255629
+5-17 years,EV-D68,HMPV,raw,pearson,401,-0.15136465844779082
+5-17 years,EV-D68,HMPV,raw,spearman,401,-0.15130075111084432
+5-17 years,EV-D68,HMPV,seasonal,pearson,401,0.11223657159046918
+5-17 years,EV-D68,HMPV,seasonal,spearman,401,0.11063098881815928
+5-17 years,EV-D68,HMPV,adjusted,pearson,401,0.11132420696069475
+5-17 years,EV-D68,HMPV,adjusted,spearman,401,0.12973461867718764
+5-17 years,EV-D68,HMPV,adjusted_flags,pearson,475,0.06578637644699277
+5-17 years,EV-D68,HMPV,adjusted_flags,spearman,475,0.08026839250023791
+5-17 years,EV-D68,HMPV,innovation,pearson,382,0.06981820519079393
+5-17 years,EV-D68,HMPV,innovation,spearman,382,0.08987817680363806
+5-17 years,EV-D68,HMPV,first_difference,pearson,382,0.027498497996866704
+5-17 years,EV-D68,HMPV,first_difference,spearman,382,0.04360412814042862
+5-17 years,EV-D68,Influenza,raw,pearson,401,-0.20930848880436492
+5-17 years,EV-D68,Influenza,raw,spearman,401,-0.2003871229680717
+5-17 years,EV-D68,Influenza,seasonal,pearson,401,0.031162790210106366
+5-17 years,EV-D68,Influenza,seasonal,spearman,401,0.0577810192597817
+5-17 years,EV-D68,Influenza,adjusted,pearson,401,0.03969555150622129
+5-17 years,EV-D68,Influenza,adjusted,spearman,401,0.005174563591022445
+5-17 years,EV-D68,Influenza,adjusted_flags,pearson,475,0.01280444725030561
+5-17 years,EV-D68,Influenza,adjusted_flags,spearman,475,-0.013207217597232094
+5-17 years,EV-D68,Influenza,innovation,pearson,382,0.017387817030585534
+5-17 years,EV-D68,Influenza,innovation,spearman,382,-0.03569898963783274
+5-17 years,EV-D68,Influenza,first_difference,pearson,382,-0.003062362323840591
+5-17 years,EV-D68,Influenza,first_difference,spearman,382,-0.017490193422378338
+5-17 years,EV-D68,PIV,raw,pearson,401,0.08765737737295604
+5-17 years,EV-D68,PIV,raw,spearman,401,0.09350139636221896
+5-17 years,EV-D68,PIV,seasonal,pearson,401,0.05076876860435418
+5-17 years,EV-D68,PIV,seasonal,spearman,401,0.03857204363829656
+5-17 years,EV-D68,PIV,adjusted,pearson,401,-0.06722605484857455
+5-17 years,EV-D68,PIV,adjusted,spearman,401,-0.04821100234488407
+5-17 years,EV-D68,PIV,adjusted_flags,pearson,475,-0.022086018486505397
+5-17 years,EV-D68,PIV,adjusted_flags,spearman,475,-0.04319170972852831
+5-17 years,EV-D68,PIV,innovation,pearson,382,-0.11191083243454268
+5-17 years,EV-D68,PIV,innovation,spearman,382,-0.09147013739190357
+5-17 years,EV-D68,PIV,first_difference,pearson,382,-0.0988994599614042
+5-17 years,EV-D68,PIV,first_difference,spearman,382,-0.06261441861390381
+5-17 years,EV-D68,RSV,raw,pearson,401,-0.1282368542319153
+5-17 years,EV-D68,RSV,raw,spearman,401,-0.14176719589511014
+5-17 years,EV-D68,RSV,seasonal,pearson,401,-0.09262161434741195
+5-17 years,EV-D68,RSV,seasonal,spearman,401,-0.10205671474827108
+5-17 years,EV-D68,RSV,adjusted,pearson,401,-0.17582369086050637
+5-17 years,EV-D68,RSV,adjusted,spearman,401,-0.2088372352700339
+5-17 years,EV-D68,RSV,adjusted_flags,pearson,475,-0.20133499917856626
+5-17 years,EV-D68,RSV,adjusted_flags,spearman,475,-0.24054764610707702
+5-17 years,EV-D68,RSV,innovation,pearson,382,-0.13713476533000296
+5-17 years,EV-D68,RSV,innovation,spearman,382,-0.1277689915570117
+5-17 years,EV-D68,RSV,first_difference,pearson,382,-0.11747493986364489
+5-17 years,EV-D68,RSV,first_difference,spearman,382,0.01748628266115424
+5-17 years,EV-D68,RV/EV,raw,pearson,401,0.42008099926099024
+5-17 years,EV-D68,RV/EV,raw,spearman,401,0.35659231120266616
+5-17 years,EV-D68,RV/EV,seasonal,pearson,401,0.2555307677529327
+5-17 years,EV-D68,RV/EV,seasonal,spearman,401,0.24375258158266583
+5-17 years,EV-D68,RV/EV,adjusted,pearson,401,0.2334815344716268
+5-17 years,EV-D68,RV/EV,adjusted,spearman,401,0.1892429374325381
+5-17 years,EV-D68,RV/EV,adjusted_flags,pearson,475,0.220770928059757
+5-17 years,EV-D68,RV/EV,adjusted_flags,spearman,475,0.22262032594516815
+5-17 years,EV-D68,RV/EV,innovation,pearson,382,0.19197036515911464
+5-17 years,EV-D68,RV/EV,innovation,spearman,382,0.14970618693578372
+5-17 years,EV-D68,RV/EV,first_difference,pearson,382,0.19831145262368563
+5-17 years,EV-D68,RV/EV,first_difference,spearman,382,0.11484839833002577
+5-17 years,EV-D68,SARS-CoV-2,raw,pearson,332,0.09561203439631517
+5-17 years,EV-D68,SARS-CoV-2,raw,spearman,332,0.0825536743902766
+5-17 years,EV-D68,SARS-CoV-2,seasonal,pearson,332,0.06238517729091785
+5-17 years,EV-D68,SARS-CoV-2,seasonal,spearman,332,-0.011592708713518234
+5-17 years,EV-D68,SARS-CoV-2,adjusted,pearson,332,0.07215909149235802
+5-17 years,EV-D68,SARS-CoV-2,adjusted,spearman,332,0.1037828131338123
+5-17 years,EV-D68,SARS-CoV-2,adjusted_flags,pearson,349,0.07707060850173454
+5-17 years,EV-D68,SARS-CoV-2,adjusted_flags,spearman,349,0.10673987607096984
+5-17 years,EV-D68,SARS-CoV-2,innovation,pearson,324,-0.0507509308486664
+5-17 years,EV-D68,SARS-CoV-2,innovation,spearman,324,0.003753627406878181
+5-17 years,EV-D68,SARS-CoV-2,first_difference,pearson,324,-0.06323022983624023
+5-17 years,EV-D68,SARS-CoV-2,first_difference,spearman,324,-0.024901000793607804
+5-17 years,HCOV,HMPV,raw,pearson,474,0.268832078206122
+5-17 years,HCOV,HMPV,raw,spearman,474,0.30782312049006805
+5-17 years,HCOV,HMPV,seasonal,pearson,474,0.07000285237200252
+5-17 years,HCOV,HMPV,seasonal,spearman,474,0.08866404778773279
+5-17 years,HCOV,HMPV,adjusted,pearson,474,0.029726850428441486
+5-17 years,HCOV,HMPV,adjusted,spearman,474,0.01686672591774617
+5-17 years,HCOV,HMPV,adjusted_flags,pearson,475,0.030343484073208145
+5-17 years,HCOV,HMPV,adjusted_flags,spearman,475,0.01812965026117042
+5-17 years,HCOV,HMPV,innovation,pearson,472,-0.002148963147079585
+5-17 years,HCOV,HMPV,innovation,spearman,472,-0.007207515225159819
+5-17 years,HCOV,HMPV,first_difference,pearson,472,-0.0716054129600964
+5-17 years,HCOV,HMPV,first_difference,spearman,472,-0.10675144409068801
+5-17 years,HCOV,Influenza,raw,pearson,474,0.3685790167083088
+5-17 years,HCOV,Influenza,raw,spearman,474,0.42483891994362355
+5-17 years,HCOV,Influenza,seasonal,pearson,474,0.03088355231447745
+5-17 years,HCOV,Influenza,seasonal,spearman,474,0.030429044484790273
+5-17 years,HCOV,Influenza,adjusted,pearson,474,0.08115923843029071
+5-17 years,HCOV,Influenza,adjusted,spearman,474,0.09988081236892109
+5-17 years,HCOV,Influenza,adjusted_flags,pearson,475,0.08059550383508217
+5-17 years,HCOV,Influenza,adjusted_flags,spearman,475,0.09864404122741699
+5-17 years,HCOV,Influenza,innovation,pearson,472,0.005613275012775661
+5-17 years,HCOV,Influenza,innovation,spearman,472,0.06729060740644713
+5-17 years,HCOV,Influenza,first_difference,pearson,472,-0.01113593195498171
+5-17 years,HCOV,Influenza,first_difference,spearman,472,0.03075822796207073
+5-17 years,HCOV,PIV,raw,pearson,474,-0.19686715219807568
+5-17 years,HCOV,PIV,raw,spearman,474,-0.16385572416232172
+5-17 years,HCOV,PIV,seasonal,pearson,474,0.03663723944520669
+5-17 years,HCOV,PIV,seasonal,spearman,474,0.058025136167150035
+5-17 years,HCOV,PIV,adjusted,pearson,474,-0.0052324486001798344
+5-17 years,HCOV,PIV,adjusted,spearman,474,-0.013165514744926924
+5-17 years,HCOV,PIV,adjusted_flags,pearson,475,-0.01292841185849051
+5-17 years,HCOV,PIV,adjusted_flags,spearman,475,-0.017765747204944598
+5-17 years,HCOV,PIV,innovation,pearson,472,-0.011552589098737263
+5-17 years,HCOV,PIV,innovation,spearman,472,-0.013198752270678842
+5-17 years,HCOV,PIV,first_difference,pearson,472,-0.05969899750822593
+5-17 years,HCOV,PIV,first_difference,spearman,472,-0.07135073206739427
+5-17 years,HCOV,RSV,raw,pearson,474,0.19926496403345914
+5-17 years,HCOV,RSV,raw,spearman,474,0.3051397033889967
+5-17 years,HCOV,RSV,seasonal,pearson,474,0.17178555837253048
+5-17 years,HCOV,RSV,seasonal,spearman,474,0.15821339684748578
+5-17 years,HCOV,RSV,adjusted,pearson,474,0.15097882826141507
+5-17 years,HCOV,RSV,adjusted,spearman,474,0.2082599197434269
+5-17 years,HCOV,RSV,adjusted_flags,pearson,475,0.15176922461712297
+5-17 years,HCOV,RSV,adjusted_flags,spearman,475,0.21010217278117105
+5-17 years,HCOV,RSV,innovation,pearson,472,0.1378741448384696
+5-17 years,HCOV,RSV,innovation,spearman,472,0.14825801074040507
+5-17 years,HCOV,RSV,first_difference,pearson,472,0.07157085103310962
+5-17 years,HCOV,RSV,first_difference,spearman,472,0.026188966560186485
+5-17 years,HCOV,RV/EV,raw,pearson,474,-0.2685425628497183
+5-17 years,HCOV,RV/EV,raw,spearman,474,-0.257202615696625
+5-17 years,HCOV,RV/EV,seasonal,pearson,474,-0.028851703218817238
+5-17 years,HCOV,RV/EV,seasonal,spearman,474,-0.03531272315989482
+5-17 years,HCOV,RV/EV,adjusted,pearson,474,0.0048668343315883735
+5-17 years,HCOV,RV/EV,adjusted,spearman,474,0.004924863339873489
+5-17 years,HCOV,RV/EV,adjusted_flags,pearson,475,0.008682498945404606
+5-17 years,HCOV,RV/EV,adjusted_flags,spearman,475,0.00963581701834631
+5-17 years,HCOV,RV/EV,innovation,pearson,472,-0.0312305695920605
+5-17 years,HCOV,RV/EV,innovation,spearman,472,-0.02459123216123435
+5-17 years,HCOV,RV/EV,first_difference,pearson,472,-0.08412354244514887
+5-17 years,HCOV,RV/EV,first_difference,spearman,472,-0.03897831217728629
+5-17 years,HCOV,SARS-CoV-2,raw,pearson,349,-0.14614814632441203
+5-17 years,HCOV,SARS-CoV-2,raw,spearman,349,-0.17175339459014016
+5-17 years,HCOV,SARS-CoV-2,seasonal,pearson,349,-0.18438530434763778
+5-17 years,HCOV,SARS-CoV-2,seasonal,spearman,349,-0.17313534800344402
+5-17 years,HCOV,SARS-CoV-2,adjusted,pearson,349,-0.2101873028427933
+5-17 years,HCOV,SARS-CoV-2,adjusted,spearman,349,-0.11395175519076317
+5-17 years,HCOV,SARS-CoV-2,adjusted_flags,pearson,349,-0.21031360615811281
+5-17 years,HCOV,SARS-CoV-2,adjusted_flags,spearman,349,-0.11424449870848448
+5-17 years,HCOV,SARS-CoV-2,innovation,pearson,348,-0.0576754700148742
+5-17 years,HCOV,SARS-CoV-2,innovation,spearman,348,-0.04211063423640236
+5-17 years,HCOV,SARS-CoV-2,first_difference,pearson,348,-0.016761394440350484
+5-17 years,HCOV,SARS-CoV-2,first_difference,spearman,348,-0.011873121742927017
+5-17 years,HMPV,Influenza,raw,pearson,475,0.20613090548327281
+5-17 years,HMPV,Influenza,raw,spearman,475,0.49761600138378403
+5-17 years,HMPV,Influenza,seasonal,pearson,475,-0.023740016887050665
+5-17 years,HMPV,Influenza,seasonal,spearman,475,0.0683674189195998
+5-17 years,HMPV,Influenza,adjusted,pearson,475,-0.11657182138756789
+5-17 years,HMPV,Influenza,adjusted,spearman,475,-0.055402056892043944
+5-17 years,HMPV,Influenza,adjusted_flags,pearson,475,-0.11657182138756789
+5-17 years,HMPV,Influenza,adjusted_flags,spearman,475,-0.055402056892043944
+5-17 years,HMPV,Influenza,innovation,pearson,474,-0.09792001559438557
+5-17 years,HMPV,Influenza,innovation,spearman,474,-0.043077863524387555
+5-17 years,HMPV,Influenza,first_difference,pearson,474,-0.03981810203308046
+5-17 years,HMPV,Influenza,first_difference,spearman,474,0.006222244256706237
+5-17 years,HMPV,PIV,raw,pearson,475,0.0026385380626464954
+5-17 years,HMPV,PIV,raw,spearman,475,0.05066395777509095
+5-17 years,HMPV,PIV,seasonal,pearson,475,0.11754712446586124
+5-17 years,HMPV,PIV,seasonal,spearman,475,0.10141216779849846
+5-17 years,HMPV,PIV,adjusted,pearson,475,0.03197088729871595
+5-17 years,HMPV,PIV,adjusted,spearman,475,0.025689092425777767
+5-17 years,HMPV,PIV,adjusted_flags,pearson,475,0.03197088729871595
+5-17 years,HMPV,PIV,adjusted_flags,spearman,475,0.025689092425777767
+5-17 years,HMPV,PIV,innovation,pearson,474,0.017831554839660355
+5-17 years,HMPV,PIV,innovation,spearman,474,0.018484928300090287
+5-17 years,HMPV,PIV,first_difference,pearson,474,-0.011580219891709416
+5-17 years,HMPV,PIV,first_difference,spearman,474,-0.03032631250391736
+5-17 years,HMPV,RSV,raw,pearson,475,-0.007939837593563644
+5-17 years,HMPV,RSV,raw,spearman,475,0.1885185369119071
+5-17 years,HMPV,RSV,seasonal,pearson,475,0.021001289706851545
+5-17 years,HMPV,RSV,seasonal,spearman,475,0.06675851953039709
+5-17 years,HMPV,RSV,adjusted,pearson,475,-0.06558515037885296
+5-17 years,HMPV,RSV,adjusted,spearman,475,-0.027704331566070793
+5-17 years,HMPV,RSV,adjusted_flags,pearson,475,-0.06558515037885296
+5-17 years,HMPV,RSV,adjusted_flags,spearman,475,-0.027704331566070793
+5-17 years,HMPV,RSV,innovation,pearson,474,-0.1084695737601716
+5-17 years,HMPV,RSV,innovation,spearman,474,-0.04491049659634945
+5-17 years,HMPV,RSV,first_difference,pearson,474,-0.12600150882962582
+5-17 years,HMPV,RSV,first_difference,spearman,474,-0.05909207748971236
+5-17 years,HMPV,RV/EV,raw,pearson,475,-0.17187503268704676
+5-17 years,HMPV,RV/EV,raw,spearman,475,-0.1883743242533829
+5-17 years,HMPV,RV/EV,seasonal,pearson,475,-0.011092133636602108
+5-17 years,HMPV,RV/EV,seasonal,spearman,475,-0.057240831042610234
+5-17 years,HMPV,RV/EV,adjusted,pearson,475,0.04422570593705149
+5-17 years,HMPV,RV/EV,adjusted,spearman,475,0.09266225877426251
+5-17 years,HMPV,RV/EV,adjusted_flags,pearson,475,0.04422570593705149
+5-17 years,HMPV,RV/EV,adjusted_flags,spearman,475,0.09266225877426251
+5-17 years,HMPV,RV/EV,innovation,pearson,474,0.016563019181923322
+5-17 years,HMPV,RV/EV,innovation,spearman,474,0.034727574147185886
+5-17 years,HMPV,RV/EV,first_difference,pearson,474,0.0019531385628147385
+5-17 years,HMPV,RV/EV,first_difference,spearman,474,0.002443886267359321
+5-17 years,HMPV,SARS-CoV-2,raw,pearson,349,-0.13360906977085502
+5-17 years,HMPV,SARS-CoV-2,raw,spearman,349,-0.2797192321700028
+5-17 years,HMPV,SARS-CoV-2,seasonal,pearson,349,-0.04183189060905523
+5-17 years,HMPV,SARS-CoV-2,seasonal,spearman,349,-0.01882225076573461
+5-17 years,HMPV,SARS-CoV-2,adjusted,pearson,349,-0.0720070767908003
+5-17 years,HMPV,SARS-CoV-2,adjusted,spearman,349,-0.009121345999124874
+5-17 years,HMPV,SARS-CoV-2,adjusted_flags,pearson,349,-0.0720070767908003
+5-17 years,HMPV,SARS-CoV-2,adjusted_flags,spearman,349,-0.009121345999124874
+5-17 years,HMPV,SARS-CoV-2,innovation,pearson,348,0.007079206079043815
+5-17 years,HMPV,SARS-CoV-2,innovation,spearman,348,6.574625703341157e-4
+5-17 years,HMPV,SARS-CoV-2,first_difference,pearson,348,0.00673004915912119
+5-17 years,HMPV,SARS-CoV-2,first_difference,spearman,348,-0.01043095567993613
+5-17 years,Influenza,PIV,raw,pearson,475,-0.29726462002058757
+5-17 years,Influenza,PIV,raw,spearman,475,-0.18504726567174914
+5-17 years,Influenza,PIV,seasonal,pearson,475,-0.03596076165467462
+5-17 years,Influenza,PIV,seasonal,spearman,475,-0.04014992805916503
+5-17 years,Influenza,PIV,adjusted,pearson,475,-0.10061439182317486
+5-17 years,Influenza,PIV,adjusted,spearman,475,-0.06855519289661233
+5-17 years,Influenza,PIV,adjusted_flags,pearson,475,-0.10061439182317486
+5-17 years,Influenza,PIV,adjusted_flags,spearman,475,-0.06855519289661233
+5-17 years,Influenza,PIV,innovation,pearson,474,-0.0956917769440431
+5-17 years,Influenza,PIV,innovation,spearman,474,-0.09701456252561719
+5-17 years,Influenza,PIV,first_difference,pearson,474,-0.10739009876453491
+5-17 years,Influenza,PIV,first_difference,spearman,474,-0.1062305380290749
+5-17 years,Influenza,RSV,raw,pearson,475,0.3457690930993951
+5-17 years,Influenza,RSV,raw,spearman,475,0.44124670687529294
+5-17 years,Influenza,RSV,seasonal,pearson,475,0.2708983937264636
+5-17 years,Influenza,RSV,seasonal,spearman,475,0.2669705910345483
+5-17 years,Influenza,RSV,adjusted,pearson,475,0.06261098697631298
+5-17 years,Influenza,RSV,adjusted,spearman,475,0.05896819487288585
+5-17 years,Influenza,RSV,adjusted_flags,pearson,475,0.06261098697631298
+5-17 years,Influenza,RSV,adjusted_flags,spearman,475,0.05896819487288585
+5-17 years,Influenza,RSV,innovation,pearson,474,0.006545129576758801
+5-17 years,Influenza,RSV,innovation,spearman,474,0.02987691081210131
+5-17 years,Influenza,RSV,first_difference,pearson,474,-0.011066939500007374
+5-17 years,Influenza,RSV,first_difference,spearman,474,-0.003491905400793421
+5-17 years,Influenza,RV/EV,raw,pearson,475,-0.464489624190966
+5-17 years,Influenza,RV/EV,raw,spearman,475,-0.4059227294713783
+5-17 years,Influenza,RV/EV,seasonal,pearson,475,-0.28004093173646194
+5-17 years,Influenza,RV/EV,seasonal,spearman,475,-0.23713188406608476
+5-17 years,Influenza,RV/EV,adjusted,pearson,475,-0.18922297203354227
+5-17 years,Influenza,RV/EV,adjusted,spearman,475,-0.16918021039195155
+5-17 years,Influenza,RV/EV,adjusted_flags,pearson,475,-0.18922297203354227
+5-17 years,Influenza,RV/EV,adjusted_flags,spearman,475,-0.16918021039195155
+5-17 years,Influenza,RV/EV,innovation,pearson,474,-0.1063230041567548
+5-17 years,Influenza,RV/EV,innovation,spearman,474,-0.10658765896731286
+5-17 years,Influenza,RV/EV,first_difference,pearson,474,-0.12267808205692578
+5-17 years,Influenza,RV/EV,first_difference,spearman,474,-0.10750561358046115
+5-17 years,Influenza,SARS-CoV-2,raw,pearson,349,-0.27761743840914893
+5-17 years,Influenza,SARS-CoV-2,raw,spearman,349,-0.4524164924026952
+5-17 years,Influenza,SARS-CoV-2,seasonal,pearson,349,-0.38776100277842923
+5-17 years,Influenza,SARS-CoV-2,seasonal,spearman,349,-0.3525224780160063
+5-17 years,Influenza,SARS-CoV-2,adjusted,pearson,349,-0.12372409663969368
+5-17 years,Influenza,SARS-CoV-2,adjusted,spearman,349,-0.10045619433426961
+5-17 years,Influenza,SARS-CoV-2,adjusted_flags,pearson,349,-0.12372409663969368
+5-17 years,Influenza,SARS-CoV-2,adjusted_flags,spearman,349,-0.10045619433426961
+5-17 years,Influenza,SARS-CoV-2,innovation,pearson,348,-0.06901719501600767
+5-17 years,Influenza,SARS-CoV-2,innovation,spearman,348,-0.04149759096488683
+5-17 years,Influenza,SARS-CoV-2,first_difference,pearson,348,-0.0672930920361318
+5-17 years,Influenza,SARS-CoV-2,first_difference,spearman,348,-0.08673442048006351
+5-17 years,PIV,RSV,raw,pearson,475,0.07530392521421747
+5-17 years,PIV,RSV,raw,spearman,475,0.08947900791490808
+5-17 years,PIV,RSV,seasonal,pearson,475,0.1775841593505813
+5-17 years,PIV,RSV,seasonal,spearman,475,0.135507644763435
+5-17 years,PIV,RSV,adjusted,pearson,475,0.04152900292239085
+5-17 years,PIV,RSV,adjusted,spearman,475,0.011318616720505653
+5-17 years,PIV,RSV,adjusted_flags,pearson,475,0.04152900292239085
+5-17 years,PIV,RSV,adjusted_flags,spearman,475,0.011318616720505653
+5-17 years,PIV,RSV,innovation,pearson,474,0.04060493731592739
+5-17 years,PIV,RSV,innovation,spearman,474,0.06840231952482702
+5-17 years,PIV,RSV,first_difference,pearson,474,0.010897215270765018
+5-17 years,PIV,RSV,first_difference,spearman,474,0.07707185037552133
+5-17 years,PIV,RV/EV,raw,pearson,475,0.2056097091429028
+5-17 years,PIV,RV/EV,raw,spearman,475,0.28027634979065946
+5-17 years,PIV,RV/EV,seasonal,pearson,475,0.057216540338887095
+5-17 years,PIV,RV/EV,seasonal,spearman,475,0.025123083210632682
+5-17 years,PIV,RV/EV,adjusted,pearson,475,-0.058704327791366244
+5-17 years,PIV,RV/EV,adjusted,spearman,475,-0.02644276364776423
+5-17 years,PIV,RV/EV,adjusted_flags,pearson,475,-0.058704327791366244
+5-17 years,PIV,RV/EV,adjusted_flags,spearman,475,-0.02644276364776423
+5-17 years,PIV,RV/EV,innovation,pearson,474,-0.10340523057986796
+5-17 years,PIV,RV/EV,innovation,spearman,474,-0.06134041717079383
+5-17 years,PIV,RV/EV,first_difference,pearson,474,-0.15583412097345956
+5-17 years,PIV,RV/EV,first_difference,spearman,474,-0.1199475562224983
+5-17 years,PIV,SARS-CoV-2,raw,pearson,349,-0.15014571082202965
+5-17 years,PIV,SARS-CoV-2,raw,spearman,349,-0.20902144533454464
+5-17 years,PIV,SARS-CoV-2,seasonal,pearson,349,-0.09003727898618931
+5-17 years,PIV,SARS-CoV-2,seasonal,spearman,349,-0.1449057828842435
+5-17 years,PIV,SARS-CoV-2,adjusted,pearson,349,-0.1859406074496986
+5-17 years,PIV,SARS-CoV-2,adjusted,spearman,349,-0.21524044772538
+5-17 years,PIV,SARS-CoV-2,adjusted_flags,pearson,349,-0.1859406074496986
+5-17 years,PIV,SARS-CoV-2,adjusted_flags,spearman,349,-0.21524044772538
+5-17 years,PIV,SARS-CoV-2,innovation,pearson,348,-0.053192476306121776
+5-17 years,PIV,SARS-CoV-2,innovation,spearman,348,-0.027477322666627182
+5-17 years,PIV,SARS-CoV-2,first_difference,pearson,348,0.009373569996637389
+5-17 years,PIV,SARS-CoV-2,first_difference,spearman,348,0.0036941537355308584
+5-17 years,RSV,RV/EV,raw,pearson,475,-0.253215200563361
+5-17 years,RSV,RV/EV,raw,spearman,475,-0.2551208356943802
+5-17 years,RSV,RV/EV,seasonal,pearson,475,-0.2455471006525489
+5-17 years,RSV,RV/EV,seasonal,spearman,475,-0.22737245197879277
+5-17 years,RSV,RV/EV,adjusted,pearson,475,-0.15526211475170465
+5-17 years,RSV,RV/EV,adjusted,spearman,475,-0.13748078311937695
+5-17 years,RSV,RV/EV,adjusted_flags,pearson,475,-0.15526211475170465
+5-17 years,RSV,RV/EV,adjusted_flags,spearman,475,-0.13748078311937695
+5-17 years,RSV,RV/EV,innovation,pearson,474,-0.08049142045753091
+5-17 years,RSV,RV/EV,innovation,spearman,474,-0.10369785893266366
+5-17 years,RSV,RV/EV,first_difference,pearson,474,-0.05263960671711716
+5-17 years,RSV,RV/EV,first_difference,spearman,474,-0.034416032004494994
+5-17 years,RSV,SARS-CoV-2,raw,pearson,349,-0.029833014066426928
+5-17 years,RSV,SARS-CoV-2,raw,spearman,349,-0.07933256859632828
+5-17 years,RSV,SARS-CoV-2,seasonal,pearson,349,-0.0857658205092977
+5-17 years,RSV,SARS-CoV-2,seasonal,spearman,349,-0.022950019055147004
+5-17 years,RSV,SARS-CoV-2,adjusted,pearson,349,-0.08541736409930602
+5-17 years,RSV,SARS-CoV-2,adjusted,spearman,349,-0.08810196620887263
+5-17 years,RSV,SARS-CoV-2,adjusted_flags,pearson,349,-0.08541736409930602
+5-17 years,RSV,SARS-CoV-2,adjusted_flags,spearman,349,-0.08810196620887263
+5-17 years,RSV,SARS-CoV-2,innovation,pearson,348,0.0016980180473879652
+5-17 years,RSV,SARS-CoV-2,innovation,spearman,348,-0.0032531441602716643
+5-17 years,RSV,SARS-CoV-2,first_difference,pearson,348,0.02260968985293925
+5-17 years,RSV,SARS-CoV-2,first_difference,spearman,348,-0.03678982338091593
+5-17 years,RV/EV,SARS-CoV-2,raw,pearson,349,-0.11461762747240586
+5-17 years,RV/EV,SARS-CoV-2,raw,spearman,349,0.020739022591226283
+5-17 years,RV/EV,SARS-CoV-2,seasonal,pearson,349,-0.003064578901041426
+5-17 years,RV/EV,SARS-CoV-2,seasonal,spearman,349,0.08151650740327747
+5-17 years,RV/EV,SARS-CoV-2,adjusted,pearson,349,-0.1913840407114025
+5-17 years,RV/EV,SARS-CoV-2,adjusted,spearman,349,-0.11061329343514897
+5-17 years,RV/EV,SARS-CoV-2,adjusted_flags,pearson,349,-0.1913840407114025
+5-17 years,RV/EV,SARS-CoV-2,adjusted_flags,spearman,349,-0.11061329343514897
+5-17 years,RV/EV,SARS-CoV-2,innovation,pearson,348,-0.16887786979436517
+5-17 years,RV/EV,SARS-CoV-2,innovation,spearman,348,-0.12804517784376765
+5-17 years,RV/EV,SARS-CoV-2,first_difference,pearson,348,-0.14949209847487813
+5-17 years,RV/EV,SARS-CoV-2,first_difference,spearman,348,-0.11164832529078102
