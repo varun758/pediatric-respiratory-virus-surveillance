@@ -1,65 +1,17 @@
-# History files
+# ==========================================================
+# Pediatric Respiratory Virus Surveillance & Predictive Analytics
+# Git exclusion configuration
+# ==========================================================
+
+# R history and session files
 .Rhistory
 .Rapp.history
-
-# Session Data files
 .RData
 .RDataTmp
-
-# User-specific files
 .Ruserdata
-
-# Example code in package build process
-*-Ex.R
-
-# Output files from R CMD build
-/*.tar.gz
-
-# Output files from R CMD check
-/*.Rcheck/
 
 # RStudio files
 .Rproj.user/
-
-# produced vignettes
-vignettes/*.html
-vignettes/*.pdf
-
-# OAuth2 token, see https://github.com/hadley/httr/releases/tag/v0.3
-.httr-oauth
-
-# knitr and R markdown default cache directories
-*_cache/
-/cache/
-
-# Temporary files created by R markdown
-*.utf8.md
-*.knit.md
-
-# R Environment Variables
-.Renviron
-.env
-
-# pkgdown site
-docs/
-
-# translation temp files
-po/*~
-
-# RStudio Connect folder
-rsconnect/
-
-# compiled code 
-src/*.o
-src/*.so
-src/*.dll
-# Raw and processed datasets
-data/raw/*
-data/processed/*
-
-# Preserve directory structure
-!data/raw/.gitkeep
-!data/processed/.gitkeep
 
 # API credentials and secrets
 .Renviron
@@ -67,10 +19,65 @@ data/processed/*
 .env.*
 .httr-oauth
 
-# R session files
-.Rhistory
-.RData
-.Rproj.user/
-
-# Operating system files
+# macOS system files
 .DS_Store
+._*
+.AppleDouble
+.LSOverride
+
+# Large and supplementary raw datasets
+# Only the two primary NVSN raw datasets are published
+data/raw/01_RSV_REGIONAL_POSITIVITY.csv
+data/raw/02_RSV_NREVSS.csv
+data/raw/03_RSV_HOSPITALIZATIONS.csv
+data/raw/04_RSV_BURDEN.csv
+data/raw/05_RSV_WASTEWATER.csv
+
+# Saved statistical model objects
+models/*.rds
+models/*.RDS
+
+# Superseded analytical outputs
+output/age_interaction/
+output/statistical_forecasting/
+
+# R package build and check files
+*-Ex.R
+/*.tar.gz
+/*.Rcheck/
+
+# Produced vignettes
+vignettes/*.html
+vignettes/*.pdf
+
+# Knitr and R Markdown cache files
+*_cache/
+/cache/
+*.utf8.md
+*.knit.md
+
+# Quarto temporary files
+.quarto/
+
+# pkgdown site
+docs/
+
+# Translation temporary files
+po/*~
+
+# RStudio Connect deployment configuration
+rsconnect/
+
+# Compiled code
+src/*.o
+src/*.so
+src/*.dll
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Public NVSN raw and processed datasets,
+# final analytical outputs, Quarto HTML report,
+# documentation and dashboard screenshots are retained.
